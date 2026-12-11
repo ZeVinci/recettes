@@ -1288,7 +1288,7 @@ def build():
 
 def _genere_sw(fichiers):
     liste = ",\n    ".join(f'"{f}"' for f in fichiers)
-    return f"""const CACHE = "recettes-v16";
+    return f"""const CACHE = "recettes-v17";
 const PRECACHE = [
     {liste}
 ];

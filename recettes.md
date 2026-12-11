@@ -45194,3 +45194,5792 @@ Répétez l'incantation si besoin, puis ajoutez du basilic (en fin de cuisson un
 
 œuf. tomate. oignons. ail. basilic. parmesan
 ---
+
+# Menemen
+
+## Commentaire
+
+Plat du petit déjeuner à la turque : œufs brouillés aux épices et aux tomates. Le secret est d'ajouter les œufs hors du feu, pour qu'ils cuisent doucement dans la chaleur résiduelle de la poêle. Servir avec des toasts beurrés ou une salade verte à l'avocat.
+
+*Préparation : 5 min — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes*
+
+- 4 œufs
+- 3 cuil. à soupe d'huile d'olive
+- 1 oignon, finement haché (160 g)
+- 3 gousses d'ail, écrasées
+- 1 cuil. à café de graines de cumin
+- ½ cuil. à café de flocons de piment d'Alep
+- ½ cuil. à café de cannelle moulue
+- ½ cuil. à soupe de concentré de tomates
+- 300 g de tomates cerises, coupées en deux
+- 1 cuil. à soupe de crème double
+- 5 g de feuilles de coriandre, hachées grossièrement
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Mettez les œufs dans un bol avec ½ cuillère à café de sel. Battez-les légèrement, juste pour casser les jaunes, puis réservez.
+2. Versez l'huile dans une poêle de taille moyenne placée à feu moyen-vif. Ajoutez l'oignon et l'ail, puis faites-les cuire 5 min, en remuant de temps en temps, jusqu'à ce qu'ils soient tendres et commencent à dorer. Incorporez les épices, le concentré de tomates et une pincée de sel. Prolongez la cuisson encore 2 min, jusqu'à ce que le mélange embaume. Ajoutez les tomates et 6 cl d'eau, puis laissez cuire 10 min à découvert jusqu'à ce que les tomates se défassent. Écrasez-les si nécessaire avec le dos d'une cuillère.
+3. Retirez la poêle du feu et incorporez les œufs en remuant délicatement avec une cuillère en bois ou une spatule, jusqu'à ce qu'ils soient pris. Versez la crème par-dessus, saupoudrez de coriandre et servez directement dans la poêle.
+
+## Noms ingrédients
+
+œuf. oignons. ail. concentré de tomate. tomates cerise. piment d'Alep. coriandre
+---
+
+# Jeunes épinards au lait de coco, piment et œufs
+
+## Commentaire
+
+Inspiré du bhaji de Trinidad : des légumes braisés au lait de coco, servis ici au petit déjeuner avec des œufs pochés dans la sauce. On peut varier les légumes selon la saison (les blettes conviennent bien, côtes taillées menu et cuites avant les feuilles). Le plat peut être préparé jusqu'à l'étape qui précède l'ajout des œufs.
+
+*Préparation : 5 min — Cuisson : 25 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 3 cuil. à soupe d'huile d'olive
+- 1 petit oignon, émincé (150 g)
+- 2 cuil. à café de graines de cumin, légèrement écrasées
+- 1 piment Scotch bonnet (ou 1 piment rouge classique), piqué avec un couteau
+- 4 gousses d'ail, écrasées
+- 400 g de jeunes épinards
+- 40 cl de lait de coco
+- 6 œufs
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Faites chauffer l'huile dans une grande sauteuse à feu moyen-vif. Ajoutez l'oignon et ¾ de cuillère à café de sel, puis laissez revenir environ 8 min en remuant souvent, jusqu'à ce que l'oignon soit tendre et doré. Incorporez le cumin, le piment, l'ail et beaucoup de poivre, et poursuivez la cuisson pendant 1 min. Ajoutez les épinards en deux ou trois fois et laissez-les cuire environ 3 min, jusqu'à ce qu'ils commencent à flétrir. Versez le lait de coco, portez à ébullition et laissez mijoter 10 min pour que la sauce épaississe et réduise légèrement.
+2. Avec une cuillère, creusez six petits nids dans le mélange et cassez un œuf dans chacun d'eux. Saupoudrez chaque œuf de sel et de poivre, couvrez et laissez cuire 4 à 5 min, jusqu'à ce que les blancs soient pris (les jaunes doivent être encore coulants). Servez directement dans la poêle.
+
+## Noms ingrédients
+
+oignons. ail. piment rouge. épinards. noix de coco. œuf
+---
+
+# Haricots blancs et beurre au piment d'Urfa
+
+## Commentaire
+
+Un plat pour les amateurs de beurre : des haricots blancs onctueux, relevés d'un beurre noisette au piment d'Urfa et au citron confit. Délicieux étalés sur du pain grillé, en brunch avec la frittata à la feta, ou dans un assortiment de mezze. Le biber salçası restant se conserve au réfrigérateur une fois le bocal ouvert, pour une autre recette à base de purée de tomates.
+
+*Préparation : 5 min — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 50 g de beurre doux
+- 1 cuil. à café de flocons de piment d'Urfa
+- 1 citron confit, épépiné et finement haché (20 g)
+- 2 cuil. à café de jus de citron
+- 1 oignon, émincé (160 g)
+- 2 gousses d'ail, écrasées
+- 1 cuil. à soupe de biber salçası (pâte aux poivrons rouges), douce ou piquante (ou purée de tomates mélangée avec 1 pincée de sucre et 1 pincée de flocons de piment séché)
+- 1 cuil. à café de cumin moulu
+- 1 cuil. à soupe de crème double
+- 700 g de haricots blancs en bocal, ou 2 x 400 g en conserve, avec le liquide de cuisson
+- Sel de mer en flocons
+
+---
+
+## Déroulé de la recette
+
+1. Mettez 30 g de beurre dans une petite casserole et placez-la sur feu vif. Faites cuire 2 à 3 min, en remuant de temps en temps, jusqu'à ce que le beurre prenne un parfum de noisette et une teinte brun foncé. Retirez la casserole du feu, ajoutez délicatement les flocons de piment, le citron confit et le jus de citron, puis réservez.
+2. Pour les haricots, mettez le beurre restant (20 g) dans une grande poêle et faites-le chauffer à feu moyen-vif. Quand il frémit, ajoutez l'oignon et faites-le revenir environ 7 min en remuant de temps en temps, jusqu'à ce qu'il commence à caraméliser. Baissez à feu moyen, ajoutez l'ail, le biber salçası et le cumin, puis laissez cuire 1 min. Incorporez la crème, les haricots (avec leur liquide de cuisson) et 6 cl d'eau. Laissez cuire encore 5 min, jusqu'à ce que la sauce ait épaissi et nappe les haricots.
+3. Versez un filet de beurre d'Urfa, ajoutez une pincée de sel de mer en flocons et servez directement dans la poêle.
+
+## Noms ingrédients
+
+citron confit. oignons. ail. purée de piment. haricots blancs. piment d'Urfa
+---
+
+# Polenta au four au fromage et aux œufs
+
+## Commentaire
+
+Plat réconfortant à base de polenta crémeuse, de feta et de cheddar, surmonté d'œufs battus au yaourt. Se déguste tel quel ou accommodé de multiples façons ; très bon avec une huile au zaatar et des saucisses grillées.
+
+*Préparation : 10 min — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 à 6 personnes*
+
+- 75 g de beurre doux, coupé en petits cubes
+- 3 œufs
+- 80 g de yaourt grec
+- 3 oignons verts, finement hachés
+- 100 g de feta, coupée en gros morceaux
+- 175 g de polenta à cuisson rapide
+- 110 g de cheddar affiné, finement râpé
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Déposez 25 g de beurre dans un plat de cuisson de taille moyenne (environ 28 x 18 x 5 cm), enfournez et laissez dorer 5 min. Retirez du four et réservez.
+3. Dans un récipient muni d'un bec verseur, battez les œufs, puis ajoutez le yaourt, les oignons et une pincée de sel. Incorporez la feta et réservez.
+4. Versez 80 cl d'eau et ½ cuillère à café de sel dans une casserole de taille moyenne, puis portez à ébullition à feu moyen-vif. Incorporez la polenta et laissez cuire 3 min en remuant constamment jusqu'à ce que le mélange épaississe, en réduisant la chaleur si l'ébullition est trop vive. Hors du feu, incorporez au fouet le beurre restant (50 g), 80 g de cheddar et une généreuse quantité de poivre.
+5. Transférez le tout dans le plat de cuisson. Recouvrez avec le mélange aux œufs battus, puis utilisez une cuillère pour former des tourbillons, sans mélanger complètement les deux préparations. Saupoudrez du cheddar restant (30 g) et enfournez pour 10 à 15 min, jusqu'à ce que le dessus soit légèrement doré et que les bords commencent à gonfler. Servez sans attendre.
+
+## Noms ingrédients
+
+polenta. œuf. yaourt grec. oignons verts. feta. cheddar
+---
+
+# La frittata à la feta de Kat
+
+## Commentaire
+
+« Tout devient encore meilleur avec de la feta » : cette frittata aux épinards et à l'aneth cache un bloc entier de feta en son centre. Parfaite l'été pour un pique-nique, en variant les herbes (ciboulette, coriandre). Se sert tiède ou à température ambiante.
+
+*Préparation : 5 min — Cuisson : 30 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 à 6 personnes*
+
+- 8 gros œufs
+- 3 cuil. à soupe d'huile d'olive
+- 1 oignon, finement haché (180 g)
+- 1½ cuil. à café de graines de cumin, écrasées grossièrement
+- 120 g de jeunes épinards
+- 45 g d'aneth, finement haché + un peu pour la garniture
+- 200 g de feta
+- ¼ cuil. à café de flocons de piment d'Alep
+- Quartiers de citron vert, pour servir
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 170 °C en chaleur tournante (190 °C en chaleur statique).
+2. Battez les œufs avec ½ cuillère à café de sel et une bonne pincée de poivre, puis réservez.
+3. Versez l'huile dans une sauteuse de 17 cm de diamètre allant au four, puis faites-la chauffer à feu moyen-vif. Ajoutez l'oignon, le cumin et ¼ de cuillère à café de sel. Laissez cuire environ 5 min en remuant de temps en temps, jusqu'à ce que les oignons soient translucides. Incorporez les épinards en deux ou trois fois, puis ajoutez l'aneth et poursuivez la cuisson pendant 5 min, jusqu'à ce que les feuilles commencent à flétrir.
+4. Versez les œufs dans la poêle et mélangez-les à la fourchette avec les épinards et les herbes. Placez le bloc de feta au centre en l'immergeant aux trois quarts, puis enfournez pour 15 à 20 min, jusqu'à ce que le mélange soit pris. Sortez la poêle du four et réglez celui-ci en position gril. Quand le four est bien chaud, enfournez de nouveau la frittata sur la grille supérieure et laissez griller environ 2 min, jusqu'à ce que le dessus soit doré et que la feta commence à gratiner.
+5. Avec une spatule, décollez la frittata de la sauteuse, puis transférez-la délicatement sur un plat de service. Saupoudrez d'aneth et de flocons de piment, puis servez chaud ou à température ambiante, accompagné de quartiers de citron vert.
+
+## Noms ingrédients
+
+œuf. oignons. épinards. aneth. feta. citrons verts. piment d'Alep
+---
+
+# Tomates rôties au zaatar et au mascarpone
+
+## Commentaire
+
+Inspiré des tomates crémeuses sur toast de Simon Hopkinson. Toutes les variétés de tomates conviennent, à condition qu'elles soient bien mûres. Se déguste chaude de préférence : au brunch avec le soda bread aux herbes et au zaatar, ou en déjeuner avec une laitue beurre aux pignons de pin.
+
+*Préparation : 5 min — Cuisson : 25 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 300 g de mascarpone
+- 5 cl de crème double
+- 3 gousses d'ail : 1 gousse écrasée, 2 gousses émincées
+- 2 cuil. à café de fécule de maïs
+- 600 g de tomates mûres, coupées en deux, en quartiers ou en tranches épaisses (selon leur taille)
+- 1 cuil. à soupe de zaatar
+- 1½ cuil. à soupe d'huile d'olive
+- 1 cuil. à café de feuilles de thym
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique).
+2. Mélangez dans un grand plat de cuisson rond (26 à 28 cm de diamètre) le mascarpone, la crème, la gousse d'ail écrasée, la fécule de maïs et ¼ de cuillère à café de sel. Lissez la surface et déposez les tomates par-dessus, face coupée vers le haut. Salez (¼ de cuillère à café de sel) et poivrez généreusement, puis parsemez de zaatar et d'ail émincé. Arrosez de 1 cuillère à soupe d'huile et enfournez pour environ 25 min, jusqu'à ce que les tomates soient fondantes et que la crème commence à dorer et bouillonne sur le pourtour. Laissez reposer 5 min avant de servir, en arrosant la préparation avec l'huile restante (½ cuillère à soupe) et en la saupoudrant de thym.
+
+## Noms ingrédients
+
+mascarpone. ail. tomate. zaatar
+---
+
+# Soda bread aux herbes et au zaatar
+
+## Commentaire
+
+Pain express sans pétrissage ni levée préalable, au cheddar, à la ciboulette et au zaatar, cuit en cocotte en fonte. Mieux vaut peu travailler la pâte : une texture rustique est souhaitable. Meilleur le jour même ; les restes se grillent le lendemain et se servent avec du beurre salé.
+
+*Préparation : 10 min — Cuisson : 40 à 45 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 500 g de farine blanche + un peu pour le plan de travail
+- 1½ cuil. à café de bicarbonate de soude alimentaire
+- 1 cuil. à café de sel de mer fin
+- ¼ de cuil. à café de poivre noir
+- 1½ cuil. à soupe de zaatar
+- 100 g de cheddar affiné, râpé grossièrement + 35 g pour saupoudrer le pain
+- 15 g de ciboulette, finement hachée
+- 15 g d'aneth, finement haché (facultatif)
+- 38,5 cl de babeurre
+- 2 cuil. à soupe d'huile d'olive
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 230 °C en chaleur tournante (250 °C en chaleur statique) en y plaçant une cocotte en fonte (avec son couvercle), qui va préchauffer en même temps.
+2. Mélangez les 8 premiers ingrédients dans un récipient et creusez un puits au centre. Versez dans ce creux le babeurre et 1 cuillère à soupe d'huile, puis mélangez à la main jusqu'à obtention d'une pâte grumeleuse et assez collante. Transférez-la sur un plan de travail légèrement fariné, farinez vos mains et rassemblez délicatement la pâte sans trop la pétrir : inutile de chercher à obtenir une texture parfaitement lisse.
+3. Posez la pâte sur une feuille de papier sulfurisé et aplatissez-la délicatement pour former un disque d'environ 17 cm de diamètre sur 4 à 5 cm d'épaisseur. Avec un grand couteau, entaillez le dessus en formant une croix assez profonde (jusqu'à 2 cm du fond). Sortez la cocotte du four et, en vous aidant du papier sulfurisé, faites glisser délicatement le pain dans le récipient. Arrosez avec l'huile restante (1 cuillère à soupe) et saupoudrez du reste de fromage. Couvrez et enfournez pour 25 min, puis retirez le couvercle et baissez la température du four à 210 °C en chaleur tournante (230 °C en chaleur statique). Enfournez de nouveau pour 15 à 20 min, jusqu'à ce que le pain soit doré. Pour vérifier la cuisson, tapotez la base : cela doit sonner creux.
+4. Laissez refroidir environ 1 h sur une grille, avant de le servir encore tiède.
+
+## Noms ingrédients
+
+zaatar. cheddar. ciboulette. aneth
+---
+
+# Breakfast patatas
+
+## Commentaire
+
+Rencontre de deux classiques espagnols : les patatas a lo pobre (pommes de terre) et les huevos rotos (œufs cassés). Version au four plutôt qu'à la poêle, pour nourrir facilement une grande tablée. Une mandoline facilite la découpe des pommes de terre et des échalotes.
+
+*Préparation : 10 min — Cuisson : 1 h 05*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 1 kg de pommes de terre à chair farineuse (Yukon Gold ou Bintje), avec la peau, coupées en fines tranches
+- 2 poivrons rouges, épépinés et coupés en fines lanières (300 g)
+- 4 brins d'origan
+- 3 échalotes bananes, émincées (200 g)
+- 1 tête d'ail (éliminer 1 cm au sommet pour exposer les gousses)
+- 1 cuil. à café de paprika doux fumé
+- 15 cl d'huile d'olive
+- 6 œufs
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 190 °C en chaleur tournante (210 °C en chaleur statique).
+2. Disposez tous les ingrédients, à l'exception des œufs, sur une grande plaque à rôtir (environ 28 x 40 x 4 cm), avec 1¼ cuillère à café de sel et beaucoup de poivre. Mélangez bien, puis enfournez pour 30 min. Sortez la plaque du four, retournez les légumes et enfournez de nouveau pour 30 min, en retournant une dernière fois les légumes à mi-cuisson : les pommes de terre doivent être dorées et tendres, les poivrons et les échalotes bien grillés. Sortez la plaque du four, pressez les gousses d'ail pour en extraire la pulpe, puis incorporez délicatement cette dernière aux légumes rôtis.
+3. Cassez les œufs dans un récipient muni d'un bec verseur, assaisonnez d'une pincée de sel et d'un peu de poivre, puis battez-les légèrement à la fourchette : il s'agit simplement de percer les jaunes. Creusez quelques nids dans le mélange aux pommes de terre pour y verser les œufs. Enfournez de nouveau pour 5 min, jusqu'à ce que les œufs soient juste pris.
+
+## Noms ingrédients
+
+pomme de terre. poivron rouge. échalotes. ail. œuf
+---
+
+# Granola de base
+
+## Commentaire
+
+Un granola volontairement minimaliste, à enrichir librement de fruits secs, d'épices ou d'autres oléagineux ajoutés au mélange refroidi. Il accompagne aussi bien un yaourt du petit déjeuner qu'une crème glacée, et se conserve au moins 6 semaines dans un récipient hermétique.
+
+*Préparation : 5 min — Cuisson : 1 h 15*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 800 g environ*
+
+- 275 g de gros flocons d'avoine
+- 150 g de noisettes blanchies
+- 25 g de graines de sésame
+- 50 g de graines de courge
+- 50 g de graines de tournesol
+- 11 cl d'huile d'olive
+- 85 g de sucre demerara
+- 8,5 cl de sirop d'érable
+- 3 cuil. à soupe de tahin
+- 1 à 2 bananes bien mûres, finement écrasées (150 g)
+- 2 cuil. à café de pâte ou d'extrait de vanille
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 140 °C en chaleur tournante (160 °C en chaleur statique).
+2. Mélangez dans un saladier les flocons d'avoine, les noisettes, les graines et ½ cuillère à café de sel.
+3. Versez dans une petite casserole l'huile, le sucre et le sirop d'érable, puis faites chauffer le mélange à feu moyen-doux. Laissez cuire environ 5 min en remuant de temps en temps, jusqu'à ce que le sucre soit fondu (l'huile peut se séparer en surface, mais ce n'est pas grave). Incorporez le tahin, la banane et la vanille en fouettant jusqu'à obtention d'une préparation homogène, puis versez ce mélange dans le saladier contenant les flocons d'avoine. Remuez bien, puis étalez le tout sur une grande plaque à rôtir recouverte de papier sulfurisé. Enfournez pour 1 h 10, en remuant toutes les 15 à 20 min, jusqu'à ce que le mélange soit doré et commence à croustiller. Laissez-le refroidir complètement (il va encore gagner en croquant) avant de le transférer dans un bocal ou un récipient hermétique.
+
+## Noms ingrédients
+
+noisettes. tahin. bananes
+<!-- flocons d'avoine absents de la liste -->
+---
+
+# Pancakes du week-end et sirop de dattes au beurre
+
+## Commentaire
+
+Des pancakes moelleux, servis avec un sirop de dattes émulsionné au beurre. Ils se conservent jusqu'à 3 jours au réfrigérateur (plus au congélateur) et se réchauffent à sec à la poêle. À défaut de babeurre, mélangez 35 cl de lait entier avec 2,5 cl de jus de citron ou de vinaigre de vin blanc et laissez cailler 15 min.
+
+*Préparation : 10 min — Cuisson : 25 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 22 pancakes environ*
+
+- 35 cl de babeurre
+- 3 œufs : 2 œufs entiers + 1 blanc d'œuf
+- 70 g de beurre doux, fondu
+- 1 cuil. à café de pâte ou d'extrait de vanille
+- 250 g de farine
+- 40 g de sucre en poudre
+- 2 cuil. à café de levure chimique
+- ½ cuil. à café de bicarbonate de soude alimentaire
+- Huile végétale, pour la cuisson
+- Sel de mer fin
+
+### Sirop de dattes au beurre
+
+- 75 g de sirop de dattes
+- 75 g de beurre doux, en petits cubes
+
+---
+
+## Déroulé de la recette
+
+1. Dans un récipient muni d'un bec verseur, mélangez au fouet le babeurre, les œufs entiers, le blanc d'œuf, le beurre fondu et la vanille.
+2. Dans un grand récipient, mélangez les ingrédients secs avec ¾ de cuillère à café de sel. Creusez un puits au centre et versez le mélange aux œufs battus. Fouettez la préparation pour incorporer les ingrédients (il peut rester quelques petits grumeaux). Laissez la pâte reposer 5 min pour qu'elle épaississe.
+3. Pendant ce temps, mélangez dans une casserole le sirop de dattes, une pincée de sel et 2 cuillères à soupe d'eau, puis faites chauffer à feu moyen. Quand le mélange arrive à ébullition, incorporez le beurre en plusieurs fois, jusqu'à obtention d'une émulsion. Réservez au chaud.
+4. Faites chauffer une grande poêle antiadhésive à feu moyen. Quand elle est chaude, badigeonnez-la d'huile et déposez-y 3 à 4 cuillères à soupe de pâte, en les espaçant. Laissez cuire 2 à 3 min, jusqu'à ce que la pâte commence à gonfler et que des bulles se forment à la surface. Retournez les pancakes et laissez-les cuire 30 à 60 s : ils doivent être souples au toucher. Transférez-les sur une grille (ou gardez-les au chaud dans un four à basse température) et faites cuire le reste des pancakes. Servez avec le sirop de dattes au beurre.
+
+## Noms ingrédients
+
+œuf. dattes
+
+---
+
+# Beignets de patates douces
+
+## Commentaire
+
+Beignets croustillants et dorés qui réconcilient les enfants avec la patate douce. À servir avec de la crème aigre et une shatta verte, ou au brunch avec des œufs au plat, du bacon ou du halloumi frit et de l'avocat. Ils se congèlent 1 mois (ou se gardent 3 jours au réfrigérateur) et se réchauffent au four ou à la poêle.
+
+*Préparation : 10 min — Cuisson : 1 h 10*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour environ 18 beignets*
+
+- 2 patates douces, piquées en plusieurs points à la fourchette (550 g)
+- 75 g de farine à levure incorporée
+- 50 g de parmesan, finement râpé
+- 2 oignons verts, émincés
+- 1 œuf, battu
+- 12,5 cl d'huile végétale, pour la cuisson
+- Sel de mer en flocons
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique).
+2. Disposez les patates douces sur une plaque à rôtir recouverte de papier sulfurisé et enfournez-les pour environ 50 min, jusqu'à ce qu'elles soient cuites à cœur. Fendez-les en deux dans la longueur pour laisser s'échapper la vapeur, puis laissez-les refroidir.
+3. Retirez la chair (vous en obtiendrez environ 350 g) et placez-la dans un saladier avec la farine, le parmesan, les oignons verts, l'œuf, ½ cuillère à café de sel et une bonne quantité de poivre. Écrasez le tout à la fourchette. Le mélange sera assez collant.
+4. Faites chauffer l'huile à feu moyen-vif dans une grande poêle antiadhésive. Déposez quelques cuillerées à soupe bombées de pâte dans la poêle, en les aplatissant légèrement avec le dos de la cuillère, puis faites cuire les beignets environ 4 min, en les retournant à mi-cuisson, jusqu'à ce qu'ils soient dorés des deux côtés. Transférez-les sur une assiette recouverte de papier absorbant (ou gardez-les au chaud dans un four à basse température) et saupoudrez d'une pincée de sel en flocons. Répétez l'opération avec le reste de la pâte. Servez chaud ou à température ambiante.
+
+## Noms ingrédients
+
+patate douce. parmesan. oignons verts. œuf
+---
+
+# Beignets de chou-fleur et coriandre
+
+## Commentaire
+
+Réinterprétation des beignets de chou-fleur de Sami Tamimi. À glisser dans une pita ou à accompagner de condiments variés : mayonnaise verte, sauce shatta ou chaat masala. Se servent chauds ou à température ambiante.
+
+*Préparation : 15 min — Cuisson : 30 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour environ 16 beignets*
+
+- 500 g de chou-fleur, en bouquets
+- 250 g d'épinards surgelés entiers, décongelés et bien égouttés (100 g)
+- 1 oignon, émincé (180 g)
+- 3 gousses d'ail, écrasées
+- 20 g de gingembre, pelé et finement râpé
+- 60 g de coriandre, hachée grossièrement
+- 1½ cuil. à café de sirop d'érable
+- 1 œuf, battu
+- 120 g de farine à levure incorporée
+- 50 cl d'huile de tournesol, pour la cuisson
+- Sel de mer en flocons
+- Quartiers de citron, pour servir
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Placez le chou-fleur dans une sauteuse de taille moyenne et ajoutez 10 cl d'eau. Portez à ébullition à feu vif, puis laissez cuire environ 5 min, en retournant les bouquets plusieurs fois, jusqu'à ce qu'ils soient juste tendres et que toute l'eau soit évaporée. Laissez-les refroidir, puis coupez-les en petits morceaux d'environ 5 mm. Transférez-les dans un saladier avec les huit ingrédients suivants, ajoutez 1½ cuillère à café de sel et une bonne pincée de poivre, puis mélangez bien. Humidifiez vos mains, puis divisez le mélange en portions d'environ 60 g, que vous pressez doucement pour que le mélange s'agglomère.
+2. Essuyez la sauteuse avec du papier absorbant pour qu'elle soit parfaitement sèche, puis versez l'huile et faites-la chauffer à feu moyen-vif. Quand elle est bien chaude, faites frire les beignets par lots de quatre pendant 6 min environ, en les retournant à mi-cuisson, jusqu'à ce qu'ils soient dorés des deux côtés. Transférez-les sur une grille (ou gardez-les au chaud dans un four à basse température) et saupoudrez-les d'une pincée de sel de mer en flocons. Préparez le reste des beignets. Servez avec les quartiers de citron.
+
+## Noms ingrédients
+
+chou-fleur. épinards. oignons. ail. gingembre. coriandre. œuf. citrons
+---
+
+# Pommes de terre rôties au chaat masala
+
+## Commentaire
+
+Le mélange d'épices chaat masala (sel noir, amchur – poudre de mangue) fait tout le charme de ces pommes de terre rôties croustillantes. À défaut, le remplacer par un mélange Gunpowder ou du curry en poudre. En en-cas ou en accompagnement, nature ou avec un chutney de mangue et une salsa verde.
+
+*Préparation : 10 min — Cuisson : 1 h 25*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 1,5 kg de pommes de terre à chair farineuse (Yukon Gold ou Bintje), pelées et coupées en morceaux de 4 à 5 cm
+- 12,5 cl d'huile de tournesol, pour la cuisson
+- 3 tiges de feuilles de curry (environ 30 feuilles)
+- 1½ cuil. à soupe de mélange chaat masala
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Placez les pommes de terre dans une grande casserole et couvrez-les d'eau. Ajoutez 1 cuillère à soupe de sel et portez à ébullition à feu vif. Réduisez à feu moyen et laissez mijoter 10 à 12 min, jusqu'à ce que les pommes de terre soient partiellement cuites. Égouttez-les dans une passoire et remettez-les dans la casserole bien sèche, puis laissez-les tiédir un peu. Agitez vigoureusement la casserole pour obtenir des morceaux aux bords irréguliers.
+2. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique).
+3. Faites chauffer l'huile dans une petite casserole à feu moyen. Ajoutez les feuilles de curry et laissez-les frire environ 10 s, jusqu'à ce qu'elles soient croustillantes (attention aux projections d'huile brûlante !). Filtrez l'huile pour l'étaler sur une grande plaque à rôtir (réservez les feuilles de curry). Ajoutez les pommes de terre sur la plaque et remuez pour bien les enrober d'huile. Faites-les rôtir entre 1 h et 1 h 10, jusqu'à ce qu'elles soient dorées et croustillantes, en les remuant plusieurs fois pendant la cuisson. Saupoudrez-les de chaat masala et garnissez-les de feuilles de curry frites. Mélangez délicatement et servez.
+
+## Noms ingrédients
+
+pomme de terre. feuilles de curry
+---
+
+# Camembert rôti au miel et 'nduja
+
+## Commentaire
+
+Un camembert fondant nappé de 'nduja au miel, pensé pour les grandes occasions mais aussi parfait en entrée à partager à deux. Se marie à la poire, mais aussi aux bâtonnets de carotte ou de céleri, voire au raisin noir. La pâte Ve-Du-Ya de Belazu en est une bonne alternative végétalienne.
+
+*Préparation : 5 min — Cuisson : 20 à 25 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 2 à 4 personnes*
+
+- 50 g de 'nduja (ou de pâte Ve-Du-Ya)
+- 1 cuil. à café d'huile d'olive
+- 5 g de romarin, haché grossièrement
+- 1 cuil. à soupe de miel liquide
+- 1 cuil. à café de vinaigre de vin rouge
+- ¼ cuil. à café de graines de fenouil, légèrement écrasées
+- 1 camembert (250 g), dans une boîte en bois
+- Sel de mer en flocons
+
+### Pour servir
+
+- Pain frais
+- 1 poire Conférence, coupée en quartiers
+- 1 endive, les feuilles séparées
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Mettez dans une petite casserole la 'nduja, l'huile et le romarin, puis faites chauffer le mélange à feu moyen-vif. Quand le mélange grésille, baissez à feu moyen et laissez cuire 3 min en remuant de temps en temps. Retirez du feu et incorporez le miel, le vinaigre et 1 cuillère à café d'eau.
+3. Dans un bol, mélangez les graines de fenouil avec ¼ de cuillère à café de sel de mer en flocons.
+4. Retirez l'emballage du camembert (il contient du plastique et ne peut pas passer au four). Remettez le fromage dans sa boîte, incisez le dessus en formant un quadrillage, puis placez-le dans un plat de cuisson. Avec une cuillère, étalez le mélange à la 'nduja sur le camembert. Enfournez pour 15 à 20 min, jusqu'à ce que le fromage bouillonne. Sortez-le du four et saupoudrez-le de sel au fenouil. Servez immédiatement, avec le pain, la poire et les feuilles d'endives, à tremper dans le fromage coulant.
+
+## Noms ingrédients
+
+camembert. nduja. miel. pain. poire. endives
+---
+
+# Dip de maïs au fromage et salsa aux piments de Padrón
+
+## Commentaire
+
+Inspiré du réconfortant corn cheese coréen : un dip de maïs au fromage, relevé d'une salsa de piments de Padrón grillés. Idéal pour une fête, avec des chips de maïs et des crudités en bâtonnets. Il se prépare la veille ; il ne reste qu'à le passer au four pour le servir bien chaud.
+
+*Préparation : 15 min — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+### Salsa aux piments de Padrón
+
+- 130 g de piments de Padrón, sans la queue
+- 2 cuil. à soupe d'huile d'olive
+- 2 piments jalapeño frais, finement hachés (40 g)
+- 2 oignons verts, finement émincés, blancs et verts séparés
+- 1 citron vert : 1 cuil. à café de zeste finement râpé + 1 cuil. à soupe de jus
+- 10 g de feuilles de coriandre, finement hachées
+- Sel de mer fin
+
+### Dip de maïs au fromage
+
+- 200 g de maïs doux en conserve, égoutté
+- ½ cuil. à café de fécule de maïs
+- 70 g de mozzarella ferme, râpée
+- 70 g de cheddar, râpé
+- 50 g de mayonnaise
+- 70 g de crème fraîche
+
+---
+
+## Déroulé de la recette
+
+1. Commencez par préparer la salsa. Préchauffez le four en position gril.
+2. Disposez les piments de Padrón sur une plaque à rôtir et badigeonnez-les d'huile. Faites-les griller 5 min, en les retournant une fois, jusqu'à ce qu'ils soient boursouflés et légèrement brûlés. Laissez-les refroidir, puis hachez-les grossièrement et mélangez-les avec la moitié des piments jalapeños, les tiges des oignons verts, le zeste et le jus de citron vert, la coriandre et ⅛ de cuillère à café de sel. Réservez. Laissez le gril allumé.
+3. Mélangez dans le bol d'un robot le blanc des oignons, le reste des piments jalapeños et tous les ingrédients du dip. Ajoutez ¾ de cuillère à café de sel, puis mixez jusqu'à ce que le mélange soit grossièrement haché. Transférez-le dans un plat de cuisson de taille moyenne et enfournez-le pour environ 7 min, jusqu'à ce que la préparation bouillonne et soit bien dorée. Servez chaud, arrosé de salsa.
+
+## Noms ingrédients
+
+piment jalapeño. oignons verts. citrons verts. coriandre. maïs. mozzarella. cheddar
+<!-- piments de Padrón absents de la liste -->
+---
+
+# Choux-raves con chorizo
+
+## Commentaire
+
+Variante des papas con chorizo, un plat mexicain du petit déjeuner, ici aux choux-raves. Convient aussi bien au brunch qu'à la garniture de tacos : pour une soirée tacos, servir avec le dip de maïs au fromage, de la crème aigre, du fromage râpé, des tortillas de maïs chaudes et du guacamole. Utiliser un chorizo à cuire, plus moelleux que le chorizo sec.
+
+*Préparation : 10 min — Cuisson : 45 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 à 6 personnes*
+
+- 280 g de chorizo frais à cuire (doux ou piquant), sans boyau, coupé en morceaux
+- 3 à 4 choux-raves, pelés et coupés en dés de 1 cm (750 g)
+- 1 gros oignon rouge, émincé (180 g)
+- 2 cuil. à café de graines de cumin, légèrement écrasées
+- 1 cuil. à café d'origan séché
+- 1 cuil. à soupe de vinaigre de xérès ou de vin rouge
+- 15 g de coriandre, hachée grossièrement
+- 3 cuil. à soupe de crème double
+- Salsa verde (facultatif), pour servir
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Déposez le chorizo dans une grande sauteuse antiadhésive que vous placez à feu moyen-vif. Il faut compter environ 5 min pour que la sauteuse soit bien chaude ; pendant ce temps, émiettez le chorizo avec une cuillère et laissez-le rendre une partie de sa graisse. Dès qu'il commence à grésiller, ajoutez les choux-raves, l'oignon, le cumin, l'origan, ¼ de cuillère à café de sel et une bonne dose de poivre. Couvrez et laissez cuire 35 à 40 min à feu moyen en remuant régulièrement, jusqu'à ce que le mélange soit caramélisé. Retirez la sauteuse du feu et incorporez le vinaigre, la coriandre et 2 cuillerées à soupe de crème.
+2. Arrosez la poêlée avec la crème restante et servez avec la salsa verde (facultatif).
+
+## Noms ingrédients
+
+chorizo. chou-rave. oignons rouges. coriandre
+---
+
+# Haricots aux épices et condiments
+
+## Commentaire
+
+Pratique à garder au réfrigérateur : des haricots assaisonnés à l'ail noir et au citron confit. Ramenés à température ambiante, on les étale sur des toasts ou des tranches de soda bread, on les sert en mezze ou en accompagnement d'un poulet rôti ou d'un poisson grillé. Préférer des haricots en bocal, plus tendres et fondants.
+
+*Préparation : 5 min — Cuisson : 5 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 8 cl d'huile d'olive
+- 2 citrons confits, coupés en deux, épépinés et finement hachés (40 g)
+- 2 gousses d'ail, finement émincées
+- 15 g d'ail noir, finement haché
+- ⅛ cuil. à café de curcuma moulu
+- 1 bocal de haricots cannellini, égouttés et rincés (poids égoutté 400 g)
+- ½ cuil. à soupe de dukkah (du commerce ou recette p. 291), pour servir
+- Quartiers de citron, pour servir
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Dans une casserole de taille moyenne, versez l'huile, ajoutez les citrons confits, l'ail émincé, l'ail noir et le curcuma, puis faites chauffer le mélange à feu moyen. Portez à ébullition et laissez mijoter environ 5 min, jusqu'à ce que les citrons soient ramollis et que l'ail dégage son parfum. Ajoutez les haricots, une pincée de sel et un peu de poivre, puis laissez infuser environ 5 min pour que les saveurs se répandent.
+2. Transférez les haricots dans un plat de service, parsemez de dukkah et servez avec les quartiers de citron.
+
+## Noms ingrédients
+
+citron confit. ail. ail noir. haricots cannellini. citrons
+---
+
+# Dip aux haricots blancs et huile de Kalamata
+
+## Commentaire
+
+Ici, le plaisir de « saucer » est à l'honneur. À servir à l'apéritif ou dans un buffet. L'huile de Kalamata se prête aux variations : tomates séchées, anchois ou autre légume grillé. Le dip et l'huile se préparent 2 jours à l'avance.
+
+*Préparation : 10 min — Cuisson : 20 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+### Huile de Kalamata
+
+- 10 cl d'huile d'olive
+- 85 g de poivrons rouges grillés en bocal, égouttés et hachés
+- 3 gousses d'ail, émincées
+- 20 g de câpres, hachées grossièrement
+- 30 g d'olives de Kalamata, dénoyautées et grossièrement hachées
+- 25 g de pignons de pin
+- 1 cuil. à café de graines de fenouil, légèrement écrasées
+- 1 cuil. à café d'origan séché
+- 1 cuil. à café de flocons de piment d'Alep
+- ½ cuil. à café de paprika doux fumé
+- ½ cuil. à café de sucre (facultatif)
+- 1 cuil. à café de vinaigre de xérès (ou de vin rouge, ou de cidre)
+- Sel de mer fin
+
+### Dip aux haricots blancs
+
+- 700 g de haricots blancs, rincés (poids égoutté 500 g)
+- 1 gousse d'ail, écrasée
+- 2 cuil. à soupe d'huile d'olive
+
+---
+
+## Déroulé de la recette
+
+1. Pour préparer l'huile de Kalamata, mettez tous les ingrédients dans une poêle de taille moyenne, avec ⅛ de cuillère à café de sel. Faites chauffer à feu moyen-vif, puis baissez à feu moyen-doux et laissez cuire 15 à 20 min, jusqu'à ce que le mélange embaume.
+2. Placez tous les ingrédients du dip dans le bol d'un robot, avec 3 cuillerées à soupe d'eau et une pincée de sel. Mixez jusqu'à obtention d'une texture lisse, puis étalez le mélange dans un plat de service. Arrosez d'huile de Kalamata et servez.
+
+## Noms ingrédients
+
+poivron rouge. ail. câpres. olives de Kalamata. haricots blancs. piment d'Alep
+---
+
+# Chou-fleur rôti aux deux houmous
+
+## Commentaire
+
+Les pois chiches noirs (kala chana) sont plus fermes que les blancs, avec une fine saveur de noisette, et leur couleur sombre contraste joliment avec le houmous crémeux. Ce plat accompagne parfaitement un poulet ou un agneau rôti. Tout peut se préparer à l'avance si on le sert à température ambiante. À servir avec des pains plats.
+
+*Préparation : 10 min — Cuisson : 25 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 15 cl d'huile d'olive + un peu pour servir
+- 3 brins de feuilles de curry (environ 30 feuilles)
+- 570 g de pois chiches noirs en bocal (ou de pois chiches blancs), égouttés, rincés et séchés (poids égoutté 400 g)
+- ½ chou-fleur, coupé en petits bouquets (400 g)
+- 1 gros oignon, pelé et coupé en huit (200 g)
+- 4 cuil. à café de garam masala
+- 1 cuil. à café de curcuma moulu
+- 1½ cuil. à café d'oignon en poudre
+- 1 cuil. à café d'ail en poudre
+- ½ cuil. à café de sucre en poudre
+- 2 cuil. à café de fécule de maïs
+- 2 cuil. à café de jus de citron
+- 200 g de houmous, du commerce ou fait maison
+- ¼ cuil. à café de mélange chaat masala, pour la finition (facultatif)
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Faites chauffer l'huile dans une petite casserole à feu moyen. Ajoutez les feuilles de curry et laissez-les frire 10 s environ jusqu'à ce qu'elles soient croustillantes (attention aux projections d'huile brûlante !). Filtrez l'huile en l'étalant sur une grande plaque à rôtir. Réservez les feuilles de curry.
+3. Déposez sur la plaque à rôtir les neuf ingrédients suivants et 1 cuillerée à café de sel, puis mélangez bien. Enfournez pour 20 à 25 min en remuant à mi-cuisson, jusqu'à ce que les légumes soient caramélisés. Incorporez le jus de citron et laissez refroidir légèrement.
+4. Étalez le houmous sur un plat de service, puis ajoutez la garniture aux pois chiches et saupoudrez de chaat masala (facultatif). Parsemez de feuilles de curry et arrosez généreusement d'huile d'olive.
+
+## Noms ingrédients
+
+houmous. feuilles de curry. pois chiches. chou-fleur. oignons
+---
+
+# Omelette croustillante
+
+## Commentaire
+
+Née d'une recette improvisée pour enfants par Clodagh : des œufs, un demi-paquet de chips… un clin d'œil à la tortilla espagnole. Prévue pour une personne, les quantités se doublent facilement.
+
+*Préparation : 5 min — Cuisson : 5 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 1 personne*
+
+- 2 œufs
+- 35 g de chips, grossièrement écrasées
+- 10 g de beurre doux
+- 30 g de mozzarella ferme, finement râpée + un peu pour servir
+- Ketchup ou shatta rouge, pour servir (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Battez les œufs avec une pincée de sel et une bonne pincée de poivre, puis incorporez 20 g de chips.
+2. Faites fondre le beurre à feu moyen-doux dans une petite poêle antiadhésive. Versez les œufs battus, ajoutez la moitié de la mozzarella et laissez cuire 2 à 3 min, jusqu'à ce que le mélange commence à prendre. À l'aide d'une spatule en caoutchouc, roulez délicatement l'omelette et faites-la glisser dans une assiette.
+3. Garnissez l'omelette des 15 g de chips restants et du reste de mozzarella. Poivrez légèrement, puis servez avec du ketchup ou de la shatta (facultatif).
+
+## Noms ingrédients
+
+œuf. mozzarella
+
+---
+
+# Salade d'œufs
+
+## Commentaire
+
+L'incarnation de la cuisine simple : une salade d'œufs préparée à l'avance, à glisser dans un sandwich ou à poser sur une pomme de terre cuite au four. Elle contient du céleri, pour le croquant (facultatif pour qui ne l'apprécie pas). À servir avec son condiment au piment préféré.
+
+*Préparation : 10 min — Cuisson : 8 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 6 gros œufs
+- 1 cuil. à soupe d'huile d'olive
+- 100 g de mayonnaise
+- 50 g de yaourt grec
+- 1 cuil. à café de moutarde de Dijon
+- 3 oignons verts, émincés
+- 100 g de céleri branche, émincé
+- 15 g d'aneth, ciselé
+- Shatta verte, pour servir (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Portez de l'eau à ébullition dans une casserole, puis plongez-y délicatement les œufs et laissez-les cuire 8 min.
+2. Égouttez les œufs et passez-les sous l'eau froide pour les refroidir, puis écalez-les. Hachez-les grossièrement (ou râpez-les grossièrement avec la face à gros trous d'une râpe verticale), puis mettez-les dans un saladier avec le reste des ingrédients. Ajoutez ½ cuillère à café de sel et poivrez généreusement. Mélangez bien et conservez au réfrigérateur jusqu'au moment de servir, accompagné de shatta verte (facultatif).
+
+## Noms ingrédients
+
+œuf. yaourt grec. oignons verts. céleri. aneth
+---
+
+# Aubergines au gingembre et oignons verts
+
+## Commentaire
+
+Inspirée du baba ganoush, cette purée d'aubergines offre un mélange de saveurs sucrées-pimentées, en hommage aux aubergines à la vapeur de Plenty More. Idéale pour un assortiment de petits plats. L'huile aux oignons verts restante se garde une semaine au réfrigérateur : parfaite pour napper un poulet ou un poisson rôti, une omelette ou un simple bol de riz.
+
+*Préparation : 10 min — Repos : 30 min — Cuisson : 1 h*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes en assortiment*
+
+- 4 aubergines (1,2 kg)
+- 7,5 cl d'huile de tournesol
+- 5 à 6 oignons verts, émincés (60 g)
+- 20 g de gingembre, pelé et râpé
+- 1½ cuil. à soupe d'huile de sésame
+- ½ citron, coupé en fines rondelles, épépiné et haché finement avec la peau (50 g)
+- 4 gousses d'ail, émincées
+- 5 g de feuilles de coriandre, grossièrement hachées + un peu pour servir
+- 1 cuil. à soupe de tahin, pour servir
+- 1 cuil. à soupe de kecap manis (sauce soja sucrée et pimentée), pour servir
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four en position gril.
+2. Piquez les aubergines à la fourchette, disposez-les sur une plaque à rôtir recouverte de papier d'aluminium, puis enfournez-les pour 45 min, en les retournant deux ou trois fois, jusqu'à ce qu'elles soient carbonisées et fondantes. Déposez-les dans une passoire placée au-dessus d'un saladier et laissez-les tiédir. Prélevez la chair à la cuillère et laissez-la égoutter 30 min. Hachez-la ensuite finement (vous obtiendrez environ 370 g de purée d'aubergines) et placez-la dans un récipient. Incorporez 1 cuillère à soupe d'huile de tournesol et ½ cuillère à café de sel, puis réservez.
+3. Mettez les oignons verts, le gingembre et l'huile de sésame dans un bol résistant à la chaleur, puis réservez.
+4. Mélangez dans une casserole l'huile de tournesol restante (6 cl), le citron et l'ail, puis faites chauffer à feu moyen. Dès que le mélange commence à frémir, réduisez à feu moyen-doux et laissez cuire environ 15 min en remuant régulièrement, jusqu'à ce que le mélange soit doré. Versez-le aussitôt dans le bol contenant les oignons verts et le gingembre. Ajoutez ¼ de cuillère à café de sel et laissez refroidir. Incorporez la coriandre.
+5. Pour servir, étalez la purée d'aubergines dans un plat, puis arrosez-la de tahin et de kecap manis. Garnissez d'huile aux oignons verts et de feuilles de coriandre.
+
+## Noms ingrédients
+
+aubergines. oignons verts. gingembre. citrons. ail. coriandre. tahin
+---
+
+# Soupe de poireaux et céleri-rave aux herbes
+
+## Commentaire
+
+Variante légère de la soupe poireaux-pommes de terre, avec du céleri-rave à la place des pommes de terre, beaucoup d'herbes et du kéfir pour la note acide. Elle se conserve 4 jours au réfrigérateur et plusieurs semaines au congélateur. Astuce : gardez les croûtes de parmesan (au congélateur) pour ajouter une note d'umami à vos soupes, ragoûts et risottos.
+
+*Préparation : 10 min — Cuisson : 30 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 6 cl d'huile d'olive + un peu pour servir
+- 25 g de beurre doux
+- 500 g de poireaux, coupés en deux dans la longueur et émincés
+- 1 céleri-rave, coupé en morceaux de 1 cm (500 g)
+- 4 gousses d'ail, écrasées
+- 1 cuil. à soupe de miso blanc
+- 1½ cuil. à café de cumin moulu
+- 60 g de parmesan, finement râpé + la croûte
+- 25 g de coriandre, hachée grossièrement
+- 25 g de persil, haché grossièrement
+- 2 cuil. à soupe de jus de citron
+- 6 cl de kéfir (ou de babeurre), pour servir
+- Zaatar, pour servir (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Faites chauffer l'huile et le beurre à feu moyen-vif dans une grande casserole. Ajoutez les poireaux et faites-les cuire 10 min, jusqu'à ce qu'ils soient tendres et commencent à dorer. Ajoutez le céleri-rave, l'ail, le miso et le cumin, puis laissez cuire encore 5 min. Ajoutez la croûte de parmesan, 1,25 l d'eau, 1¾ cuillère à café de sel et une bonne quantité de poivre. Portez à ébullition, puis baissez à feu moyen-doux et laissez mijoter 15 min à couvert, jusqu'à ce que les légumes soient tendres.
+2. Retirez la casserole du feu et retirez la croûte de parmesan. Incorporez le parmesan râpé, les herbes et le jus de citron, puis mixez avec un mixeur plongeant (ou en plusieurs fois dans un robot), jusqu'à obtention d'une texture lisse. Avant de servir, arrosez d'un trait de kéfir (ou de babeurre) et d'huile d'olive, et saupoudrez d'une pincée de zaatar (facultatif).
+
+## Noms ingrédients
+
+poireau. céleri-rave. ail. parmesan. coriandre. persil. kéfir. zaatar
+---
+
+# Ragoût persan aux petits pois et pommes de terre
+
+## Commentaire
+
+Inspiré librement du khoresh-e nokhod sabz, un ragoût persan traditionnellement préparé avec des petits pois, des tomates et des épices chaudes. Les tomates sont ici omises pour laisser les petits pois – et les épices – occuper le devant de la scène. Si on le prépare à l'avance, ajouter le jus de citron au moment de réchauffer pour préserver la belle couleur verte. Servir avec du riz à la vapeur ou des pains plats chauds.
+
+*Préparation : 20 min — Cuisson : 40 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 9 cl d'huile d'olive + un peu pour servir
+- 2 oignons, finement hachés (250 g)
+- 2 cuil. à café de graines de cumin
+- 15 g de gingembre, pelé et finement haché
+- 1 citron : 6 fines lanières de zeste + 1 cuil. à soupe de jus
+- ½ cuil. à café de curcuma moulu
+- 5 gousses d'ail, écrasées
+- 960 g de petits pois surgelés
+- 2 grosses pommes de terre Bintje, pelées et coupées en morceaux de 1 cm (340 g)
+- 50 cl de bouillon de légumes
+- 2 cuil. à soupe de graines de sésame grillées (noires ou blanches), écrasées dans un mortier
+- 10 g de feuilles de coriandre (ou de menthe), finement hachées
+- 80 g de yaourt nature, pour servir
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Versez l'huile dans une grande casserole, ajoutez les oignons, le cumin, le gingembre, le zeste de citron, le curcuma, l'ail et 2 cuillerées à café de sel, donnez quelques tours de moulin à poivre, puis faites cuire 10 min à feu moyen-vif en remuant de temps en temps, jusqu'à ce que les oignons deviennent tendres et translucides. Ajoutez les petits pois et poursuivez la cuisson 5 min en remuant souvent, jusqu'à ce qu'ils soient décongelés et enrobés de matière grasse.
+2. Prélevez 100 g de ce mélange et réservez-les dans un bol, puis ajoutez dans la casserole les pommes de terre, le bouillon et 50 cl d'eau. Portez à ébullition à feu vif, puis laissez cuire à découvert à feu moyen-vif pendant 25 min environ, en remuant de temps en temps, jusqu'à ce que la sauce ait épaissi et enrobe les petits pois. Écrasez légèrement quelques morceaux de pomme de terre avec le dos d'une cuillère pour épaissir encore la sauce. Retirez du feu et incorporez le jus de citron.
+3. Pendant ce temps, ajoutez les graines de sésame et la coriandre dans le bol contenant les petits pois réservés.
+4. Servez le ragoût avec le yaourt, les petits pois au sésame réservés et un filet d'huile.
+
+## Noms ingrédients
+
+oignons. gingembre. citrons. ail. petits pois. pomme de terre. coriandre. yaourt nature
+---
+
+# Stoup aux lentilles, fenouil et parmesan
+
+## Commentaire
+
+« Stoup » : le nom que l'on donne aux plats dont on n'arrive pas à décider s'il s'agit d'une soupe (soup) ou d'un ragoût (stew). Copieux, économique et réconfortant, il peut se cuisiner en grande quantité. À servir tel quel ou accompagné de pain pour « saucer ».
+
+*Préparation : 15 min — Cuisson : 1 h 10*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 à 6 personnes*
+
+- 8 cl d'huile d'olive
+- 1 gros oignon, finement haché (220 g)
+- 1 bulbe de fenouil, paré et coupé en dés de 5 mm (200 g)
+- 4 gousses d'ail, écrasées
+- 1 cuil. à café de graines de fenouil, écrasées
+- 5 brins d'origan
+- 2 cuil. à soupe de concentré de tomates
+- 1 l de bouillon (volaille ou légumes)
+- 300 g de lentilles du Puy, rincées et égouttées
+- 20 g de parmesan (ou un morceau de croûte) + 50 g finement râpé, pour servir
+- ¼ de cuil. à café de flocons de piment
+- Sel de mer fin et poivre noir
+
+### Salsa de tomates
+
+- 360 g de tomates cerises
+- 6 cl d'huile d'olive
+- 15 g de feuilles d'origan
+
+---
+
+## Déroulé de la recette
+
+1. Placez les six premiers ingrédients dans une grande casserole et faites cuire 15 à 20 min à feu moyen-vif, en remuant souvent, jusqu'à ce que les légumes soient tendres et légèrement caramélisés. Incorporez le concentré de tomates, faites cuire encore 2 min, puis ajoutez le bouillon, les lentilles, le parmesan (ou la croûte), les flocons de piment, 1 cuillerée à café de sel et une bonne pincée de poivre. Portez à ébullition, baissez le feu et laissez mijoter à couvert environ 40 min en remuant de temps en temps, jusqu'à ce que les lentilles soient tendres et que le liquide de cuisson ait épaissi légèrement.
+2. Pendant ce temps, préparez la salsa. Faites chauffer une poêle à feu vif. Dès qu'elle fume, ajoutez les tomates et faites-les cuire environ 5 min en secouant la poêle de temps en temps, jusqu'à ce que les tomates soient fondantes et légèrement carbonisées par endroits. Laissez-les reposer 5 min, puis hachez-les grossièrement et transférez-les dans un bol. Ajoutez l'huile, l'origan et ½ cuillerée à café de sel.
+3. Retirez du stoup les brins d'origan et la croûte de parmesan, puis répartissez la préparation dans des bols. Servez avec la salsa de tomates et le parmesan râpé.
+
+## Noms ingrédients
+
+oignons. fenouil. ail. concentré de tomate. lentilles du Puy. parmesan. tomates cerise
+---
+
+# Pasta e fagioli
+
+## Commentaire
+
+Interprétation très libre d'un classique italien, idéale pour les jours où l'on a besoin de réconfort, en utilisant ce qu'on a dans ses placards. Des restes de poulet ou de jambon effilochés, ou quelques feuilles de jeunes épinards, s'y marient très bien. Le biber salçası (pâte de piment rouge turque) donne du peps ; à défaut, le remplacer par la même quantité de concentré de tomates avec 1 cuillerée à café de flocons de piment d'Alep et une pincée de sucre.
+
+*Préparation : 10 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 6 cl d'huile d'olive
+- 1 oignon, finement haché (170 g)
+- 1 grosse carotte, pelée et râpée grossièrement (100 g)
+- 2 gousses d'ail, écrasées
+- 4 à 5 brins d'origan
+- 1 cuil. à café de cumin moulu
+- 3 cuil. à soupe de biber salçası, doux ou piquant (voir commentaire)
+- 1 l de bouillon (volaille ou légumes)
+- 400 g de haricots cornille en conserve (ou bien des cannellini ou des borlotti), égouttés (245 g)
+- 20 g de parmesan, finement râpé + la croûte si possible
+- 80 g de pepe bucato (ou autres petites pâtes)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Versez l'huile dans une casserole de taille moyenne et faites-la chauffer à feu moyen. Ajoutez l'oignon, la carotte, l'ail et les brins d'origan, ainsi que 1 cuillerée à café de sel et une bonne dose de poivre. Faites cuire 15 min en remuant de temps en temps, jusqu'à ce que les légumes soient tendres et dorés. Ajoutez le cumin et le biber salçası, laissez cuire encore 5 min, puis ajoutez le bouillon, les haricots et la croûte de parmesan (facultatif). Portez à ébullition, puis baissez le feu et laissez mijoter 10 min à couvert. Ajoutez les pâtes et laissez cuire encore 5 min, toujours à couvert.
+2. Retirez du feu et laissez reposer 5 à 10 min, à couvert, pour que la soupe épaississe. Retirez les brins d'origan et la croûte de parmesan. Servez avec le parmesan râpé.
+
+## Noms ingrédients
+
+oignons. carottes. ail. purée de piment. haricots cannellini. parmesan
+<!-- haricots cornille absents de la liste (cannellini retenu comme substitut approuvé) -->
+---
+
+# Soupe espagnole au pain
+
+## Commentaire
+
+Comme toujours en cuisine, mais tout particulièrement ici, tout repose sur la qualité des ingrédients : une excellente huile, des tomates mûres à point, un bouillon riche en saveurs. La baguette doit être de la veille, sèche et un peu dure, pour bien s'imprégner de bouillon. Une fois le pain ajouté, la soupe se consomme le jour même.
+
+*Préparation : 10 min — Cuisson : 20 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 à 6 personnes*
+
+- 8 cl d'huile d'olive
+- 100 g de baguette de la veille, coupée en petites bouchées
+- ¾ de cuil. à café de graines de cumin, légèrement écrasées
+- 8 gousses d'ail, émincées
+- 2 cuil. à café de paprika doux fumé
+- ¼ de cuil. à café de flocons de piment d'Urfa + un peu pour servir
+- 5 cl de vin blanc
+- 4 tomates allongées, pelées, la chair râpée grossièrement (450 g)
+- 65 cl de bouillon (volaille ou légumes)
+- 570 g de haricots blancs en bocal (haricots beurre ou cannellini), avec leur jus
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Versez 5 cl d'huile dans une grande casserole à feu moyen. Ajoutez le pain et faites-le cuire environ 7 min en remuant de temps en temps, jusqu'à ce qu'il soit doré. Sortez-le de la casserole et réservez-le.
+2. Laissez la casserole sur le feu et ajoutez l'huile restante (3 cl), le cumin, l'ail, le paprika, les flocons de piment, ½ cuillerée à café de sel et beaucoup de poivre. Versez le vin, laissez mijoter 1 min, puis augmentez le feu à moyen-vif. Ajoutez les tomates et, 2 min plus tard, le bouillon et les haricots (avec leur jus). Laissez mijoter 10 min, en ajoutant le pain à mi-cuisson, puis retirez la casserole du feu. Laissez la soupe reposer quelques minutes avant de la servir, saupoudrée de flocons de piment.
+
+## Noms ingrédients
+
+pain. ail. tomate. haricots blancs. piment d'Urfa
+---
+
+# La salade d'Angelos au steak et beurre au zaatar
+
+## Commentaire
+
+La bavette est parfaite pour un dîner simple : son aspect grainé et sa texture persillée permettent une cuisson rapide, ce qui la rend idéale dans les salades, et elle coûte beaucoup moins cher que d'autres morceaux. Cette pièce étroite doit être tranchée à la perpendiculaire de ses fibres longues. Merci à Angelos, collègue de la cuisine-laboratoire.
+
+*Préparation : 5 min — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes en plat, ou 4 personnes en assortiment*
+
+- 2 steaks de bœuf, dans la bavette (200 g chacun)
+- 40 g de pignons de pin
+- 6,5 cl d'huile d'olive
+- 40 g de beurre doux
+- 1½ cuil. à soupe de zaatar
+- 1 citron vert : 1 cuil. à café de zeste finement râpé, 1 cuil. à soupe de jus
+- 30 g de feuilles de roquette
+- 10 g de feuilles de menthe
+- ½ cuil. à café de sel de mer en flocons
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Assaisonnez chaque steak avec ⅓ cuillère à café de sel de mer fin, en le pressant dans la viande, puis réservez.
+2. Mettez les pignons de pin dans une poêle et faites-les griller à sec environ 5 min à feu moyen en remuant souvent, jusqu'à ce qu'ils soient dorés. Retirez-les de la poêle et réservez.
+3. Aérez la cuisine. Séchez les steaks en les tapotant, puis étalez sur chacun d'eux ½ cuillère à café d'huile. Remettez la poêle à chauffer à feu vif. Lorsqu'elle est bien chaude, ajoutez les steaks et saisissez-les 3 min de chaque côté, jusqu'à ce qu'ils soient dorés. Retirez-les du feu et transférez-les dans une assiette. Laissez-les reposer au moins 5 min.
+4. Hors du feu, ajoutez dans la poêle encore chaude le beurre, l'huile restante (6 cl) et le zaatar, puis laissez mousser et bouillonner jusqu'à ce que le mélange soit homogène. Incorporez le jus de citron vert et réservez.
+5. Pour l'assemblage, coupez les steaks en fines tranches à la perpendiculaire des fibres. Ajoutez-les dans la poêle avec la roquette, la menthe, les pignons de pin et une généreuse quantité de poivre noir, puis mélangez bien. Disposez la salade sur un plat de service, saupoudrez de zeste de citron vert et de sel de mer en flocons, puis servez immédiatement.
+
+## Noms ingrédients
+
+bœuf. zaatar. citrons verts. roquette. menthe
+---
+
+# Traybake de salade César au poulet rôti
+
+## Commentaire
+
+La salade César préparée directement dans le plat qui a servi à faire cuire le poulet. Mélangés au jus de cuisson, les quartiers de laitue ramollissent et tous les ingrédients se marient harmonieusement. La sauce maison se rapproche d'une sauce ranch et plaît à toute la famille.
+
+*Préparation : 15 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 6 cuisses de poulet, avec la peau et les os (800 g)
+- 1 citron, tranché très fin (1 à 2 mm)
+- 2 cuil. à soupe d'huile d'olive
+- 2 à 3 petites laitues romaines, coupées dans la longueur (400 g)
+- 1 poignée de croûtons, du commerce ou maison, pour servir
+
+### Sauce
+
+- 120 g de mayonnaise
+- 8,5 cl de babeurre (ou de kéfir)
+- 1 cuil. à café de moutarde de Dijon
+- 2 oignons verts, finement hachés
+- ½ cuil. à café d'oignon en poudre
+- ⅓ cuil. à café d'ail en poudre
+- 15 g de parmesan, finement râpé + un peu pour servir
+- 15 g d'aneth, finement haché + quelques brins pour servir
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique).
+2. Placez tous les ingrédients de la sauce dans un saladier, ajoutez ½ cuillerée à café de sel et donnez quelques tours de moulin à poivre, puis mélangez. Réservez.
+3. Disposez les cuisses de poulet à plat sur une plaque à rôtir (d'environ 20 x 30 cm) tapissée de papier sulfurisé et assaisonnez-les avec ½ cuillerée à café de sel et quelques tours de poivre. Ajoutez les tranches de citron, arrosez d'un filet d'huile d'olive et enfournez pour 30 à 35 min, jusqu'à ce que le poulet soit croustillant et que les tranches de citron commencent à caraméliser.
+4. Transférez le poulet et le citron dans un récipient peu profond et laissez reposer 10 min. Conservez la plaque à rôtir à portée de main, sans retirer le papier sulfurisé ni le jus de cuisson. Hachez finement la moitié des tranches de citron et ajoutez-les à la sauce. Coupez le poulet en tranches de 1 cm d'épaisseur et ajoutez-les dans le saladier contenant la sauce, avec le reste des tranches de citron.
+5. Disposez les quartiers de laitue sur la plaque à rôtir, assaisonnez-les avec une pincée de sel et un peu de poivre, puis retournez-les plusieurs fois dans le jus de cuisson. Versez la moitié de la sauce à la cuillère, puis répartissez le poulet sur la laitue. Versez le reste de sauce, ajoutez une poignée de croûtons, le parmesan restant et quelques brins d'aneth. Servez aussitôt.
+
+## Noms ingrédients
+
+cuisses de poulet. citrons. laitue romaine. oignons verts. parmesan. aneth
+---
+
+# Poulet confit aux pois chiches
+
+## Commentaire
+
+Pour se simplifier la tâche, on peut utiliser des poivrons Romano, mais les Çarliston – une variété turque longue, verte et douce, à la légère note piquante – se marient très bien avec le poulet au citron. Tout cuit ensemble dans un seul plat.
+
+*Préparation : 10 min — Cuisson : 1 h 15*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 8 à 10 cuisses de poulet, avec la peau et les os (1,5 kg)
+- 2 cuil. à soupe de ras-el-hanout
+- 700 g de pois chiches en bocal (ou 800 g en conserve), égouttés et rincés (500 g)
+- 300 g de tomates prunes, en quartiers
+- 1 citron, en fines tranches
+- 4 poivrons rouges Romano ou verts Çarliston, entiers (ou 3 poivrons classiques, coupés en deux et épépinés) (400 g)
+- 2 têtes d'ail (éliminer 1 cm au sommet pour exposer les gousses)
+- 20 cl d'huile d'olive
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Placez tous les ingrédients dans un plat de cuisson, avec 1¾ cuillerée à café de sel et quelques tours de moulin à poivre. Mélangez délicatement pour bien enrober les ingrédients d'huile. Étalez tous les ingrédients dans le plat en plaçant les cuisses de poulet sur le dessus, côté peau en haut, puis enfournez pour environ 1 h 15 en remuant délicatement le plat à mi-cuisson, jusqu'à ce que le poulet soit tendre et bien doré.
+3. Pressez les têtes d'ail rôties pour récupérer les gousses, que vous ajoutez dans la sauce. Écrasez-les grossièrement avec une partie des tomates, puis mélangez en veillant à ne pas les réduire en purée. Servez aussitôt.
+
+## Noms ingrédients
+
+cuisses de poulet. ras-el-hanout. pois chiches. tomate. citrons. poivron rouge. ail
+
+---
+
+# Poulet rôti et chou au beurre et sauce soja
+
+## Commentaire
+
+Rien ne met mieux le chou en valeur que le beurre : une demi-plaquette ajoutée au jus de cuisson donne à la sauce des allures d'or liquide. On peut découper le poulet en papillon (ou le demander au volailler) pour une cuisson plus rapide et plus uniforme. À servir avec du riz à la vapeur.
+
+*Préparation : 15 min — Cuisson : 45 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 2 choux Hispi, en quartiers (1 kg)
+- 2 têtes d'ail (éliminer 1 cm au sommet pour exposer les gousses)
+- 2 bottes d'oignons verts, coupés en trois (160 g)
+- 32,5 cl de bouillon de volaille
+- 70 g de gingembre, pelé et coupé en julienne
+- 1 poulet entier, ouvert en deux (1,7 kg)
+- 2 cuil. à soupe d'huile d'olive
+- 100 g de beurre doux, en petits cubes
+- 2 cuil. à soupe de sauce soja
+- Sel de mer fin et poivre blanc
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Mettez dans un plat de cuisson le chou, l'ail, les oignons verts, le bouillon et le gingembre. Assaisonnez le poulet de tous les côtés avec 1 cuillerée à café de sel et 1½ cuillerée à café de poivre blanc, puis déposez-le sur le chou. Arrosez-le d'huile et enfournez pour 30 min.
+3. Sortez le plat du four et incorporez le beurre et la sauce soja au jus de cuisson. Quand la sauce est homogène, arrosez-en généreusement les quartiers de chou. Remettez le plat au four pour 15 min, jusqu'à ce que le poulet soit doré et cuit à cœur, le chou fondant et caramélisé.
+4. Pressez les têtes d'ail pour en extraire la pulpe que vous incorporez à la sauce. Servez sans attendre.
+
+## Noms ingrédients
+
+chou pointu. ail. oignons verts. gingembre. poulet
+---
+
+# Ragoût d'agneau et haricots aux dattes et lait de coco
+
+## Commentaire
+
+Adaptation d'un ragoût jamaïcain à la queue de bœuf et aux haricots. L'agneau se marie au lait de coco, à l'orange et à la mélasse de dattes. À servir avec du riz et un chou rôti à l'ail et au piment frit. Le plat gagne en saveurs préparé un ou deux jours à l'avance ; ajouter la salsa juste avant de servir.
+
+*Préparation : 15 min — Cuisson : 1 h 45*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 3 cuil. à soupe d'huile d'olive
+- 4 tranches de collier d'agneau (500 g)
+- 1 oignon, émincé (160 g)
+- 5 g de feuilles de thym, grossièrement hachées
+- 2 cuil. à café de quatre-épices
+- 20 g de gingembre, pelé et finement râpé
+- 2 gousses d'ail, écrasées
+- 2 cuil. à soupe de mélasse de dattes
+- 40 cl de lait de coco (réserver 2 cuil. à soupe pour servir)
+- 400 g de haricots noirs en conserve, égouttés
+- 400 g de haricots rouges en conserve, égouttés
+- 1 orange, coupée en deux
+- 1 piment Scotch bonnet (ou 1 piment rouge classique), piqué avec la pointe d'un couteau
+- Sel de mer fin et poivre noir
+
+### Salsa aux herbes
+
+- 20 g de feuilles de coriandre, hachées
+- 1 gousse d'ail, écrasée
+- 15 g de gingembre, pelé et râpé
+- 1 citron vert : 1 cuil. à café de zeste finement râpé + 2 cuil. à café de jus
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 140 °C en chaleur tournante (160 °C en chaleur statique).
+2. Faites chauffer à feu vif 1 cuillerée à soupe d'huile dans une grande sauteuse allant au four.
+3. Assaisonnez les morceaux d'agneau avec ½ cuillerée à café de sel et une bonne pincée de poivre, puis ajoutez-les dans la sauteuse. Faites-les dorer de tous les côtés pendant 5 min, puis réservez-les sur une assiette. Baissez à feu moyen-vif et ajoutez dans la sauteuse 1 cuillerée à soupe d'huile, l'oignon, le thym et le quatre-épices. Laissez cuire 5 à 7 min, jusqu'à ce que l'oignon soit ramolli. Ajoutez le gingembre, l'ail, 1 cuillerée à soupe de mélasse de dattes, le lait de coco, les haricots, 5 cl d'eau et 1 cuillerée à café de sel. Glissez entre les haricots les moitiés d'orange (face coupée en bas), le piment Scotch bonnet et les morceaux d'agneau. Portez à ébullition, couvrez de papier sulfurisé, puis ajoutez le couvercle de la sauteuse et enfournez pour 1 h.
+4. Sortez la sauteuse du four. Augmentez la température à 190 °C en chaleur tournante (210 °C en chaleur statique). Retournez les morceaux d'agneau et les moitiés d'orange, puis enfournez pour 30 min, sans remettre le couvercle. Retirez du four et laissez tiédir légèrement.
+5. Mélangez l'huile restante (1 cuillerée à soupe) avec les ingrédients de la salsa et ¼ de cuillerée à café de sel.
+6. Pour servir, versez le lait de coco réservé (2 cuillerées à soupe) sur le ragoût, puis ajoutez la salsa aux herbes et le reste de mélasse de dattes (1 cuillerée à soupe).
+
+## Noms ingrédients
+
+agneau. oignons. gingembre. ail. dattes. noix de coco. haricots noirs. oranges. piment rouge. coriandre. citrons verts
+<!-- haricots rouges absents de la liste -->
+---
+
+# Agneau confit aux raisins rouges
+
+## Commentaire
+
+Peu de plats sont aussi satisfaisants que l'agneau confit : le temps et la chaleur font le gros du travail. Les raisins apportent une note à la fois sucrée et acide. Ce plat convient très bien à un déjeuner dominical ou à un festin printanier, accompagné de pommes de terre rôties aux épices et au yaourt. On peut faire mariner l'agneau la veille.
+
+*Préparation : 15 min — Marinade : 30 min — Cuisson : 3 h 30 — Repos : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 1 épaule d'agneau (1,8 à 2 kg)
+- 2 cuil. à café de graines de cumin, légèrement écrasées
+- 1 cuil. à soupe de sucre roux
+- 8 échalotes bananes, pelées et coupées en deux dans la longueur (500 g)
+- 2 têtes d'ail (éliminer 1 cm au sommet pour exposer les gousses)
+- 1 citron, coupé en fines tranches
+- 10 g de brins de thym
+- 750 g de grains de raisin rouge, soit 4-5 grappes
+- 1 cuil. à soupe de vinaigre de vin rouge
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Placez l'épaule d'agneau dans un plat de cuisson. Piquez la viande jusqu'à l'os environ 10 fois avec la pointe d'un couteau bien aiguisé. Mélangez dans un bol le cumin, le sucre, 1 cuillerée à soupe de sel et ¼ de cuillerée à café de poivre noir, puis frottez-en la viande. Laissez mariner entre 30 min et 1 h à température ambiante (ou toute une nuit au réfrigérateur).
+2. Préchauffez le four à 190 °C en chaleur tournante (210 °C en chaleur statique).
+3. Disposez les tranches de citron sur l'agneau, puis placez les échalotes et l'ail autour. Parsemez de thym, ajoutez 40 cl d'eau, puis recouvrez le plat de papier d'aluminium. Enfournez pour 3 h, jusqu'à ce que l'agneau soit fondant : la viande doit se détacher légèrement de l'os sans se désagréger complètement.
+4. Augmentez la température du four à 230 °C en chaleur tournante (250 °C en chaleur statique).
+5. Retirez le papier d'aluminium et ajoutez les grains de raisin dans le plat. Arrosez l'agneau et faites-le rôtir encore 25 min à découvert, en l'arrosant deux fois, jusqu'à ce que la sauce ait réduit et adhère à l'agneau. Sortez le plat du four et incorporez le vinaigre à la sauce. Laissez reposer 15 min, puis pressez les têtes d'ail sur la sauce pour y faire tomber la pulpe. Servez dans le plat de cuisson.
+
+## Noms ingrédients
+
+agneau. échalotes. ail. citrons. raisin
+---
+
+# Boulettes de poulet rôties à la mélasse de grenade
+
+## Commentaire
+
+Les panais apportent une délicate note sucrée à ces boulettes, mais des carottes ou des courgettes conviennent aussi très bien. À servir dans un pain pita, avec de la salade et de la shatta, ou nature. Idéales pour les repas en famille – avec la crème aigre au sumac – et aussi bonnes le lendemain.
+
+*Préparation : 10 min — Cuisson : 40 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 500 g de poulet ou de dinde hachés
+- 1 à 2 panais, pelés et grossièrement râpés (150 g)
+- 1 petit oignon, grossièrement râpé (100 g)
+- 15 g de coriandre, finement hachée
+- 1 gousse d'ail, écrasée
+- 1 œuf
+- 1 cuil. à café de cumin moulu
+- 1 cuil. à café de coriandre moulue
+- 40 g de chapelure panko
+- 7,5 cl d'huile d'olive
+- 1 cuil. à soupe de mélasse de grenade
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 210 °C en chaleur tournante (230 °C en chaleur statique).
+2. Mettez les neuf premiers ingrédients dans un saladier de taille moyenne, puis ajoutez 2 cuillerées à soupe d'huile, 1 cuillerée à café de sel et beaucoup de poivre. Mélangez bien. Humidifiez vos mains et façonnez 16 boulettes d'environ 55 g chacune. Disposez-les dans un plat allant au four (environ 20 x 30 cm) en les serrant bien, arrosez-les avec l'huile restante (3 cuillerées à soupe) et enfournez pour 30 min.
+3. Retirez le plat du four, détachez les boulettes avec une spatule et roulez-les légèrement dans la sauce, puis arrosez-les de mélasse de grenade. Enfournez de nouveau pour 5 min, jusqu'à ce que les boulettes soient dorées. Retournez-les : si la base est encore trop claire, remettez-les au four pour 5 min. Dégustez-les chaudes, tièdes ou à température ambiante.
+
+## Noms ingrédients
+
+poulet haché. panais. oignons. coriandre. ail. œuf
+---
+
+# Schnitzels de poulet et tomates au curry
+
+## Commentaire
+
+Les schnitzels incarnent la simplicité et le réconfort. Astuce pour gagner du temps : enrober le poulet de mayonnaise au lieu de le passer dans la farine puis l'œuf battu. Les tomates au curry transforment l'humble schnitzel en plat raffiné ; elles accompagnent aussi un poisson poêlé ou un yaourt grec épais.
+
+*Préparation : 15 min — Cuisson : 20 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes*
+
+### Tomates au curry
+
+- 6 cl d'huile végétale
+- 10 feuilles de curry fraîches
+- 1 piment rouge, émincé
+- 15 g de gingembre, pelé et râpé
+- 2 gousses d'ail, écrasées
+- 250 g de tomates cerises, la moitié coupées en deux, les autres entières
+- 2 cuil. à café de curry en poudre, doux ou moyennement épicé
+- 1 cuil. à soupe de vinaigre de vin rouge
+- 1 cuil. à soupe de sirop d'érable
+- 1 cuil. à café de sauce soja
+- Sel de mer fin
+
+### Schnitzels de poulet
+
+- 80 g de mayonnaise + un peu pour servir
+- 2 cuil. à café de curry en poudre, doux ou moyennement épicé
+- 60 g de chapelure panko
+- 2 blancs de poulet, aplatis à 1 cm d'épaisseur (320 g)
+- 9 cl d'huile végétale
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Commencez par préparer les tomates au curry. Faites chauffer l'huile à feu moyen-vif dans une poêle de taille moyenne. Ajoutez les feuilles de curry et faites-les revenir 30 s, jusqu'à ce qu'elles deviennent translucides. Baissez à feu moyen, puis ajoutez le piment, le gingembre, l'ail, les tomates, la poudre de curry et ¼ de cuillerée à café de sel. Laissez cuire 5 min, puis incorporez le vinaigre, le sirop d'érable, la sauce soja et 2 cuillerées à soupe d'eau. Laissez épaissir 5 min, puis versez la sauce dans un récipient.
+2. Pour les schnitzels, versez la mayonnaise dans un saladier, puis incorporez le curry en poudre et ½ cuillerée à café de sel. Déposez la chapelure dans un autre saladier. Enrobez les blancs de poulet de mayonnaise – que vous pouvez étaler avec le dos d'une cuillère –, puis passez-les dans la chapelure.
+3. Dans la poêle nettoyée, versez l'huile et faites-la chauffer à feu moyen-vif. Quand elle est bien chaude, ajoutez les blancs de poulet. Faites-les cuire 2 à 3 min de chaque côté, jusqu'à ce que la panure soit dorée et croustillante et que le poulet soit cuit à cœur. Servez avec les tomates au curry, que vous disposez sur les schnitzels ou à côté.
+
+## Noms ingrédients
+
+feuilles de curry. piment rouge. gingembre. ail. tomates cerise. blancs de poulet
+---
+
+# Gratin d'agneau, aubergines et riz
+
+## Commentaire
+
+Ce plat se situe à mi-chemin entre une moussaka et un hachis parmentier. Le riz apporte une touche réconfortante et donne un plat plus léger. À servir avec une salade verte ou une laitue beurre aux pignons de pin ; les restes se réchauffent très bien le lendemain. Le berbéré (mélange d'épices sucré-salé d'Éthiopie et d'Érythrée, au fenugrec, gingembre et coriandre) peut se remplacer par du baharat ou du ras-el-hanout. On peut préparer la farce un ou deux jours à l'avance.
+
+*Préparation : 10 min — Cuisson : 1 h 15*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 3½ cuil. à soupe d'huile d'olive
+- 500 g d'agneau haché (20 % de matière grasse)
+- 1 gros oignon, haché grossièrement (220 g)
+- 1 belle aubergine, coupée en morceaux de 2 à 3 cm (400 g)
+- 250 g de tomates cerises, coupées en deux
+- 3 gousses d'ail, écrasées
+- 2½ cuil. à soupe de concentré de tomates
+- 1 cuil. à café de mélange d'épices berbéré (ou de baharat ou de ras-el-hanout)
+- 250 g de lentilles du Puy précuites en sachet, ou 400 g en boîte, égouttées
+- 25 cl de bouillon de volaille
+- 2 cuil. à soupe de mélasse de dattes
+- 15 g de persil, haché
+- 300 g de riz thaï cuit
+- 400 g de crème aigre
+- 75 g de pecorino, râpé
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Dans un grand plat de cuisson (environ 24 x 28 cm), versez 3 cuillerées à soupe d'huile, ajoutez l'agneau haché, l'oignon, l'aubergine, les tomates, l'ail, le concentré de tomates, le mélange berbéré et 1½ cuillerée à café de sel, puis mélangez à la main. Enfournez pour 40 à 45 min, en remuant plusieurs fois pour émietter la viande hachée. Quand la viande est dorée, incorporez les lentilles, le bouillon et la mélasse, puis remettez au four pour 10 min. Ajoutez le persil et lissez la surface.
+3. Mélangez le riz avec 75 g de crème aigre et le pecorino, puis répartissez-le uniformément sur l'agneau. Assaisonnez le reste de crème aigre (325 g) avec ¼ de cuillerée à café de sel et versez ce mélange sur le riz, en l'étalant avec le dos d'une cuillère. Arrosez avec le reste d'huile (½ cuillerée à soupe) et enfournez pour 15 à 20 min, jusqu'à ce que le gratin bouillonne sur les bords.
+
+## Noms ingrédients
+
+agneau haché. oignons. aubergines. tomates cerise. ail. concentré de tomate. lentilles du Puy. dattes. persil. pecorino
+<!-- riz absent de la liste -->
+---
+
+# Keftas d'agneau et sauce au yaourt
+
+## Commentaire
+
+Les nombreuses façons d'accommoder les keftas – avec des épices, des légumes râpés, des fruits à coque et des fruits séchés – rencontrent toujours un grand succès. On peut les façonner la veille et les sortir 30 min avant la cuisson pour les ramener à température ambiante. À servir avec des pâtes et riz au beurre noisette et citron, ou n'importe quelle garniture à base de riz.
+
+*Préparation : 15 min — Cuisson : 20 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 3 à 4 personnes*
+
+- 400 g d'agneau haché (20 % de matière grasse)
+- 1 courgette, râpée (150 g)
+- 100 g de semoule de couscous
+- 1 œuf
+- 1 petit oignon, râpé (120 g)
+- 2 gousses d'ail, écrasées
+- 2 cuil. à café de paprika fumé + un peu pour servir
+- 2 cuil. à café de menthe séchée
+- 1 cuil. à café de quatre-épices
+- ½ cuil. à café de cannelle moulue
+- 20 g de feuilles de menthe, finement hachées
+- 50 g de pignons de pin, grillés
+- 50 g de raisins de Corinthe
+- 6 cl d'huile d'olive
+- Sel de mer fin
+
+### Sauce au yaourt
+
+- 300 g de yaourt grec
+- ½ cuil. à soupe de fécule de maïs
+- 1 cuil. à café de menthe séchée
+- 1 gousse d'ail, écrasée
+
+---
+
+## Déroulé de la recette
+
+1. Mettez les dix premiers ingrédients dans un saladier, avec 2 cuillerées à café de sel. Ajoutez 10 g de menthe, 40 g de pignons de pin et 40 g de raisins, puis mélangez à la main jusqu'à obtention d'une préparation homogène et collante. Huilez légèrement vos mains et façonnez 9 keftas en forme de quenelle, puis réservez-les sur une assiette.
+2. Mélangez le reste de menthe, de pignons de pin (10 g) et de raisins (10 g) avec 3 cuillerées à soupe d'huile. Réservez.
+3. Mélangez dans un bol les ingrédients de la sauce au yaourt avec ½ cuillerée à café de sel et 30 cl d'eau tiède. Réservez.
+4. Faites chauffer le reste d'huile (1 cuillerée à soupe) à feu moyen-vif dans une grande sauteuse. Ajoutez les keftas et faites-les cuire environ 10 min, en les retournant plusieurs fois pour qu'elles dorent de toutes parts. Réduisez à feu moyen-doux et versez lentement la sauce au yaourt dans la sauteuse, en remuant pour bien l'incorporer. Laissez mijoter 10 min, jusqu'à ce que les keftas soient bien cuits. Nappez chaque kefta avec le condiment à la menthe, aux pignons de pin et aux raisins secs, saupoudrez d'une pincée de paprika et servez.
+
+## Noms ingrédients
+
+agneau haché. courgettes. couscous. œuf. oignons. ail. menthe. raisins secs. yaourt grec
+---
+
+# Boulettes de poulet et épinards aux pistaches
+
+## Commentaire
+
+Ces boulettes d'inspiration iranienne font toujours beaucoup d'effet : bien dorées, agrémentées d'une profusion d'herbes et de pistaches, légèrement sucrées grâce aux fruits secs. Le robot ménager fait une grande partie du travail. À présenter dans un plat creux, avec des pains plats. Le plat peut se préparer la veille.
+
+*Préparation : 15 min — Cuisson : 30 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 à 6 personnes*
+
+- 100 g de pistaches décortiquées
+- 8 à 10 oignons verts, grossièrement hachés (125 g)
+- 50 g de coriandre, hachée grossièrement
+- 20 g d'aneth, haché grossièrement
+- 3 gousses d'ail, hachées grossièrement
+- 1 cuil. à café de curcuma moulu
+- 2½ cuil. à café de cumin moulu
+- 25 g de chapelure panko
+- 1 œuf
+- 400 g de poulet ou de dinde hachés
+- 7,5 cl d'huile d'olive
+- 200 g de jeunes épinards, déchirés
+- 65 cl de bouillon de volaille
+- 100 g d'orzo
+- 75 g de cerises aigres séchées (ou de canneberges), hachées
+- 2 cuil. à café de mélasse de cerise (ou de grenade)
+- Quartiers de citron
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Placez les sept premiers ingrédients dans le bol d'un robot et mixez le tout pour obtenir un hachis fin. Transférez 175 g de ce mélange dans un bol et réservez. Ajoutez dans le bol du robot la chapelure, l'œuf, la viande hachée, ¾ de cuillerée à café de sel et beaucoup de poivre. Mixez encore pour bien mélanger les ingrédients, puis formez 14 boulettes.
+2. Faites chauffer 2 cuillerées à soupe d'huile à feu moyen-vif dans une grande sauteuse. Ajoutez les boulettes et faites-les dorer de toutes parts pendant 5 min. Réservez-les sur une assiette.
+3. Versez l'huile restante (3,5 cl) dans la sauteuse, ajoutez le hachis réservé, ainsi que les épinards. Laissez cuire environ 3 min en remuant régulièrement, jusqu'à ce que les épinards retombent, puis ajoutez le bouillon, l'orzo, les cerises aigres, la mélasse et ¾ de cuillerée à café de sel. Portez à ébullition, ajoutez les boulettes de viande dans la sauteuse et réduisez à feu moyen-doux. Couvrez et laissez mijoter 10 min, jusqu'à ce que les boulettes et l'orzo soient cuits. Laissez reposer 5 à 10 min à couvert, pour que la sauce épaississe et que l'orzo gonfle bien. Servez avec les quartiers de citron.
+
+## Noms ingrédients
+
+pistaches. oignons verts. coriandre. aneth. ail. poulet haché. épinards. cerises séchées. citrons
+<!-- orzo absent de la liste -->
+---
+
+# Saucisses sucrées-épicées aux pois chiches
+
+## Commentaire
+
+La chair à saucisses se marie bien avec une touche sucrée, apportée ici par le mélange quatre-épices et un trait de mélasse de dattes ajouté juste avant de servir. Accompagner de riz, de pâtes ou de pain. Le plat se prépare à l'avance et se congèle.
+
+*Préparation : 10 min — Cuisson : 25 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 3 cuil. à soupe d'huile d'olive
+- 400 g de saucisses de porc, sans le boyau et coupées en morceaux irréguliers (ou 400 g de chair à saucisse)
+- 1 gros oignon, finement haché (180 g)
+- 2 poivrons verts, épépinés et coupés en dés de 1 cm (350 g)
+- 2 gousses d'ail, écrasées
+- 1 cuil. à soupe de biber salçası (doux ou piquant), ou de concentré de tomates
+- 1 cuil. à café de flocons de piment d'Alep
+- 1½ cuil. à café de quatre-épices
+- 1 cuil. à café de cumin moulu
+- 350 g de pois chiches en bocal (ou 400 g en conserve), égouttés et rincés (240 g)
+- 15 g de persil, haché grossièrement
+- 100 g de yaourt nature
+- 30 g de pignons de pin, légèrement grillés
+- 1 cuil. à café de mélasse de dattes
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Faites chauffer 1 cuillerée à soupe d'huile à feu moyen-vif dans une grande sauteuse. Ajoutez les morceaux de saucisses et faites-les cuire environ 5 min jusqu'à ce qu'ils soient dorés. Retirez-les avec une écumoire et réservez-les.
+2. Remettez la sauteuse sur le feu et ajoutez l'huile restante (2 cuillerées à soupe), l'oignon, les poivrons verts, ¾ de cuillerée à café de sel et beaucoup de poivre. Faites cuire environ 10 min en remuant de temps en temps, jusqu'à ce que les oignons et les poivrons soient tendres et colorés. Ajoutez l'ail, le biber salçası, les flocons de piment, le quatre-épices et le cumin, faites cuire 2 min, puis remettez les morceaux de saucisses dans la poêle, avec les pois chiches et 25 cl d'eau. Poursuivez la cuisson encore 5 min, jusqu'à ce que la sauce nappe la viande et les pois chiches.
+3. Pour servir, incorporez le persil et ajoutez le yaourt. Parsemez de pignons de pin et terminez par un filet de mélasse de dattes.
+
+## Noms ingrédients
+
+saucisses. oignons. poivron vert. ail. purée de piment. pois chiches. persil. yaourt nature. piment d'Alep. dattes
+---
+
+# Cuisses de poulet rôties au yaourt et zaatar
+
+## Commentaire
+
+Sans doute la recette la plus simple du livre : aucune préparation, et pourtant une saveur et une texture qui surprennent, grâce au yaourt (qui se sépare en cuisant) et au zaatar à la fois acidulé et herbacé. On peut mariner le poulet la veille. Astuce : filtrer la graisse rendue et la conserver pour faire cuire pommes de terre et légumes. À servir avec du pain, ou du riz et des haricots verts.
+
+*Préparation : 5 min — Cuisson : 1 h — Repos : 10 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 2 kg de cuisses de poulet, avec la peau et les os
+- 200 g de yaourt nature
+- 40 g de zaatar
+- 1 cuil. à soupe d'huile d'olive
+- Quartiers de citron, pour servir
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Mettez dans un plat de cuisson d'environ 20 x 28 cm le poulet, le yaourt, le zaatar, 1¾ cuillerée à café de sel et beaucoup de poivre (le poulet sera serré au début, mais les morceaux réduiront à la cuisson). Mélangez bien, puis disposez les morceaux de poulet à plat, côté peau vers le haut. Arrosez-les d'huile et enfournez pour 1 h, en arrosant régulièrement de jus de cuisson, jusqu'à ce que le poulet soit bien doré. Laissez reposer 10 min. Nappez les morceaux de jus de cuisson et servez avec les quartiers de citron.
+
+## Noms ingrédients
+
+cuisses de poulet. yaourt nature. zaatar. citrons
+
+---
+
+# Poivrons farcis à l'agneau et au riz
+
+## Commentaire
+
+Avec leur cavité généreuse et leur chair ferme, les poivrons sont le légume idéal à farcir. La farce à base de viande et de riz est un classique méditerranéen, encore meilleure après quelques jours : on peut donc la préparer à l'avance et réchauffer doucement les poivrons restants au besoin. À servir avec du riz (nature ou riz à l'ail cuit au four), même si la farce en contient un peu, ou simplement du pain frais.
+
+*Préparation : 20 min — Cuisson : 1 h 40 — Repos : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 6 à 8 personnes*
+
+- 8 poivrons de taille moyenne (environ 170 g chacun ; variez les couleurs)
+- 6 cl d'huile d'olive
+- 1 gros oignon, finement haché (200 g)
+- 4 gousses d'ail, écrasées
+- 2½ cuil. à café de cannelle moulue
+- 2 cuil. à café de quatre-épices
+- 2 cuil. à café de cumin moulu
+- 500 g d'agneau haché (20 % de matière grasse)
+- 2 à 3 tomates, finement hachées (250 g)
+- 20 g de feuilles de menthe, grossièrement hachées
+- 100 g de riz basmati
+- 2 cuil. à soupe de concentré de tomates
+- 45 cl d'eau à ébullition
+- 120 g de yaourt grec, pour servir (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique).
+2. Coupez le sommet des poivrons, retirez les graines, puis réservez les chapeaux et la base des poivrons.
+3. Faites chauffer à feu moyen-vif 2 cuillerées à soupe d'huile dans une cocotte allant au four pour y faire revenir l'oignon, l'ail, les épices, l'agneau et 1¾ cuillerée à café de sel. Laissez cuire 10 min en remuant souvent, jusqu'à ce que l'agneau soit doré et commence à devenir croustillant. Hors du feu, incorporez 150 g de tomates hachées, la menthe et le riz. Poivrez généreusement. Farcissez les poivrons de ce mélange, en le tassant, puis fermez avec les chapeaux. Répartissez le reste des tomates hachées (100 g) dans la cocotte, avant d'y déposer les poivrons.
+4. Mélangez au fouet le concentré de tomates, l'eau et ¾ de cuillerée à café de sel. Versez ce mélange dans la cocotte, arrosez les chapeaux avec l'huile restante (2 cuillerées à soupe), salez et poivrez. Couvrez hermétiquement et enfournez pour 1 h 30 (en retirant le couvercle au bout de 1 h), jusqu'à ce que la peau des poivrons soit presque brûlée et que la chair commence à s'affaisser. Soulevez les chapeaux pour arroser la farce avec un peu de jus de cuisson et laissez-les reposer 15 min à température ambiante. Avant de servir, déposez une cuillerée de yaourt sur la farce (facultatif) et remettez les chapeaux.
+
+## Noms ingrédients
+
+poivron. oignons. ail. agneau haché. tomate. menthe. concentré de tomate. yaourt grec
+<!-- riz absent de la liste -->
+---
+
+# Poitrine de porc caramélisée à l'orange et harissa
+
+## Commentaire
+
+Une « recette de Chris » : s'il ne fallait préparer qu'une seule recette du livre, ce serait celle-ci. Le porc peut mariner toute une nuit au réfrigérateur, prêt à être enfourné. À servir avec du riz blanc et des légumes.
+
+*Préparation : 10 min — Cuisson : 1 h 25*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 1 kg de poitrine de porc en tranches, coupée en lardons de 3 cm
+- 2 cuil. à soupe de vinaigre de xérès (ou de vinaigre de cidre)
+- 2 cuil. à soupe d'huile d'olive
+- 2 cuil. à soupe de harissa à la rose
+- 2 gousses d'ail, écrasées
+- 2 cuil. à soupe de marmelade d'orange
+- ½ cuil. à café de flocons de piment chipotle
+- 1 cuil. à café de graines de carvi, légèrement écrasées (facultatif)
+- 1 grosse orange : 8 fines lanières de zeste + 6 cl de jus
+- 85 g d'olives vertes dénoyautées, grossièrement hachées
+- 20 g de coriandre, hachée grossièrement
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Dans un plat rond allant au four (environ 30 cm de diamètre), mélangez le porc avec les sept ingrédients suivants, 1 cuillerée à café de sel et quelques tours de moulin à poivre. Ajoutez le zeste d'orange et 3 cuillerées à soupe de jus, puis mélangez à la main. Couvrez bien avec un couvercle ou du papier d'aluminium et enfournez pour 1 h, jusqu'à ce que le porc soit tendre. Incorporez les olives et faites cuire encore 20 à 25 min à découvert en remuant à mi-cuisson, jusqu'à ce que le porc commence à caraméliser.
+3. Ajoutez dans le plat le jus d'orange restant (1 cuillerée à soupe) et la coriandre, puis mélangez bien. Servez avec du riz blanc et des légumes.
+
+## Noms ingrédients
+
+poitrine de porc. ail. piment chipotle. oranges. olives vertes. coriandre
+---
+
+# Pastilla au poulet
+
+## Commentaire
+
+Variante de la pastilla (ou b'stilla), une tourte sucrée-salée marocaine traditionnellement cuisinée avec du pigeon. En utilisant du poulet, en remplaçant les nombreuses épices par le mélange baharat et en froissant la pâte filo comme une feuille de papier de soie, la recette est simplifiée tout en gardant l'esprit de la pastilla. La garniture peut se préparer à l'avance (elle se conserve quelques jours au réfrigérateur et se congèle) : il ne reste qu'à beurrer les feuilles de filo au dernier moment.
+
+*Préparation : 20 min — Cuisson : 1 h 20*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 140 g de beurre doux, fondu
+- 800 g de cuisses de poulet, sans la peau et désossées
+- 2 oignons rouges, émincés (220 g)
+- 4 gousses d'ail, écrasées
+- 1 cuil. à soupe de mélange d'épices baharat
+- 2 bâtons de cannelle
+- 50 cl de bouillon de volaille
+- 2 cuil. à café de jus de citron
+- 20 g de persil, grossièrement haché
+- 270 g de pâte filo (environ 8 feuilles)
+- 100 g d'amandes effilées
+- 3 cuil. à soupe de sucre glace, tamisé
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Dans un plat de cuisson (environ 26 cm de diamètre), placez 50 g de beurre et les cinq ingrédients suivants. Ajoutez 1 cuillerée à café de sel et beaucoup de poivre, mélangez, puis enfournez pour 30 à 35 min, en remuant une ou deux fois, jusqu'à ce que le mélange soit doré. Versez le bouillon et 10 cl d'eau, puis faites cuire encore 20 à 25 min, en remuant à deux reprises, jusqu'à ce que le liquide ait légèrement réduit et que le poulet soit tendre. Sortez le plat du four, jetez les bâtons de cannelle, puis effilochez le poulet dans le plat. Incorporez le jus de citron et le persil.
+3. Réduisez la température du four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+4. Badigeonnez de beurre fondu une feuille de filo. Saupoudrez-la avec 1½ cuillerée à soupe d'amandes, puis 1 cuillerée à café bombée de sucre glace. Chiffonnez la feuille en gardant les amandes et le sucre à l'intérieur, puis déposez-la sur le poulet. Répétez l'opération avec les feuilles restantes. Badigeonnez du beurre restant et enfournez pour 20 min, jusqu'à ce que le dessus de la pastilla soit bien doré et croustillant. Saupoudrez du sucre restant et servez.
+
+## Noms ingrédients
+
+cuisses de poulet. oignons rouges. ail. persil. amandes effilées. pâte filo
+
+---
+
+# Saumon au citron noir
+
+## Commentaire
+
+Plat spectaculaire et très parfumé, étonnamment rapide. Son secret tient aux citrons noirs séchés : des citrons verts ébouillantés dans l'eau salée puis séchés au soleil, à la saveur intensément sucrée-acide avec une pointe d'amertume. Originaires d'Iran, on les trouve en épicerie exotique ou en ligne. À servir avec du riz à l'ail cuit au four et des légumes.
+
+*Préparation : 10 min — Cuisson : 10 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 3 citrons noirs séchés
+- 1 cuil. à soupe de sucre roux
+- 1 cuil. à café de cumin moulu
+- 1½ cuil. à café de paprika
+- 7,5 cl d'huile d'olive
+- 1 filet de saumon, avec la peau (700 à 900 g)
+- 3 tomates prunes, râpées grossièrement (220 g, sans la peau)
+- 1 petite gousse d'ail, écrasée
+- 100 g de crème aigre, détendue avec 1 cuil. à soupe d'eau
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 250 °C (chaleur tournante ; 270 °C en chaleur statique).
+2. Mettez les citrons noirs, le sucre, le cumin, 1 cuillerée à café de paprika et 1 cuillerée à café de sel dans un moulin à épices (ou le bol d'un robot ménager), et réduisez le tout en poudre fine. Transférez dans un saladier et incorporez 6 cl d'huile.
+3. Placez le saumon dans un plat allant au four et badigeonnez-le du mélange huile-épices. Enfournez pour 10 min, jusqu'à ce que le saumon soit juste cuit et se défasse en lamelles, puis laissez-le reposer 2 min.
+4. Pendant ce temps, mélangez les tomates avec l'huile restante (1 cuillerée à soupe), le reste du paprika (½ cuillerée à café), l'ail écrasé et ¼ de cuillerée à café de sel.
+5. Pour servir, versez quelques cuillerées de crème aigre sur le saumon, puis ajoutez les tomates et arrosez de jus de cuisson du saumon.
+
+## Noms ingrédients
+
+saumon. citron noir séché. tomate. ail
+---
+
+# Le merlu au yaourt et safran de Chaya
+
+## Commentaire
+
+Grâce au safran, ce plat apporte une touche de couleur à table. Prenez le temps de couper les citrons en tranches aussi fines que possible : l'objectif est qu'elles fondent presque sur le poisson. À servir avec des pommes de terre rôties aux épices, ou toute autre préparation de pomme de terre.
+
+*Préparation : 20 min — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 à 6 personnes*
+
+- ¾ de cuil. à café de stigmates de safran
+- 2 filets de merlu ou de cabillaud, avec la peau (1,2 kg)
+- 360 g de yaourt grec
+- 2 gousses d'ail, écrasées
+- 1 citron, en tranches très fines (1 à 2 mm d'épaisseur)
+- 15 g de brins de thym
+- ½ cuil. à café de graines de cumin, légèrement écrasées
+- 10 cl d'huile d'olive
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 240 °C en chaleur tournante (260 °C en chaleur statique).
+2. Poêlez à sec le safran 1 min à feu doux pour le réchauffer légèrement. Hors du feu, ajoutez 3 cuillerées à soupe d'eau et laissez infuser 10 min pour que l'épice révèle ses arômes.
+3. Pendant ce temps, placez le poisson dans un grand plat de cuisson, côté peau vers le bas, puis assaisonnez-le avec 1 cuillerée à café de sel et une bonne pincée de poivre.
+4. Mélangez dans un bol l'eau safranée, le yaourt, l'ail et ½ cuillerée à café de sel. Réservez un quart de ce mélange. Avec une cuillère, étalez généreusement le reste sur le poisson. Disposez la moitié des tranches de citron sur le poisson et répartissez le reste tout autour. Parsemez de thym et de cumin, puis d'une généreuse pincée de poivre. Arrosez d'huile d'olive et enfournez pour 12 min, jusqu'à ce que le citron et le thym soient légèrement grillés. La chair du poisson doit être tendre et s'effeuiller facilement.
+5. Servez avec le yaourt réservé.
+
+## Noms ingrédients
+
+merlu. yaourt grec. ail. citrons
+---
+
+# Beignets de merlu et crevettes aux épices Old Bay
+
+## Commentaire
+
+Ces beignets rappellent les célèbres crab cakes du Maryland, le crabe étant ici remplacé par des crevettes pour une saveur plus douce. L'assaisonnement Old Bay, mélange d'épices emblématique de Baltimore, apporte une note chaude et épicée (à défaut, un mélange cajun convient aussi). On peut les façonner la veille ; aussi bons chauds que froids, à glisser dans des pitas ou des feuilles de salade, avec une crème aigre au sumac.
+
+*Préparation : 15 min — Cuisson : 5 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour environ 15 beignets, soit 2 à 4 personnes*
+
+- 25 g de coriandre, grossièrement hachée
+- 3 oignons verts, grossièrement hachés
+- 1 piment vert (épépiné pour un plat moins relevé), grossièrement haché
+- 40 g de chapelure panko
+- 1 cuil. à soupe de mélange d'épices Old Bay (ou de mélange cajun)
+- 1 œuf
+- 2 cuil. à soupe de mayonnaise
+- 2 filets de merlu, sans peau ni arêtes, coupés en gros morceaux (220 g)
+- 120 g de grosses crevettes crues, décortiquées et déveinées
+- 1 citron vert : le zeste râpé + des quartiers pour servir
+- 12 cl d'huile de tournesol
+- Sel de mer en flocons
+
+---
+
+## Déroulé de la recette
+
+1. Placez les cinq premiers ingrédients dans le bol d'un robot et mixez jusqu'à ce que les herbes soient finement hachées. Ajoutez les quatre ingrédients suivants et le zeste de citron, puis mixez de nouveau en donnant seulement quelques brèves impulsions afin d'obtenir un mélange homogène. Humidifiez vos mains pour façonner 15 beignets en forme de galette. Réservez sur une assiette.
+2. Versez l'huile dans une grande poêle antiadhésive et faites-la chauffer à feu moyen-vif. Quand elle est bien chaude, ajoutez la moitié des beignets et faites-les frire 3 min, en les retournant à mi-cuisson, jusqu'à ce qu'ils soient dorés sur les deux faces. Transférez-les sur une assiette tapissée de papier absorbant (ou gardez-les au chaud dans un four à basse température) et saupoudrez d'une pincée de sel. Répétez l'opération avec le reste des beignets. Servez avec les quartiers de citron vert.
+
+## Noms ingrédients
+
+merlu. coriandre. oignons verts. piment vert. œuf. crevettes. citrons verts
+---
+
+# Crevettes rôties aux tomates grillées et à la feta
+
+## Commentaire
+
+L'association crevettes, tomates et feta fonctionne à tous les coups. Ajouter un bloc de feta à la sauce avant de le faire gratiner la rend encore plus gourmande. À servir directement dans la sauteuse, avec du pain ou du riz ; les restes font une sauce pour des pâtes.
+
+*Préparation : 5 min — Cuisson : 30 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 1 cuil. à café de flocons de piment chipotle
+- 2 piments rouges frais, fendus dans la longueur en gardant la tige
+- 3 gousses d'ail, pelées puis écrasées avec le plat de la lame d'un couteau
+- 400 g de tomates cerises
+- 5 cl d'huile d'olive
+- 200 g de feta (bloc entier)
+- 465 g de grosses crevettes crues décortiquées, ouvertes à plat avec un couteau bien aiguisé
+- 10 g de feuilles de coriandre, grossièrement hachées (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Mélangez dans un plat de cuisson rectangulaire (20 x 30 cm) ou rond (26 cm de diamètre) les flocons de piment, les piments rouges, l'ail, les tomates, l'huile, 1 cuillerée à café de sel et une bonne pincée de poivre. Enfournez pour 10 min, remuez, puis placez le bloc de feta au milieu. Remettez au four pour 15 min, jusqu'à ce que les tomates caramélisent et que la feta ait ramolli.
+3. Préchauffez le four en position gril.
+4. Incorporez les crevettes au mélange de tomates, en laissant la feta entière au centre. Arrosez la feta avec un peu de jus de cuisson et enfournez de nouveau pour 2 à 3 min, jusqu'à ce que les crevettes soient cuites et la feta bien dorée. Saupoudrez de coriandre (facultatif) et servez.
+
+## Noms ingrédients
+
+crevettes. tomates cerise. feta. ail. piment chipotle. piment rouge. coriandre
+---
+
+# Crevettes au pilpelchuma (ou à la harissa) et oignons verts
+
+## Commentaire
+
+Inspiré des crevettes koliwada (beignets de crevettes), un classique de la street food de Mumbai, simplifié ici avec du pilpelchuma, une pâte de piment et d'ail des cuisines juive et libyenne (la harissa à la rose en est une bonne alternative). L'ajout d'asperges (ou de haricots verts hors saison) en fait un plat complet. À servir avec du riz et de la crème aigre.
+
+*Préparation : 15 min — Marinade : 10 min — Cuisson : 5 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes en plat, ou 4 personnes en assortiment*
+
+- 115 g de pilpelchuma ou de harissa à la rose
+- 1½ cuil. à café de sirop d'érable
+- 12 grosses crevettes, décortiquées et déveinées avec la tête et la queue (environ 385 g)
+- 2 cuil. à soupe de farine de pois chiches (ou de farine tout usage)
+- 9 cl d'huile d'olive
+- 2 citrons verts : 1 cuil. à soupe de jus + des quartiers pour servir
+- 6 à 8 oignons verts, émincés en biseau (75 g)
+- Sel de mer en flocons
+
+---
+
+## Déroulé de la recette
+
+1. Mélangez 85 g de pilpelchuma avec le sirop d'érable et ¼ de cuillerée à café de sel, puis incorporez les crevettes et laissez mariner 10 min. Incorporez alors la farine de pois chiches.
+2. Mélangez le reste du pilpelchuma avec 2 cuillerées à soupe d'huile, le jus de citron vert et ¼ de cuillerée à café de sel, puis réservez.
+3. Faites chauffer 1 cuillerée à soupe d'huile à feu moyen-vif dans une grande poêle antiadhésive. Faites revenir les oignons verts pendant 1 min en remuant sans cesse, jusqu'à ce qu'ils ramollissent, puis transférez-les dans une assiette. Ajoutez dans la poêle 1½ cuillerée à soupe d'huile, puis déposez la moitié des crevettes en une seule couche et laissez-les cuire 1 min de chaque côté, jusqu'à ce qu'une croûte se forme. Transférez-les dans l'assiette contenant les oignons verts et répétez l'opération avec le reste d'huile et de crevettes. Remettez les crevettes et les oignons dans la poêle, puis remuez délicatement. Retirez la préparation du feu, puis arrosez-la avec le mélange d'huile et de pilpelchuma. Servez avec les quartiers de citron vert.
+
+## Noms ingrédients
+
+crevettes. oignons verts. citrons verts
+---
+
+# Bar poêlé en bkeila
+
+## Commentaire
+
+Inspiré de la bkeila, un ragoût tunisien obtenu en faisant confire longuement un gros volume d'épinards dans beaucoup d'huile. On en propose ici une version express, idéale pour utiliser des herbes qui ont perdu un peu de leur fraîcheur. À servir avec du yaourt nature ou des pommes de terre rôties aux épices et au yaourt.
+
+*Préparation : 10 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 80 g de jeunes épinards
+- 25 g d'aneth, haché grossièrement
+- 25 g de coriandre, hachée grossièrement
+- 25 g de persil, haché grossièrement
+- 5 gousses d'ail, hachées grossièrement
+- 1½ cuil. à café de cumin moulu
+- 1 cuil. à café de coriandre moulue
+- 15 cl d'huile d'olive
+- 1 oignon, coupé en deux, émincé (150 g)
+- 2 citrons verts : 1 cuil. à soupe de jus + des quartiers pour servir
+- 4 filets de bar avec la peau, coupés en deux (360 g)
+- Yaourt grec, pour servir (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Placez les sept premiers ingrédients dans le bol d'un robot et mixez jusqu'à ce qu'ils soient finement hachés.
+2. Faites chauffer 8 cl d'huile à feu moyen-vif dans une sauteuse de taille moyenne. Ajoutez l'oignon et faites-le revenir environ 7 min en remuant souvent, jusqu'à ce qu'il soit bien doré. Baissez à feu moyen, puis ajoutez le hachis de verdure, ½ cuillerée à café de sel et beaucoup de poivre. Faites cuire encore 7 min en remuant souvent, jusqu'à ce que le mélange ait pris une couleur d'un vert très sombre et une consistance souple. Incorporez 30 cl d'eau et le jus de citron vert, puis laissez cuire encore 12 à 15 min en remuant de temps en temps : il ne doit plus rester beaucoup de liquide. Incorporez 2 cuillerées à soupe d'huile et réservez.
+3. Faites chauffer 2 cuillerées à soupe d'huile à feu moyen-vif dans une poêle antiadhésive. Assaisonnez le poisson avec ½ cuillerée à café de sel et une bonne dose de poivre. Déposez la moitié des morceaux dans la poêle, côté peau en bas, et laissez-les cuire 1 min 30, jusqu'à ce que la peau soit dorée et croustillante. Retournez-les et laissez-les cuire 30 s sur l'autre face, puis transférez-les sur la bkeila, côté peau en haut. Répétez l'opération avec le reste des morceaux.
+4. Arrosez le poisson avec le reste d'huile (2 cuillerées à café) et servez avec du yaourt (facultatif) et les quartiers de citron vert.
+
+## Noms ingrédients
+
+bar. épinards. aneth. coriandre. persil. ail. oignons. citrons verts. yaourt grec
+---
+
+# Saumon au pesto d'abricot et coriandre
+
+## Commentaire
+
+Le condiment s'inspire du chamoy, une sauce mexicaine à base de fruits (souvent abricots, mangues ou prunes), d'épices, de sel et de piment, retravaillée ici comme un pesto. Il se conserve jusqu'à 3 jours au réfrigérateur. D'autres poissons conviennent, comme la truite ; privilégiez un produit issu de la pêche durable.
+
+*Préparation : 10 min — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 25 g de graines de courge
+- 8 cl d'huile d'olive
+- 50 g d'abricots secs, grossièrement hachés
+- 1 piment rouge, grossièrement haché
+- 1 petite gousse d'ail, grossièrement hachée
+- 30 g de coriandre, grossièrement hachée
+- 1 cuil. à café de Tabasco
+- 2 à 3 citrons verts : 1 cuil. à café de zeste + 2 cuil. à soupe de jus + des quartiers pour servir
+- 6 filets de saumon (ou de truite), avec la peau (150 g chacun)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four en position gril.
+2. Mettez les graines de courge dans une petite poêle, avec 1 cuillerée à café d'huile et une pincée de sel. Faites-les griller environ 3 min à feu moyen, jusqu'à ce qu'elles commencent à éclater, puis laissez-les refroidir. Transférez-les dans le bol d'un robot, avec les abricots, le piment, l'ail et la coriandre. Mixez jusqu'à ce que la coriandre soit finement hachée (les abricots peuvent présenter encore quelques morceaux). Transférez la préparation dans un saladier, puis incorporez 6 cl d'huile, 3 cuillerées à soupe d'eau, le Tabasco, le zeste et le jus de citron vert, ainsi que ½ cuillerée à café de sel.
+3. Badigeonnez les filets de poisson avec l'huile restante (1 cuillerée à soupe), assaisonnez-les sur les deux faces avec ½ cuillerée à café de sel et un peu de poivre. Placez-les sur une plaque à rôtir recouverte de papier d'aluminium, côté peau en bas, et faites-les griller 8 à 10 min au four, jusqu'à ce qu'ils soient dorés et cuits à cœur. Déposez le pesto dessus à la cuillère et servez avec les quartiers de citron vert.
+
+## Noms ingrédients
+
+saumon. abricots secs. piment rouge. ail. coriandre. citrons verts
+---
+
+# Les buns de Jake au maquereau fumé
+
+## Commentaire
+
+Née d'une discussion au laboratoire sur le « plat réconfortant parfait » : pour Jake, c'est quelque chose de frit, à manger avec les doigts. Ajoutez un bun moelleux, une généreuse cuillerée de mayonnaise et un condiment relevé comme une salsa verde. Le maquereau fumé est l'option simple, mais d'autres poissons gras (thon, saumon ou sardines) conviennent aussi.
+
+*Préparation : 10 min — Cuisson : 5 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes*
+
+- 50 g de chou blanc, finement émincé
+- 2 cuil. à café de jus de citron
+- 1 cuil. à café d'huile d'olive
+- 2 cuil. à café de harissa à la rose
+- 2 filets de maquereau fumé
+- 2 buns (pain ordinaire ou brioché), coupés en deux et grillés
+- 2 cuil. à soupe de mayonnaise
+- Sel de mer fin
+
+### Salsa verde
+
+- 1 à 2 piments verts (épépinés pour une saveur moins relevée), hachés grossièrement (25 g)
+- 25 g de coriandre, hachée grossièrement
+- 1 petite gousse d'ail
+- 1 cuil. à café d'origan séché
+- 1 cuil. à café de graines de cumin, légèrement écrasées
+- 3 cuil. à soupe d'huile de tournesol
+- 2 cuil. à café de vinaigre de xérès ou de vin rouge
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Mélangez tous les ingrédients de la salsa dans le bol d'un robot (ou hachez-les finement à la main), avec 2 cuillerées à soupe d'eau et ¼ de cuillerée à café de sel. Mixez jusqu'à obtention d'un hachis fin, puis réservez.
+2. Mélangez le chou et le jus de citron dans un bol. Réservez.
+3. Faites chauffer à feu moyen-vif une grande poêle antiadhésive. Ajoutez l'huile, 1 cuillerée à café de harissa et les filets de maquereau, côté peau en bas. Faites-les chauffer 3 min, en les retournant à mi-cuisson, puis transférez-les dans une assiette et badigeonnez-les du reste de harissa (1 cuillerée à café). Tartinez les buns de mayonnaise et de salsa verde. Coupez chaque filet en deux, puis formez les sandwichs en disposant le chou sur le maquereau. Dégustez bien chaud.
+
+## Noms ingrédients
+
+maquereau. chou blanc. pain. piment vert. coriandre. ail
+---
+
+# Parmigiana de butternut
+
+## Commentaire
+
+Une parmigiana – des tranches d'aubergines recouvertes de fromage et cuites au four – revisitée sans parmesan ni aubergines, mais qui en reprend les saveurs et le fondant, avec l'avantage d'être bien plus rapide. Tout se prépare dans le même plat. À servir avec une laitue beurre.
+
+*Préparation : 20 min — Cuisson : 50 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 1 courge butternut (environ 1,3 kg), avec la peau, coupée en deux dans la longueur et épépinée
+- 10,5 cl d'huile d'olive
+- 4 à 5 tomates prunes, la chair grossièrement râpée (380 g)
+- 1 cuil. à soupe de concentré de tomates
+- 1 pincée de quatre-épices
+- ½ cuil. à café de cumin moulu
+- ¼ de cuil. à café de cannelle moulue
+- ¼ de cuil. à café de sucre en poudre
+- 25 g de chapelure panko
+- 1 gousse d'ail, écrasée
+- 2 cuil. à café de zaatar
+- 4 brins d'origan + quelques feuilles pour la garniture
+- 125 g de taleggio (ou encore de brie ou de mozzarella), en fines tranches
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Coupez chaque demi-courge en trois dans la longueur et disposez les morceaux dans un plat de cuisson. Badigeonnez-les avec 2 cuillerées à soupe d'huile, puis assaisonnez avec ½ cuillerée à café de sel et une bonne pincée de poivre. Enfournez pour 35 min environ, jusqu'à ce qu'ils soient dorés et cuits à cœur.
+3. Dans un bol, mélangez les tomates, le concentré de tomates, les épices, le sucre, 3 cuillerées à soupe d'huile, 2 cuillerées à soupe d'eau et ½ cuillerée à café de sel. Réservez.
+4. Dans un autre bol, mélangez la chapelure, l'ail, ½ cuillerée à café de zaatar et 1 cuillerée à soupe d'huile.
+5. Sortez le plat du four et versez le mélange aux tomates autour des quartiers de courge, avant d'ajouter les brins d'origan. Répartissez le fromage sur la courge, saupoudrez du mélange à base de chapelure et arrosez avec l'huile restante (1 cuillerée à soupe). Remettez au four pour 10 à 15 min, jusqu'à ce que la sauce bouillonne et que la garniture soit bien gratinée. Saupoudrez de zaatar et de feuilles d'origan, puis servez.
+
+## Noms ingrédients
+
+butternut. tomate. concentré de tomate. ail. zaatar. taleggio
+---
+
+# Ragoût de pois chiches au baharat et à l'orange
+
+## Commentaire
+
+Un seul ustensile et aucune surveillance : chaque ingrédient apporte sa touche (goût de noisette des pois chiches, saveur salée des olives, chaleur du baharat, fraîcheur de l'estragon, acidité du yaourt). Se déguste chaud ou à température ambiante, avec du riz ou des pains plats de type pita. Se garde 3 jours au réfrigérateur. Les pois chiches noirs sont plus fermes et plus prononcés, mais des blancs ou des haricots noirs conviennent aussi.
+
+*Préparation : 5 min — Cuisson : 1 h 30 — Repos : 10 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 570 g de pois chiches noirs (ou blancs) en bocal (ou 800 g en conserve), égouttés, en réservant le liquide de cuisson (400 g)
+- 250 g de tomates cerises
+- 12 gousses d'ail, pelées et écrasées avec le plat d'une lame de couteau
+- 1 petite orange, coupée en quatre puis en fines tranches (100 g)
+- 50 g d'olives vertes dénoyautées
+- 1 cuil. à soupe de concentré de tomates
+- 1 cuil. à soupe de mélange d'épices baharat
+- ¼ de cuil. à café de curcuma moulu
+- 10 cl d'huile d'olive
+- 5 g de feuilles d'estragon
+- Yaourt grec, pour servir
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 160 °C en chaleur tournante (180 °C en chaleur statique).
+2. Dans une sauteuse allant au four (26 cm de diamètre), mélangez tous les ingrédients à l'exception de l'estragon et du yaourt, puis incorporez ¾ de cuillerée à café de sel et 10 cl du jus de cuisson des haricots. Couvrez et enfournez pour 1 h 30, en remuant à mi-cuisson. Sortez du four et laissez reposer 10 min. Incorporez l'estragon et servez avec le yaourt.
+
+## Noms ingrédients
+
+pois chiches. tomates cerise. ail. oranges. olives vertes. concentré de tomate. yaourt grec
+
+---
+
+# Halloumi braisé aux tomates et haricots cornille
+
+## Commentaire
+
+Accompagné de riz ou de pain, ce plat se prête à un dîner simple pour deux, mais se propose aussi dans un assortiment de mezze. Il se marie bien avec les haricots verts au miso et au pamplemousse, ou tout autre légume de saison. Servi avec deux œufs au plat, il fait un petit déjeuner parfait pour le week-end.
+
+*Préparation : 10 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes*
+
+- 350 g de tomates cerises (de couleurs variées, ce sera encore plus joli ; la moitié coupées en deux, l'autre moitié laissées entières)
+- 400 g de haricots cornille (ou de haricots blancs), rincés (poids égoutté 240 g)
+- 5 gousses d'ail : 4 gousses émincées, 1 gousse écrasée
+- 5 à 6 brins de thym + 1 cuil. à café de feuilles finement hachées
+- 1 citron : 4 fines lanières de zeste, le reste du zeste râpé + 1 cuil. à soupe de jus
+- 9 cl d'huile d'olive
+- 250 g de halloumi, coupé en 6 tranches
+- 1 cuil. à café de zaatar
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Dans un plat rond peu profond allant au four (26 cm de diamètre), mélangez les tomates avec les haricots, l'ail émincé, les brins de thym, les zestes de citron en lanières, le jus de citron et 7,5 cl d'huile d'olive. Incorporez ½ cuillerée à café de sel et une bonne pincée de poivre. Disposez les tranches de halloumi dans le plat, sans les enfoncer dans les ingrédients (elles doivent rester visibles), puis arrosez-les avec le reste d'huile (1 cuillerée à soupe) et enfournez pour 30 à 35 min, jusqu'à ce que les tomates aient rendu leur jus et que le fromage soit gratiné.
+3. Mélangez dans un bol l'ail écrasé, les feuilles de thym, le zeste de citron râpé et le zaatar. Sortez le plat du four, incorporez ce mélange et servez.
+
+## Noms ingrédients
+
+halloumi. tomates cerise. ail. citrons. zaatar
+<!-- haricots cornille absents de la liste -->
+---
+
+# Gnocchis aux petits pois et fromage
+
+## Commentaire
+
+Ces gnocchis moelleux, accompagnés de petits pois fondants et de stracciatella crémeuse, font un plat réconfortant one pot qui séduira petits et grands. Pour les palais sensibles, on peut supprimer le piment d'Urfa. À défaut de stracciatella, la burrata ou la mozzarella conviennent très bien.
+
+*Préparation : 10 min — Cuisson : 40 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 6 cl d'huile d'olive
+- 25 g de beurre doux
+- 4 à 5 brins d'origan
+- 1 échalote banane, émincée (100 g)
+- 4 gousses d'ail, émincées
+- 1 citron : 6 lanières de zeste + des quartiers pour servir
+- 400 g de petits pois surgelés (pas besoin de les décongeler)
+- 1 cuil. à café de flocons de piment d'Urfa + un peu pour servir
+- 15 cl de bouillon de volaille ou de légumes
+- 450 g de gnocchis de pommes de terre frais
+- 125 g de stracciatella (ou encore de burrata ou de mozzarella)
+- 25 g de parmesan, finement râpé
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Faites chauffer l'huile et le beurre à feu moyen-vif dans une grande sauteuse. Ajoutez les brins d'origan et faites-les revenir environ 2 min, jusqu'à ce qu'ils soient croustillants. Transférez-les sur une assiette tapissée de papier absorbant.
+2. Ajoutez dans la sauteuse l'échalote, l'ail et le zeste de citron, puis faites-les cuire 5 min, jusqu'à ce qu'ils commencent à colorer. Incorporez les petits pois, les flocons de piment, le bouillon et ¾ de cuillerée à café de sel. Portez à ébullition, puis baissez à feu moyen-doux, couvrez et laissez cuire 15 min. Ajoutez les gnocchis et prolongez la cuisson de 15 min, toujours à couvert.
+3. Hors du feu, incorporez 1 cuillerée de stracciatella (ou quelques morceaux de burrata ou de mozzarella) sans trop mélanger la préparation. Couvrez de nouveau et laissez reposer quelques minutes pour que le fromage fonde. Parsemez d'origan frit (les feuilles seulement), de parmesan et de flocons de piment, puis servez.
+
+## Noms ingrédients
+
+échalotes. ail. citrons. petits pois. mozzarella. parmesan. piment d'Urfa
+<!-- gnocchis absents de la liste -->
+---
+
+# Chou-fleur en soufflé gratiné
+
+## Commentaire
+
+Ce plat tient à la fois du soufflé et du gratin de chou-fleur : léger et réconfortant, et si simple à préparer qu'il deviendra un incontournable des dîners express. Il s'accompagne très bien d'une salade ou de saucisses.
+
+*Préparation : 10 min — Cuisson : 55 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 1 chou-fleur, en bouquets de 5 cm (700 g)
+- 2 échalotes bananes, émincées (150 g)
+- 2 cuil. à café de ras-el-hanout
+- 10 cl d'huile d'olive
+- 200 g de tomates cerises, coupées en deux
+- 6 œufs
+- 300 g de fromage blanc
+- 150 g de cheddar affiné, râpé
+- 2 gousses d'ail, écrasées
+- 75 g de farine avec levure incorporée
+- 25 g de feuilles de basilic, grossièrement déchiquetées
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Dans une sauteuse à fond épais allant au four (30 cm de diamètre), mélangez le chou-fleur, les échalotes, le ras-el-hanout et l'huile. Assaisonnez avec 1 cuillerée à café de sel et beaucoup de poivre, mélangez, puis enfournez pour 20 min. Incorporez les tomates et remettez le plat au four pour 15 à 20 min, jusqu'à ce que le chou-fleur et les échalotes soient caramélisés et que les tomates aient rendu leur jus.
+3. Battez ensemble les œufs, le fromage blanc, le cheddar, l'ail, la farine et ¼ de cuillerée à café de sel. Incorporez le basilic et versez le tout sur le chou-fleur. Enfournez pour 15 min, jusqu'à ce que le mélange soit bien gratiné. Servez chaud ou à température ambiante.
+
+## Noms ingrédients
+
+chou-fleur. échalotes. ras-el-hanout. tomates cerise. œuf. cheddar. ail. basilic
+---
+
+# Haricots mungo aux courgettes et pommes de terre
+
+## Commentaire
+
+Ce ragoût a quelque chose de magique sous son apparente simplicité : les courgettes fondantes, les notes épicées discrètes et le moelleux des pommes de terre. On peut ajouter un trait de yaourt pour la fraîcheur, ou un filet de shatta pour une saveur plus intense. À servir avec du riz ou des pains plats. Les haricots mungo doivent tremper toute une nuit, à anticiper la veille.
+
+*Préparation : 10 min — Trempage : 1 nuit — Cuisson : 1 h 30 — Repos : 10 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 7,5 cl d'huile d'olive + un peu pour servir
+- 2 oignons, hachés (300 g)
+- 25 g de gingembre, pelé et râpé
+- 4 gousses d'ail, écrasées
+- 2 à 3 pommes de terre à chair farineuse (Yukon Gold), pelées et coupées en morceaux de 2 cm (300 g)
+- ½ cuil. à café de curcuma moulu
+- 2 cuil. à café de cumin moulu
+- 1 bâton de cannelle
+- 250 g de haricots mungo, trempés toute une nuit et égouttés
+- 500 g de courgettes, en morceaux de 4 cm
+- 2 à 3 tomates, coupées en quartiers (300 g)
+- 75 cl de bouillon de légumes ou de volaille (ou d'eau)
+- 10 g de feuilles de coriandre, hachées
+- Quartiers de citron, pour servir
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Versez l'huile dans une grande sauteuse et faites-la chauffer à feu moyen-vif. Ajoutez les oignons et 1 cuillerée à café de sel, puis faites-les revenir 10 à 15 min en remuant souvent, jusqu'à ce qu'ils soient caramélisés. Ajoutez le gingembre, l'ail, les pommes de terre, le curcuma, le cumin et la cannelle, puis laissez cuire encore 5 min. Ajoutez les haricots mungo, les courgettes, les tomates, le bouillon (ou l'eau), 1 cuillerée à café de sel et beaucoup de poivre. Portez à ébullition, puis réduisez à feu moyen-doux.
+2. Couvrez et laissez mijoter 1 h environ, en remuant de temps en temps, jusqu'à ce que tous les légumes soient tendres. Retirez le couvercle et poursuivez la cuisson pendant 5 à 10 min pour que le ragoût épaississe. Incorporez la coriandre et laissez reposer 10 min, arrosez d'un filet d'huile d'olive et servez avec les quartiers de citron.
+
+## Noms ingrédients
+
+oignons. gingembre. ail. pomme de terre. haricots mungo. courgettes. tomate. coriandre. citrons
+---
+
+# Poivrons romano farcis
+
+## Commentaire
+
+Une deuxième version de poivrons farcis, dévorée en moins d'une minute au laboratoire. À peine plus d'une demi-heure de préparation : un accompagnement idéal des beignets de patates douces, de la salade d'œufs ou des haricots blancs et beurre au piment d'Urfa. Pour une version végétarienne, supprimez les anchois ou remplacez-les par des olives noires à la grecque (en complétant l'assaisonnement avec ¼ de cuillerée à café de sel et 1 cuillerée à soupe d'huile d'olive).
+
+*Préparation : 10 min — Cuisson : 30 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 6 poivrons romano, coupés en deux dans la longueur puis épépinés
+- 6 cl d'huile d'olive
+- 250 g de ricotta
+- 150 g de mozzarella ferme, râpée
+- 6 anchois à l'huile, finement hachés (25 g) + 1 cuil. à soupe d'huile du bocal
+- 80 g de chapelure fraîche
+- 40 g de câpres, grossièrement hachées
+- 1 cuil. à café de zeste de citron, finement râpé
+- 1 cuil. à café de flocons de piment d'Alep (ou ¼ de cuil. à café de flocons de piment rouge)
+- 15 g de feuilles de persil, hachées grossièrement
+- 1 gousse d'ail, écrasée
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Disposez les poivrons sur une grande plaque à rôtir tapissée de papier sulfurisé, face coupée en haut, puis arrosez-les de 2 cuillerées à soupe d'huile et saupoudrez-les de ¼ de cuillerée à café de sel. Enfournez pour 10 min environ, jusqu'à ce qu'ils soient tendres, puis laissez-les refroidir sur la plaque.
+3. Mélangez la ricotta avec la mozzarella et réservez.
+4. Dans un saladier, mélangez les anchois avec la chapelure, les câpres, le zeste de citron, les flocons de piment, le persil, ¼ de cuillerée à café de sel et le reste d'huile d'olive (2 cuillerées à soupe).
+5. Déposez dans chaque poivron 2 cuillerées à soupe du mélange ricotta-mozzarella et égalisez le dessus. Saupoudrez du mélange aux anchois et serrez les poivrons dans le plat pour que leurs bords ne s'effondrent pas. Remettez-les au four pour 20 min, ou jusqu'à ce que le dessus soit bien gratiné. Servez chaud.
+
+## Noms ingrédients
+
+poivron rouge. ricotta. mozzarella. câpres. citrons. persil. ail. piment d'Alep
+---
+
+# Risotto vert au four
+
+## Commentaire
+
+Traditionnellement, le risotto exige une surveillance constante. Cette version cuite au four épargne cette contrainte : le résultat est moins crémeux, mais ce léger défaut est compensé par une saveur intense – grâce au thym et aux blettes –, tandis que la mozzarella apporte de l'onctuosité.
+
+*Préparation : 10 min — Cuisson : 1 h*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 10 cl d'huile d'olive
+- 2 oignons, finement hachés (250 g)
+- 300 g de blettes vertes ou arc-en-ciel : séparer les feuilles et les côtes, puis émincer les côtes
+- 5 g de feuilles de thym, grossièrement hachées
+- 1 l de bouillon de volaille ou de légumes
+- 3 gousses d'ail, pelées
+- 1 citron : 6 fines lanières de zeste + des quartiers pour servir
+- 200 g de riz à risotto
+- 125 g de mozzarella di bufala
+- 1 à 2 cuil. à soupe de crème double, pour servir (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Versez 8,5 cl d'huile dans un plat de cuisson rectangulaire (20 x 30 cm) ou rond (30 cm de diamètre), puis ajoutez les oignons, les côtes de blettes, le thym, 1 cuillerée à café de sel et beaucoup de poivre. Enfournez pour 25 min, en remuant à mi-cuisson, jusqu'à ce que les oignons soient fondants et dorés.
+3. Versez le bouillon dans une casserole de taille moyenne et portez à ébullition. Ajoutez l'ail, les feuilles de blettes et les zestes de citron, puis laissez cuire 3 min. Avec une pince, retirez les blettes, l'ail et les zestes de citron et mettez-les dans le bol d'un robot, avec 1 à 2 cuillerées à soupe de bouillon. Mixez jusqu'à obtention d'une purée lisse. Réservez le reste du bouillon.
+4. Ajoutez le riz et le bouillon réservé dans le plat contenant les oignons, mélangez bien, puis enfournez pour 20 à 25 min : le riz doit être al dente et avoir absorbé la plus grande partie du liquide. Incorporez la purée de blettes. Déchirez la mozzarella en morceaux de la taille d'une bouchée que vous répartissez sur le risotto. Arrosez avec l'huile restante (1 cuillerée à soupe) et remettez le plat au four pour 10 min, jusqu'à ce que le fromage soit complètement fondu. Ajoutez la crème double (facultatif) et servez sans attendre avec les quartiers de citron.
+
+## Noms ingrédients
+
+oignons. blettes. ail. citrons. mozzarella di bufala
+<!-- riz absent de la liste -->
+---
+
+# Lentilles fondantes au beurre de curry
+
+## Commentaire
+
+Un plat réconfortant – des oignons fondants cuits au beurre, les notes chaudes du curry et des lentilles onctueuses – qui ne demande aucun effort. Il suffit de l'accompagner de riz ou de pains plats, mais on peut aussi le servir avec un accompagnement croustillant, par exemple des pommes de terre rôties au chaat masala.
+
+*Préparation : 5 min — Cuisson : 25 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes en plat, ou 4 personnes en assortiment*
+
+- 50 g de beurre doux, coupé en petits cubes
+- 1 gros oignon, finement haché (220 g)
+- 1 cuil. à café de curry en poudre (doux ou moyen)
+- ¼ de cuil. à café de curcuma moulu
+- 700 g de lentilles en bocal, avec leur liquide de cuisson, ou 800 g en conserve en métal
+- 1 cuil. à soupe de crème double, pour servir (facultatif)
+- Salsa verde, pour servir (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Dans une sauteuse de taille moyenne, faites fondre 40 g de beurre à feu moyen. Ajoutez l'oignon, ¼ de cuillerée à café de sel et un peu de poivre. Laissez cuire environ 15 min en remuant de temps en temps, jusqu'à ce que l'oignon soit fondant et doré.
+2. Ajoutez le curry et le curcuma, laissez cuire 2 min, puis versez les lentilles avec leur jus (si vous utilisez des lentilles en bocal, rajoutez 7,5 cl d'eau). Portez à ébullition et laissez mijoter environ 4 min à découvert, jusqu'à ce que le mélange prenne une consistance crémeuse. Hors du feu, incorporez le reste du beurre. Arrosez de crème et de salsa (facultatif), puis servez.
+
+## Noms ingrédients
+
+oignons. lentilles
+---
+
+# Tofu à l'aigre-douce
+
+## Commentaire
+
+Une sauce pimentée pas trop relevée, parfumée aux baies d'épine-vinette. On peut la préparer à l'avance et la conserver au réfrigérateur, pour servir ce plat en moins de 10 min. À accompagner de légumes verts.
+
+*Préparation : 10 min — Cuisson : 25 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes*
+
+### Sauce à l'épine-vinette
+
+- 25 g de baies d'épine-vinette (ou 40 g de groseilles)
+- 85 g de sucre roux
+- 1 cuil. à soupe de sauce soja
+- 3 citrons verts : 3,5 cl de jus + des quartiers pour servir
+- 1 piment rouge, finement émincé
+- Sel de mer fin
+
+### Tofu
+
+- 3 cuil. à soupe d'huile de tournesol
+- 400 g de tofu ferme, bien séché et coupé en cubes de 2 cm
+- 2 cuil. à soupe de fécule de maïs
+- 50 g de cacahuètes salées, grossièrement hachées
+- 1 petit oignon rouge, émincé (70 g)
+- 20 g de feuilles de basilic (romain ou thaï)
+
+---
+
+## Déroulé de la recette
+
+1. Mettez dans une casserole les baies d'épine-vinette, le sucre et la sauce soja, puis ajoutez 15 cl d'eau et ½ cuillerée à café de sel. Portez à ébullition à feu moyen-vif et laissez cuire environ 15 min, jusqu'à ce que le mélange réduise et prenne une consistance sirupeuse. Hors du feu, ajoutez le jus de citron vert et le piment, puis réservez.
+2. Faites chauffer l'huile à feu vif dans une grande sauteuse. Enrobez le tofu de fécule de maïs, puis déposez-le dans la sauteuse et laissez-le cuire environ 5 min en le retournant souvent, jusqu'à ce qu'il soit doré et croustillant. Incorporez la sauce à l'épine-vinette et laissez mijoter 1 à 2 min en remuant constamment ; la sauce doit prendre la consistance d'une confiture et enrober les cubes de tofu. Retirez la sauteuse du feu, ajoutez les cacahuètes, l'oignon et le basilic, puis servez avec les quartiers de citron vert.
+
+## Noms ingrédients
+
+tofu ferme. citrons verts. piment rouge. cacahuètes. oignons rouges. basilic
+<!-- baies d'épine-vinette absentes de la liste -->
+---
+
+# Quartiers de chou-fleur rôtis sauce romesco
+
+## Commentaire
+
+Assez copieux pour un plat végétarien, mais aussi parfait en accompagnement. La sauce romesco – à base de tomates et de poivrons – est très polyvalente : elle se marie aussi avec des légumes rôtis, du houmous, des côtelettes d'agneau ou du poisson frit. Elle peut être préparée une journée à l'avance et conservée au réfrigérateur.
+
+*Préparation : 10 min — Cuisson : 50 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 1 cuil. à café de graines de cumin, grillées et légèrement concassées
+- 50 g de noisettes blanchies, grillées et légèrement concassées
+- 1 poivron rouge, épépiné et coupé en 6 quartiers (150 g)
+- 2 tomates prunes, coupées en quartiers (240 g)
+- 10 cl d'huile d'olive
+- 1 petite gousse d'ail, écrasée
+- ½ cuil. à soupe de vinaigre de xérès
+- 1 cuil. à café de sirop d'érable
+- 1 chou-fleur moyen, feuilles retirées, puis coupé en 8 quartiers (800 g)
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 240 °C en chaleur tournante (260 °C en chaleur statique).
+2. Mélangez le cumin et les noisettes, puis réservez.
+3. Pour préparer la sauce romesco, déposez le poivron et les tomates sur une plaque à rôtir tapissée de papier sulfurisé, ajoutez ½ cuillerée à café de sel et 1 cuillerée à soupe d'huile, mélangez, puis enfournez pour 20 à 25 min, jusqu'à ce que la peau des légumes forme des cloques et commence à noircir. Laissez refroidir légèrement, puis transférez le mélange dans le bol d'un robot et mixez, jusqu'à obtention d'une texture légèrement irrégulière. Transférez la préparation dans un saladier et incorporez l'ail, le vinaigre, le sirop d'érable, 4 cl d'huile, ½ cuillerée à café de sel et le mélange noisettes-cumin (réservez 1 cuillerée à soupe).
+4. Réglez le four à 220 °C en chaleur tournante (240 °C en chaleur statique). Déposez le chou-fleur sur la plaque à rôtir, avec ¼ de cuillerée à café de sel et le reste de l'huile d'olive (3 cuillerées à soupe). Mélangez bien, puis enfournez pour environ 25 min, en retournant le chou-fleur à mi-cuisson, jusqu'à ce qu'il soit tendre et légèrement grillé.
+5. Transférez le chou-fleur dans un plat de service et nappez-le de sauce romesco. Saupoudrez du reste du mélange noisettes-cumin et servez chaud ou à température ambiante.
+
+## Noms ingrédients
+
+chou-fleur. noisettes. poivron rouge. tomate. ail
+---
+
+# Tatin de fenouil aux raisins et olives
+
+## Commentaire
+
+Si vous estimez qu'un mélange de fruits à coque suffit pour un apéritif, mais que vous n'êtes pas du genre à faire une tarte salée maison, oubliez ces préjugés : cette recette a l'air sophistiquée et peut intimider, mais elle est vraiment facile à préparer. À découper en bouchées carrées pour l'apéritif, ou en parts plus généreuses pour un dîner léger, avec une salade verte.
+
+*Préparation : 10 min — Cuisson : 1 h 15*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 à 8 personnes*
+
+- 4 bulbes de fenouil, parés, coupés en deux dans la longueur puis en quartiers de 3 cm (750 g)
+- 2 cuil. à café de graines de fenouil, écrasées
+- 100 g de grains de raisin rouge sans pépins
+- 8 cl de sirop d'érable
+- 85 g de beurre doux, coupé en petits cubes
+- 75 g d'olives Kalamata dénoyautées (ou d'autres olives noires)
+- 325 g de pâte feuilletée au beurre prête à l'emploi
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 230 °C en chaleur tournante (250 °C en chaleur statique).
+2. Sur une plaque à rôtir (23 x 32 cm) tapissée de papier sulfurisé (il doit légèrement déborder sur les côtés), répartissez le fenouil, les graines de fenouil, les grains de raisin, le sirop d'érable et le beurre. Ajoutez 1½ cuillerée à café de sel, poivrez généreusement, puis mélangez les ingrédients. Enfournez pour 40 à 45 min jusqu'à ce que les fenouils commencent à caraméliser, en les retournant à mi-cuisson, puis sortez la plaque du four.
+3. Baissez la température du four à 200 °C en chaleur tournante (220 °C en chaleur statique), répartissez les olives sur les fenouils, puis recouvrez ces derniers avec la pâte feuilletée, en rabattant les bords sur les côtés. Avec un couteau, pratiquez quelques petites entailles dans la pâte (pour laisser la vapeur s'échapper), puis enfournez pour 25 à 30 min, jusqu'à ce que la pâte soit gonflée et dorée. Laissez reposer 2 à 3 min, puis retournez la tarte sur un plat de service ou une planche en bois. Découpez en carrés et servez.
+
+## Noms ingrédients
+
+fenouil. raisin. olives de Kalamata. pâte feuilletée
+
+---
+
+# Pâtes aux courgettes et câpres croustillantes
+
+## Commentaire
+
+Une recette aux multiples nuances de vert : les courgettes sont préparées de deux manières – une partie frite, le reste mijoté doucement dans l'huile –, ce qui leur confère une saveur riche. Le résultat est si crémeux qu'il n'est pas nécessaire d'ajouter du fromage. Se déguste chaud ou à température ambiante.
+
+*Préparation : 20 min — Cuisson : 30 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 10 cl d'huile d'olive
+- 4 courgettes, coupées en tranches très fines à la mandoline (850 g)
+- 30 g de câpres, égouttées et séchées
+- 4 cuil. à café de vinaigre de vin rouge
+- 6 gousses d'ail, écrasées
+- 280 g de tubetti (ou autres pâtes courtes)
+- 85 cl d'eau bouillante
+- 10 g de feuilles de basilic, grossièrement hachées
+- 30 g de pistaches salées et grillées, grossièrement hachées
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Faites chauffer l'huile à feu moyen-vif dans une grande sauteuse, ajoutez un tiers des courgettes en rondelles et faites-les frire environ 7 min, jusqu'à ce qu'elles soient dorées. Ajoutez les câpres, couvrez et laissez cuire 1 min, jusqu'à ce que le grésillement de l'huile s'atténue. À l'aide d'une écumoire (pour laisser le plus possible d'huile dans la sauteuse), transférez les courgettes et les câpres dans un saladier, puis incorporez le vinaigre et une pincée de sel.
+2. Ajoutez dans la sauteuse le reste des courgettes et ¾ de cuillerée à café de sel. Faites revenir 5 min à feu vif en remuant souvent, jusqu'à ce que les courgettes soient légèrement dorées, puis incorporez l'ail et les pâtes. Faites cuire 1 min, puis versez l'eau et portez à ébullition. Réduisez à feu moyen et laissez cuire environ 15 min, en remuant souvent, jusqu'à ce que toute l'eau se soit évaporée et que les pâtes soient al dente.
+3. Hors du feu, incorporez le basilic. Parsemez le plat du mélange de courgettes et de câpres frites, agrémentez de pistaches et servez sans attendre.
+
+## Noms ingrédients
+
+courgettes. câpres. basilic. ail. pistaches
+---
+
+# Orecchiette aux courgettes et pois chiches
+
+## Commentaire
+
+Ici, la sauce se cuisine presque toute seule : courgettes râpées et oignon haché mijotent doucement dans l'huile, puis on ajoute des pois chiches cuits, des pâtes et un peu d'eau. Vingt minutes plus tard, le tour est joué ! Les orecchiette (« petites oreilles ») retiennent la sauce dans leur creux ; les conchiglie (en forme de coquillages) sont une bonne alternative.
+
+*Préparation : 15 min — Cuisson : 50 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 2 tomates, pelées et râpées (environ 130 g)
+- 1 cuil. à soupe de harissa à la rose
+- 10 cl d'huile d'olive
+- 2 courgettes, râpées grossièrement (400 g)
+- 1 gros oignon, finement haché (200 g)
+- 1 citron : 4 fines lanières de zeste + des quartiers pour servir
+- 2 gousses d'ail, écrasées
+- 1 cuil. à café de cumin moulu
+- 1 cuil. à café de menthe séchée
+- 250 g d'orecchiette
+- 370 g de pois chiches en bocal (ou 400 g en conserve), égouttés et rincés (240 g)
+- 10 g d'aneth, haché grossièrement + un peu pour servir
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Dans un bol, mélangez les tomates et la harissa avec 2,5 cl d'huile et ¼ de cuillerée à café de sel, puis réservez.
+2. Faites chauffer l'huile restante (7,5 cl) à feu moyen-vif dans une grande sauteuse, ajoutez les courgettes, l'oignon, les zestes de citron, l'ail et ½ cuillerée à café de sel, puis laissez cuire 25 min, jusqu'à ce que le tout soit doré. Incorporez le cumin et la menthe, poivrez généreusement, et poursuivez la cuisson quelques minutes. Ajoutez les orecchiette, les pois chiches, 75 cl d'eau, l'aneth et 1 cuillerée à café de sel. Portez à ébullition, puis baissez à feu moyen-doux. Couvrez et laissez cuire 20 min en remuant de temps en temps, jusqu'à ce que la sauce épaississe et enrobe les pâtes.
+3. Répartissez le mélange de tomates à la harissa sur le dessus, garnissez d'aneth et servez avec les quartiers de citron.
+
+## Noms ingrédients
+
+tomate. courgettes. oignons. citrons. ail. pois chiches. aneth
+---
+
+# Gâteau de pasta al diavolo
+
+## Commentaire
+
+Ce plat amusera toute la famille. Les zitoni sont les pâtes idéales – aussi longues que des spaghetti, mais tubulaires comme des macaroni ; les bucatini sont une bonne alternative. La harissa introduit la note brûlante et pimentée (al diavolo), que l'on peut omettre pour des enfants. Ce « gâteau » de pâtes se déguste de préférence le jour même.
+
+*Préparation : 15 min — Cuisson : 50 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 à 6 personnes*
+
+- 6 cl d'huile d'olive + un peu pour le moule
+- 40 g de beurre doux
+- 2 bulbes de fenouil, parés, coupés en deux et émincés (430 g)
+- 2 cuil. à café de graines de fenouil, écrasées
+- 3 gousses d'ail, émincées
+- 1 cuil. à café de sucre en poudre
+- 4 cuil. à soupe de harissa à la rose
+- 200 g de poivrons rouges grillés en bocal, égouttés et émincés
+- 100 g d'olives Kalamata dénoyautées
+- 350 g de coulis de tomates
+- 350 g de zitoni (ou de bucatini)
+- 125 g de mozzarella di bufala, coupée en morceaux de la taille d'une bouchée
+- 10 g de feuilles de basilic
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique). Tapissez de papier sulfurisé le fond d'un moule à charnière (23 cm de diamètre) et badigeonnez l'intérieur d'huile d'olive.
+2. Mettez dans une grande sauteuse l'huile, le beurre, le fenouil, les graines de fenouil et ½ cuillerée à café de sel, et faites-les cuire 5 min à feu moyen-vif en remuant de temps en temps, jusqu'à ce que les fenouils soient tendres. Ajoutez l'ail et le sucre, puis laissez cuire encore 10 min jusqu'à ce que les fenouils soient caramélisés. Ajoutez la harissa, les poivrons, les olives et le coulis de tomates, puis poursuivez la cuisson encore 10 min, jusqu'à ce que la sauce commence à épaissir.
+3. Pendant ce temps, portez à ébullition de l'eau légèrement salée dans une grande casserole. Ajoutez les pâtes et faites-les cuire environ 6 min, jusqu'à ce qu'elles soient souples. Égouttez-les et ajoutez-les dans la sauteuse, avec la mozzarella et le basilic. Mélangez bien, puis versez la préparation dans le moule en tassant avec une spatule. Enfournez pour 25 min, jusqu'à ce que le dessus commence à dorer. Glissez une spatule le long des parois du moule, puis laissez reposer 5 min. Retirez le côté du moule à charnière, puis retournez délicatement le gâteau sur un plat de service. Découpez-le en parts et servez.
+
+## Noms ingrédients
+
+fenouil. ail. poivron rouge. olives de Kalamata. tomate. mozzarella di bufala. basilic
+---
+
+# Carbonara à la courge
+
+## Commentaire
+
+En mélangeant des pâtes chaudes avec une préparation froide à base d'œufs et de fromage, on obtient une sauce légère et onctueuse. Le secret réside dans la maîtrise des températures et dans un peu d'eau de cuisson des pâtes ajoutée au mélange œufs-fromage. Ensuite, il suffit de remuer avec enthousiasme !
+
+*Préparation : 15 min — Cuisson : 20 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 12,5 cl d'huile d'olive
+- 4 gousses d'ail, émincées
+- 20 g de feuilles d'origan (ou de sauge)
+- 1 courge butternut (environ 900 g), pelée, épépinée et coupée en morceaux de 2 cm
+- 350 g de lumaca rigata (ou de conchiglie)
+- 65 g de parmesan, finement râpé + un peu pour servir
+- 3 œufs, battus
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Versez l'huile dans une grande sauteuse et faites-la chauffer à feu moyen-vif, puis faites revenir l'ail et l'origan pendant 2 min environ, jusqu'à ce que l'ail commence à dorer. À l'aide d'une écumoire, transférez-les dans un bol.
+2. Augmentez le feu sous la sauteuse et ajoutez la courge, avec 1 cuillerée à café de sel et 1 cuillerée à café de poivre. Laissez cuire 15 min en remuant de temps en temps, jusqu'à ce que la courge soit tendre et dorée.
+3. Pendant ce temps, portez de l'eau salée à ébullition dans une grande casserole. Ajoutez les pâtes et faites-les cuire environ 10 min, jusqu'à ce qu'elles soient al dente. Prélevez 10 cl d'eau de cuisson, égouttez les pâtes et ajoutez-les dans la sauteuse. Laissez cuire encore 2 min en remuant souvent, puis réservez.
+4. Mélangez dans un grand récipient le parmesan, les œufs et 5 cl d'eau de cuisson des pâtes (réservez le reste). Ajoutez les pâtes et la courge et remuez énergiquement pendant 2 min. Vous devez obtenir une sauce onctueuse qui enrobe les pâtes et la courge ; ajoutez au besoin le reste de l'eau de cuisson jusqu'à obtenir cette consistance. Servez dans des bols, avec l'origan et l'ail frits, ainsi qu'un peu de parmesan.
+
+## Noms ingrédients
+
+butternut. ail. parmesan. œuf
+---
+
+# Trofie aux champignons et au miso
+
+## Commentaire
+
+Cuire les pâtes avec les aromates jusqu'à absorption du liquide de cuisson préserve leur amidon et donne une texture onctueuse. Les champignons sont rôtis, ce qui concentre leurs arômes. N'oubliez pas les quartiers de citron pour servir : un trait d'acidité sublime cette recette.
+
+*Préparation : 15 min — Cuisson : 50 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 10,5 cl d'huile d'olive
+- 1 gros oignon, émincé (220 g)
+- 5 g de feuilles de thym, grossièrement hachées
+- 1 citron : 3 fines lanières de zeste + des quartiers pour servir
+- 3 gousses d'ail, écrasées
+- 3½ cuil. à soupe de miso blanc ou rouge
+- 250 g de trofie
+- 5 cl de boisson à l'avoine (ou une autre boisson végétale)
+- 600 g de champignons variés (éliminer les pieds trop durs et couper les champignons en morceaux pas trop gros)
+- 1½ cuil. à soupe de sirop d'érable
+- 15 g de feuilles de persil, grossièrement hachées
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 210 °C en chaleur tournante (230 °C en chaleur statique).
+2. Faites chauffer 3 cuillerées à soupe d'huile à feu moyen dans une grande sauteuse. Ajoutez l'oignon, le thym, les zestes de citron et ½ cuillerée à café de sel, puis laissez cuire environ 20 min, jusqu'à ce que les oignons soient caramélisés. Incorporez l'ail et ½ cuillerée à soupe de miso, faites cuire 1 min, puis ajoutez les pâtes, 60 cl d'eau, la boisson végétale et une bonne quantité de poivre. Portez à ébullition, puis baissez le feu, couvrez et laissez mijoter 25 min, jusqu'à ce que les pâtes aient absorbé presque tout le liquide et que vous obteniez une texture crémeuse.
+3. Pendant ce temps, étalez les champignons sur une plaque de cuisson tapissée de papier sulfurisé. Dans un bol, mélangez au fouet le reste du miso (3 cuillerées à soupe), le sirop d'érable et le reste de l'huile (6 cl), puis versez cette préparation sur les champignons. Mélangez bien et enfournez pour 15 à 20 min en remuant à mi-cuisson, jusqu'à ce que l'extérieur des champignons commence à caraméliser (la chair doit rester juteuse). Incorporez le persil, puis déposez le mélange sur les pâtes. Servez avec les quartiers de citron.
+
+## Noms ingrédients
+
+oignons. citrons. ail. champignons. persil
+---
+
+# Paccheri aux poireaux et citron
+
+## Commentaire
+
+Si vous préparez ce plat pour deux, divisez par deux la quantité de pâtes, mais pas celle des poireaux. Les restes se prêtent à garnir une frittata ou une omelette, à étaler sur du pain grillé, ou à déguster tels quels. Choisissez une excellente huile d'olive : cela fait toute la différence. Les paccheri (grosses pâtes en forme de tube) peuvent être remplacés par des rigatoni.
+
+*Préparation : 5 min — Cuisson : 25 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 9 cl d'huile d'olive
+- 500 g de poireaux, parés, coupés en deux dans la longueur puis en morceaux de 4 cm
+- 6 gousses d'ail, émincées
+- 5 brins d'origan + 1 cuil. à soupe de feuilles, grossièrement hachées
+- 1 citron : 3 fines lanières de zeste + 1 cuil. à soupe de jus + un peu plus pour servir
+- 350 g de paccheri
+- 2 à 3 cuil. à soupe de tahin
+- 1½ cuil. à café de zaatar
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Faites chauffer l'huile à feu moyen dans une grande sauteuse, puis ajoutez les poireaux, l'ail et les brins d'origan. Hachez grossièrement les zestes de citron et ajoutez-les dans la poêle, avec 1 cuillerée à café de sel. Faites cuire environ 20 min en remuant doucement, jusqu'à ce que les poireaux commencent à fondre (ils peuvent se séparer en filaments soyeux) et à se colorer ; baissez le feu s'ils brunissent trop rapidement.
+2. Pendant ce temps, portez à ébullition une casserole d'eau légèrement salée. Ajoutez les pâtes et faites-les cuire environ 12 min, jusqu'à ce qu'elles soient al dente. Égouttez-les en réservant 20 cl d'eau de cuisson, puis ajoutez-les dans la sauteuse, avec l'eau de cuisson réservée. Laissez cuire à feu moyen-doux en remuant constamment pour obtenir une sauce émulsionnée qui enrobe légèrement les pâtes. Ajoutez le jus de citron, les feuilles d'origan hachées et une bonne dose de poivre.
+3. Servez dans des bols en déposant sur chaque portion 1 à 2 cuillerées à café de tahin, une pincée de zaatar et un trait de jus de citron.
+
+## Noms ingrédients
+
+poireau. ail. citrons. tahin. zaatar
+---
+
+# The One Sauce pour les pâtes
+
+## Commentaire
+
+L'objectif était de créer une sauce aussi polyvalente dans ses ingrédients que dans ses usages – d'où son surnom de « The One Sauce », la seule dont vous aurez besoin. Elle se prépare avec des tomates fraîches et toutes les herbes aromatiques disponibles. À servir avec des pâtes, du poisson grillé, des haricots blancs ou des légumes rôtis. Elle se conserve 1 semaine au réfrigérateur et bien plus au congélateur.
+
+*Préparation : 5 min — Cuisson : 45 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 1 kg de tomates, coupées en tranches de 5 mm (ou coupées en deux si vous utilisez des tomates cerises)
+- Quelques brins d'aromates (origan, thym, romarin)
+- 20 cl d'huile d'olive
+- ½ à 1 cuil. à café de sucre en poudre (facultatif)
+- 2 têtes d'ail (éliminer 1 cm au sommet pour exposer les gousses)
+- 1½ cuil. à soupe de vinaigre de vin rouge
+- 15 g d'herbes fraîches (basilic, menthe, estragon), grossièrement ciselées
+- 360 g de fusilli lunghi (ou autres pâtes longues), cuites al dente juste avant de servir
+- Parmesan râpé, pour servir (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Dans un plat de cuisson, mélangez les tomates, les brins d'aromates, l'huile, le sucre (facultatif), l'ail, 1¾ cuillerée à café de sel et beaucoup de poivre. Étalez les tomates en une seule couche et enfournez pour environ 45 min, en remuant de temps en temps, jusqu'à ce qu'elles soient tendres et légèrement grillées. Retirez le plat du four et incorporez le vinaigre.
+3. Quand le mélange a un peu refroidi, retirez les tiges des aromates. Pressez les gousses d'ail pour expulser la pulpe, que vous écrasez à la fourchette dans la sauce, puis incorporez les herbes fraîches. Remuez délicatement pour que les saveurs se mélangent. Ajoutez les pâtes cuites, saupoudrez généreusement de parmesan (facultatif) et servez aussitôt.
+
+## Noms ingrédients
+
+tomate. ail. basilic. menthe. parmesan
+---
+
+# Casarecce, pois chiches et palourdes
+
+## Commentaire
+
+Testée d'abord avec des palourdes fraîches, comme dans la recette originale sicilienne, puis adaptée avec des palourdes en bocal pour une version plus facile. Le résultat reste très festif tout en étant simple, à condition d'avoir un placard bien garni : pois chiches en bocal, pâtes sèches, palourdes au naturel. Les casarecce (courtes, en spirale) retiennent bien la sauce ; les gemelli ou fusilli conviennent aussi.
+
+*Préparation : 10 min — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes*
+
+- 1 citron : ½ cuil. à café de zeste râpé + 1 cuil. à soupe de jus
+- 1 orange : ½ cuil. à café de zeste râpé + 1 cuil. à soupe de jus
+- 50 g de pistaches décortiquées, grillées et grossièrement hachées
+- 5 g de feuilles d'estragon, hachées grossièrement
+- 200 g de casarecce
+- 7,5 cl d'huile d'olive + un peu pour servir
+- 3 gousses d'ail, émincées
+- 1 cuil. à café de flocons de piment d'Alep
+- 370 g de pois chiches en bocal, égouttés et rincés (poids égoutté 250 g)
+- 5 cl d'ouzo (ou de vin blanc sec)
+- 195 g de palourdes en bocal au naturel, égouttées (conserver 2 cuil. à soupe de liquide)
+- 15 g de feuilles de persil
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Mélangez les zestes de citron et d'orange, les pistaches et l'estragon, puis réservez.
+2. Portez à ébullition une casserole d'eau bien salée, puis faites cuire les pâtes environ 8 min, jusqu'à ce qu'elles soient al dente.
+3. Pendant ce temps, versez l'huile dans une sauteuse de taille moyenne et faites-la chauffer à feu moyen. Ajoutez l'ail et les flocons de piment, puis laissez-les cuire 3 à 4 min, jusqu'à ce que l'ail soit doré. Ajoutez les pois chiches et l'ouzo, puis laissez cuire 3 à 4 min, jusqu'à ce que le liquide prenne la consistance d'un sirop léger. Ajoutez les palourdes et le liquide du bocal réservé, puis laissez cuire encore 3 à 4 min, jusqu'à ce que le liquide prenne la consistance d'un sirop léger.
+4. Égouttez les pâtes en réservant environ 15 cl d'eau de cuisson, puis ajoutez-les dans la sauteuse avec l'eau de cuisson réservée, les palourdes et le liquide de pois chiches réservé. Faites cuire 3 à 4 min en remuant fréquemment, jusqu'à ce que la sauce devienne onctueuse et enrobe légèrement les pâtes. Incorporez le persil et le jus des agrumes (citron et orange). Répartissez le reste du mélange aux pistaches sur les pâtes et servez aussitôt.
+
+## Noms ingrédients
+
+palourdes. pois chiches. pistaches. ail. citrons. oranges. persil. piment d'Alep
+---
+
+# Pâtes au thon épicé et crème de parmesan
+
+## Commentaire
+
+Une sauce qui rappelle le tonnato, rapide à confectionner, qui peut être réalisée en grande quantité et congelée. On peut tout à fait supprimer le piment s'il y a des enfants autour de la table. Les restes se réchauffent très bien.
+
+*Préparation : 10 min — Cuisson : 20 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 30 g de parmesan, finement râpé
+- 7,5 cl de crème double
+- 20 g de chapelure panko
+- 2 x 160 g de thon à l'huile d'olive en conserve, égoutté (réserver l'huile)
+- 6 anchois en saumure (25 g)
+- 4 gousses d'ail, écrasées
+- 300 g de tomates cerises, coupées en deux
+- 50 g de concentré de tomates
+- 1½ cuil. à café de graines de fenouil, légèrement écrasées
+- 1 cuil. à café de flocons de piment
+- 150 g de conchiglie
+- 20 g de feuilles de basilic
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Mélangez le parmesan et la crème dans un bol, puis réservez.
+2. Dans un autre bol, mélangez la chapelure avec 1 cuillerée à café d'huile du thon en conserve.
+3. Dans une sauteuse moyenne allant au four, mélangez le thon, le reste de l'huile des conserves et les six ingrédients suivants, puis faites chauffer la préparation à feu moyen-vif. Dès que le mélange commence à frémir, baissez à feu moyen, couvrez et laissez cuire 15 min en remuant souvent, jusqu'à ce que les tomates forment une sauce.
+4. Préchauffez le four en position gril.
+5. Pendant la cuisson de la sauce, portez à ébullition une grande casserole d'eau légèrement salée. Plongez les pâtes dedans et faites-les cuire 10 min, jusqu'à ce qu'elles soient al dente. Égouttez-les en réservant 15 cl d'eau de cuisson, puis ajoutez-les dans la sauteuse avec l'eau de cuisson réservée et le basilic. Mélangez vigoureusement, puis couvrez avec la crème au parmesan. Saupoudrez de chapelure et faites gratiner 5 min, jusqu'à ce que le dessus soit bien doré et que la sauce bouillonne.
+
+## Noms ingrédients
+
+thon en boîte. anchois. parmesan. ail. tomates cerise. concentré de tomate. basilic
+---
+
+# Riz à l'ail cuit au four
+
+## Commentaire
+
+Le riz signature de la mère de Yotam associe clou de girofle et cardamome. La touche personnelle tient au mode de cuisson – au four, pour des grains très moelleux – et à l'ail rôti, pour une note douce et profonde. Si vous avez le temps, rincez bien le riz et faites-le tremper au moins 30 min (toute une nuit, c'est encore mieux) avant de le cuire.
+
+*Préparation : 5 min — Cuisson : 40 min — Repos : 10 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 1 cuil. à soupe d'huile d'olive
+- 3 belles têtes d'ail (éliminer 1 cm au sommet pour exposer les gousses)
+- 50 g de beurre doux
+- 4 feuilles de laurier
+- 10 clous de girofle
+- 6 gousses de cardamome, écrasées
+- 1 citron : 4 fines lanières de zeste
+- 400 g de riz basmati, rincé et égoutté
+- 80 cl de bouillon de volaille ou de légumes (ou d'eau), bouillant
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique).
+2. Badigeonnez la face coupée des têtes d'ail avec l'huile et assaisonnez chacune d'elles avec une pincée de sel. Déposez-les dans un grand plat allant au four (environ 30 cm de diamètre), face coupée en bas, et faites-les rôtir 15 min. Sortez-les du four et transférez-les dans une assiette.
+3. Augmentez la température du four à 230 °C en chaleur tournante (250 °C en chaleur statique). Mélangez le reste des ingrédients dans le plat, ajoutez ½ cuillerée à café de sel et une bonne quantité de poivre, puis disposez les têtes d'ail dans le riz, face coupée en haut. Placez un morceau de papier sulfurisé sur le riz, couvrez hermétiquement le plat avec un couvercle ou du papier d'aluminium, puis enfournez pour 25 min.
+4. Retirez le riz du four et laissez-le reposer 10 min à couvert. Aérez le riz à la fourchette, pressez les gousses d'ail dessus pour en extraire la pulpe, puis mélangez et servez.
+
+## Noms ingrédients
+
+ail. citrons
+<!-- riz absent de la liste -->
+
+---
+
+# Haricots verts au miso et pamplemousse
+
+## Commentaire
+
+Facile à adapter pour une grande tablée, mais tout aussi parfaite pour un dîner en tête-à-tête, à accompagner d'un plat simple comme un poisson blanc grillé ou un filet de saumon. En saison, le jus de pamplemousse blanc apporte un bel équilibre entre douceur et acidité ; à défaut, le pamplemousse rose ou le citron conviennent.
+
+*Préparation : 10 min — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes en accompagnement*
+
+- 15 g de gingembre, pelé et finement râpé
+- 1½ cuil. à café de miso blanc
+- 2,5 cl de jus de pamplemousse blanc ou rose
+- 1 cuil. à café de sirop d'érable (ou de miel)
+- 2,5 cl d'huile de tournesol
+- 10 g de graines de sésame
+- 1 pincée de sucre en poudre
+- 350 g de haricots verts, équeutés
+- 2 oignons verts, émincés
+- 10 g de feuilles de coriandre, hachées grossièrement
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Dans un grand saladier, mélangez au fouet le gingembre, le miso, le jus de pamplemousse, le sirop d'érable et 2 cuillerées à café d'huile.
+2. Faites chauffer à feu moyen-vif une grande poêle antiadhésive pour y faire torréfier à sec les graines de sésame pendant 3 min environ, en remuant souvent jusqu'à ce qu'elles soient dorées. Transférez-les dans un mortier, ajoutez le sucre et une pincée de sel, puis pilez jusqu'à obtention d'une poudre grossière.
+3. Remettez la poêle à chauffer à feu vif, puis ajoutez ½ cuillerée à soupe d'huile et la moitié des haricots. Faites cuire 3 à 5 min, jusqu'à ce que les haricots soient uniformément grillés et devenus plus souples. Transférez-les dans le saladier et faites cuire le reste des haricots avec la ½ cuillerée à soupe d'huile restante.
+4. Quand tous les haricots sont dans le saladier, faites cuire à feu vif, dans la même poêle, les oignons verts pendant 1 min, jusqu'à ce qu'ils commencent à noircir. Transférez-les dans le saladier, avec la coriandre et ¼ de cuillerée à café de sel, mélangez bien, puis disposez le tout sur un plat de service. Saupoudrez de graines de sésame grillées et servez.
+
+## Noms ingrédients
+
+haricots verts. gingembre. pamplemousse. oignons verts. coriandre
+---
+
+# Asperges au miso et aux olives
+
+## Commentaire
+
+Griller les asperges – au lieu de les cuire à la vapeur ou de les blanchir – fait ressortir leur douceur naturelle et leur confère une note fumée. À défaut de poêle à griller, on obtient un résultat tout aussi satisfaisant au four, en passant les asperges quelques minutes sous le gril.
+
+*Préparation : 5 min — Cuisson : 30 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes en entrée ou en accompagnement*
+
+- 700 g d'asperges (retirer la base ligneuse)
+- 8,5 cl d'huile d'olive
+- 1½ cuil. à soupe de pignons de pin
+- 50 g d'olives vertes en saumure dénoyautées, finement hachées + 1 cuil. à soupe de saumure
+- 1 cuil. à soupe de miso blanc
+- 2 cuil. à café de jus de citron
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez à feu vif une grande poêle à griller.
+2. Mélangez les asperges avec 1 cuillerée à soupe d'huile et une pincée de sel. Quand la poêle est bien chaude, faites-les griller pendant 6 à 7 min, en procédant en plusieurs lots et en les retournant une ou deux fois, jusqu'à ce qu'elles soient tendres et bien marquées. Transférez-les sur un plat de service et réservez.
+3. Pendant ce temps, mettez les pignons de pin dans une petite casserole avec l'huile restante (7 cl) et faites-les cuire environ 5 min à feu moyen-vif en remuant souvent, jusqu'à ce qu'ils soient bien dorés. Ajoutez les olives et poursuivez la cuisson encore 3 min. Incorporez au fouet le miso, le jus de citron et la saumure des olives. Versez cette sauce sur les asperges. Servez chaud ou à température ambiante.
+
+## Noms ingrédients
+
+asperges. olives vertes. citrons
+---
+
+# Courgettes confites
+
+## Commentaire
+
+Des courgettes doucement confites dans beaucoup d'huile : très savoureuses, elles se servent aussi bien à peine sorties du four que le lendemain à température ambiante. Soyez généreux avec l'huile – ces courgettes deviennent presque une sauce, parfaite avec un filet de poisson ou un poulet rôti, ou sur une tranche de pain avec des lamelles de feta. Une mandoline sera très utile.
+
+*Préparation : 10 min — Repos : 30 min — Cuisson : 45 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 à 6 personnes*
+
+- 800 g de courgettes jaunes et vertes, coupées en fines rondelles
+- 2 cuil. à café de concentré de tomates
+- 2 cuil. à soupe de câpres
+- 2 citrons confits, épépinés et finement hachés (40 g)
+- 2 gousses d'ail, émincées
+- 14,5 cl d'huile d'olive
+- 1 cuil. à café d'origan séché
+- 1 cuil. à café de flocons de piment d'Alep
+- 10 g de brins d'origan
+- 1 citron : 4 à 5 fines lanières de zeste + des quartiers pour servir
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Placez les courgettes dans une passoire posée au-dessus d'un saladier et saupoudrez-les avec 1 cuillerée à café de sel. Mélangez et laissez reposer 30 min : les courgettes vont rendre beaucoup d'eau. Pressez-les légèrement pour bien les égoutter.
+2. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+3. Mettez le reste des ingrédients dans un saladier, à l'exception des zestes et des quartiers de citron, puis assaisonnez avec ¼ de cuillerée à café de sel et une bonne pincée de poivre. Ajoutez les courgettes, mélangez bien, puis répartissez dans un plat de cuisson rond ou ovale. Raclez bien les parois du saladier pour récupérer la marinade que vous répartissez sur les courgettes avant de glisser entre ces dernières les brins d'origan et les zestes de citron. Enfournez pour 45 min environ, jusqu'à ce qu'elles soient dorées et fondantes. À mi-cuisson, dégagez un des côtés du plat pour récupérer la sauce qui se trouve au fond et en arroser les courgettes.
+4. Sortez le plat du four et arrosez une dernière fois les courgettes avec la sauce. Servez avec les quartiers de citron.
+
+## Noms ingrédients
+
+courgettes. concentré de tomate. câpres. citron confit. ail. citrons. piment d'Alep
+---
+
+# Choux de Bruxelles au citron noir
+
+## Commentaire
+
+La saison des choux de Bruxelles dure longtemps : l'occasion de redoubler de créativité à l'approche des fêtes. Les citrons noirs leur apportent une belle acidité, tandis que le condiment balsamique blanc, à base de moût de raisin et de vinaigre de vin blanc, leur confère une saveur délicate et sucrée, avec une note acidulée.
+
+*Préparation : 15 min — Cuisson : 20 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 800 g de choux de Bruxelles, parés et coupés en deux
+- 10,5 cl d'huile d'olive
+- 1 citron noir séché, réduit en poudre
+- 1½ cuil. à café de moutarde de Dijon
+- 2,5 cl de condiment balsamique blanc
+- 1 cuil. à soupe de jus de citron vert
+- 1 gousse d'ail, écrasée
+- ½ cuil. à café de sucre
+- 5 g de ciboulette, finement hachée
+- 25 g de noisettes blanchies (ou d'amandes), grillées et grossièrement hachées
+- 15 g de feuilles de persil
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Sur une grande plaque à rôtir recouverte de papier sulfurisé, déposez les choux de Bruxelles, arrosez-les avec 3 cuillerées à soupe d'huile, puis assaisonnez avec ½ cuillerée à café de sel et quelques tours de moulin à poivre. Mélangez bien et enfournez pour 15 à 20 min, jusqu'à ce que les choux commencent à caraméliser.
+3. Pendant ce temps, mélangez dans un saladier la poudre de citron noir, la moutarde, le condiment balsamique blanc, le jus de citron vert, l'ail, le sucre, la ciboulette et le reste d'huile (6 cl). Ajoutez ¼ de cuillerée à café de sel et un peu de poivre. Quand les choux sont bien rôtis, ajoutez-les dans le saladier avec les noisettes. Mélangez, puis laissez reposer 5 min pour que les saveurs se déploient. Incorporez enfin le persil. Servez chaud ou à température ambiante.
+
+## Noms ingrédients
+
+choux de Bruxelles. citron noir séché. citrons verts. ail. ciboulette. noisettes. persil
+---
+
+# Oignons rôtis au sirop de caroube
+
+## Commentaire
+
+Le rôtissage confère aux oignons une saveur merveilleusement sucrée, au point qu'on peut en manger l'équivalent d'un ou deux oignons entiers à soi seul. À déguster avec du poulet rôti ou des côtelettes d'agneau, ou à hacher grossièrement pour parfumer une soupe ou un grilled cheese. On peut remplacer le sirop de caroube par de la mélasse de dattes, mais le caroube apporte une note chocolatée et une pointe d'amertume. Ils se gardent 2 ou 3 jours au réfrigérateur.
+
+*Préparation : 5 min — Cuisson : 45 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 4 à 6 oignons, pelés et coupés en rondelles de 1 cm d'épaisseur (800 g)
+- 7,5 cl d'huile d'olive
+- 2 cl de sirop de caroube (ou de mélasse de dattes)
+- 1 cuil. à café de vinaigre de vin rouge
+- 5 g de ciboulette, finement hachée
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 190 °C en chaleur tournante (210 °C en chaleur statique).
+2. Étalez les rondelles d'oignons en une seule couche sur une plaque à rôtir tapissée de papier sulfurisé. Arrosez-les d'huile et assaisonnez-les avec 1 cuillerée à café de sel et une généreuse pincée de poivre. Enfournez pour 35 min, en les retournant délicatement à mi-cuisson. Sortez-les du four, retournez-les encore, puis arrosez-les avec 1 cuillerée à soupe de sirop. Enfournez de nouveau pour 5 à 10 min, jusqu'à ce qu'ils soient fondants et caramélisés.
+3. À la sortie du four, arrosez-les de vinaigre et transférez-les délicatement dans un plat de service peu profond, en veillant à conserver les rondelles entières. Nappez-les avec le reste de sirop, parsemez-les de ciboulette et servez chaud ou à température ambiante.
+
+## Noms ingrédients
+
+oignons. ciboulette
+---
+
+# Carottes braisées à l'orange et gremolata au mélange Old Bay
+
+## Commentaire
+
+Marier les carottes avec les oranges, c'est jouer la carte monochrome ! Le zeste d'orange apporte une note festive : surtout ne le jetez pas, pour profiter de ses saveurs aromatiques et sucrées. Ce plat très polyvalent se déguste chaud, tiède ou à température ambiante. Il accompagne toutes sortes de recettes, comme la pastilla au poulet ou le gratin d'agneau, aubergines et riz.
+
+*Préparation : 10 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 6 cl d'huile de colza (ou d'olive) pressée à froid
+- 800 g de carottes, pelées et coupées en morceaux de 3 cm
+- 2 échalotes bananes, pelées et coupées en quartiers (150 g)
+- 4 feuilles de laurier
+- 1 orange : 8 fines lanières de zeste + 2 cuil. à soupe de jus
+- 1 cuil. à soupe de vinaigre de vin blanc
+- 10 g de feuilles de persil, finement hachées
+- 1 petite gousse d'ail, finement hachée
+- ½ cuil. à café de mélange Old Bay
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Dans une sauteuse de taille moyenne, mélangez l'huile, les carottes, les échalotes, les feuilles de laurier, 6 lanières de zeste d'orange et le jus d'orange, assaisonnez avec 1 cuillerée à café de sel et beaucoup de poivre, puis faites revenir à feu moyen-vif. Quand le mélange commence à grésiller, baissez à feu moyen, couvrez et laissez cuire 30 à 35 min en remuant de temps en temps, jusqu'à ce que les carottes soient tendres et caramélisent légèrement par endroits. Incorporez le vinaigre, puis transférez la préparation dans un plat de service.
+2. Hachez finement le zeste d'orange restant (2 lanières), puis mélangez-le avec le persil, l'ail et l'assaisonnement Old Bay. Saupoudrez les carottes de cette garniture avant de servir.
+
+## Noms ingrédients
+
+carottes. échalotes. oranges. persil. ail
+---
+
+# Chou rôti à l'ail et au piment frit
+
+## Commentaire
+
+Dans Simple, on trouve une recette de chou sauté très proche de celle-ci, devenue un classique. Dans cette version, le four remplace la plaque de cuisson, mais les parfums restent très proches. Le rôtissage concentre les saveurs du chou et permet d'obtenir une belle caramélisation. Le piment et l'ail frits rehaussent cet accompagnement très simple et le rendent irrésistible.
+
+*Préparation : 10 min — Cuisson : 30 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes en accompagnement*
+
+- 1 piment rouge, émincé
+- 2 gousses d'ail, émincées
+- 3 cuil. à soupe d'huile d'olive
+- 2 choux Hispi, parés et coupés en morceaux de 5 cm (1 kg)
+- 25 g de gingembre, pelé et finement râpé
+- 1 cuil. à café de sucre en poudre
+- 2 cuil. à café de vinaigre de riz
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 210 °C en chaleur tournante (230 °C en chaleur statique).
+2. Sur une plaque à rôtir tapissée de papier sulfurisé, mélangez le piment et l'ail avec 1 cuillerée à soupe d'huile, puis étalez-les bien. Enfournez pour 5 min environ, jusqu'à ce que le piment soit croustillant et que l'ail prenne une nuance dorée. Sortez-les du four et transférez-les dans une assiette tapissée de papier absorbant.
+3. Augmentez la température du four à 230 °C en chaleur tournante (250 °C en chaleur statique).
+4. Ajoutez sur la plaque les morceaux de chou, arrosez avec l'huile restante (2 cuillerées à soupe) et assaisonnez avec 1 cuillerée à café de sel. Mélangez, puis enfournez pour 20 à 25 min en remuant à mi-cuisson, jusqu'à ce que le chou soit légèrement grillé. Sortez la plaque du four, ajoutez le gingembre, le sucre et le vinaigre, puis transférez le tout sur un plat de service. Parsemez de piment et d'ail frits. Servez chaud ou à température ambiante.
+
+## Noms ingrédients
+
+chou pointu. piment rouge. ail. gingembre
+---
+
+# Broccolinis rôtis et poudre de champignons
+
+## Commentaire
+
+Cette recette repose sur la poudre de champignons, qui se marie aussi bien avec d'autres aliments. Mieux vaut en avoir toujours sous la main : cette préparation se garde plusieurs semaines dans un bocal et rehausse le goût de nombreux aliments, comme les légumes rôtis, les poissons ou encore un riz nature. N'hésitez donc pas à doubler, tripler, voire quadrupler les quantités.
+
+*Préparation : 5 min — Cuisson : 30 à 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes en accompagnement*
+
+- 1 cuil. à soupe de riz à cuire (n'importe quelle variété convient)
+- 10 g de champignons shiitaké séchés (ou une autre variété au choix), hachés grossièrement
+- 1 cuil. à soupe de graines de sésame blanc, noir ou un mélange
+- ½ cuil. à café de flocons de piment d'Urfa
+- ¼ de cuil. à café de sucre en poudre
+- 300 g de broccolinis, les tiges les plus épaisses fendues en deux
+- 2 cuil. à soupe d'huile d'olive
+- 2 cuil. à café de jus de citron
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Mettez le riz dans une petite casserole à feu moyen et laissez-le griller à sec environ 5 min en remuant souvent, jusqu'à ce qu'il soit doré. Transférez-le dans un moulin à épices. Ajoutez les champignons dans la casserole et faites-les griller 1 min environ, toujours à sec, jusqu'à ce qu'ils dégagent leur arôme. Ajoutez-les dans le moulin à épices et réduisez les ingrédients en une poudre fine. Transférez cette dernière dans un bol. Dans la même casserole, saisissez à sec les graines de sésame et faites-les torréfier environ 3 min jusqu'à ce qu'elles soient dorées. Transférez-les dans le moulin à épices et réduisez-les en poudre grossière. Ajoutez-les dans le bol, ainsi que les flocons de piment, le sucre et ¼ de cuillerée à café de sel.
+2. Préchauffez le four à 210 °C en chaleur tournante (230 °C en chaleur statique).
+3. Étalez les broccolinis sur une plaque à rôtir tapissée de papier sulfurisé, ajoutez 2 cuillerées à soupe d'huile et ¼ de cuillerée à café de sel, puis massez les brocolis, en particulier les fleurettes, pour bien les enrober d'huile. Enfournez pour 10 à 12 min, en les retournant à mi-cuisson, jusqu'à ce qu'ils commencent à noircir par endroits. Sortez la plaque du four et arrosez les broccolinis de jus de citron, puis saupoudrez-les avec 1 ou 2 cuillerées à café de poudre de champignons. Mélangez bien. Servez en proposant à part un peu plus de poudre de champignons.
+
+## Noms ingrédients
+
+broccolinis. champignons shiitaké. piment d'Urfa. citrons
+---
+
+# Mini-épis de maïs au miel et à la harissa
+
+## Commentaire
+
+Beaucoup ne considèrent pas les mini-épis de maïs comme un légume à part entière. Cette cuisson rapide à la poêle révèle leurs saveurs sucrées et riches, avec des accents caramélisés qui rappellent ceux des travers de porc. En entrée ou en accompagnement, par exemple des boulettes de poulet rôties à la mélasse de grenade. Pour une version végétarienne, remplacez la sauce de poisson par de la sauce soja.
+
+*Préparation : 2 min — Cuisson : 7 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes*
+
+- 1 cuil. à soupe d'huile végétale
+- 300 g de mini-épis de maïs
+- 40 g de beurre doux
+- 1 cuil. à soupe de harissa à la grenade, à la rose et au citron confit (ou de harissa à la rose)
+- ½ cuil. à soupe de miel liquide (ou de sirop d'érable)
+- 1 cuil. à café de sauce de poisson (ou de sauce soja)
+- Quartiers de citron vert, pour servir
+- Crème aigre, pour servir (facultatif)
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Faites chauffer l'huile à feu vif dans une grande poêle antiadhésive, puis ajoutez le maïs et ¼ de cuillerée à café de sel, en formant une seule couche avec les épis. Laissez cuire environ 5 min en agitant régulièrement la poêle, jusqu'à ce que le maïs soit bien caramélisé par endroits. Incorporez le beurre, la harissa et le miel, puis laissez cuire 1 min en secouant sans arrêt la poêle. Versez la sauce de poisson et 1 cuillerée à soupe d'eau, prolongez la cuisson de quelques secondes, puis transférez le maïs sur un plat de service. Servez avec les quartiers de citron vert et la crème aigre.
+
+## Noms ingrédients
+
+épis de maïs. miel. citrons verts
+---
+
+# Choux-raves rôtis
+
+## Commentaire
+
+Faire rôtir un légume-racine entier révèle la douceur et les saveurs riches et sucrées du chou-rave. On les propose ici avec du tahin et de l'huile aux oignons verts, mais ils se marient aussi avec la shatta et de la crème aigre, ou avec les boulettes de poulet rôties à la mélasse de grenade. Pour un plat végétarien complet, servez-les avec du riz à l'ail cuit au four.
+
+*Préparation : 10 min — Cuisson : 1 h 40*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes en assortiment*
+
+- 5 à 6 choux-raves, pelés et débarrassés au besoin de leur base ligneuse (1 kg)
+- 3 cuil. à soupe d'huile d'olive
+- Tahin, pour servir
+- Huile aux oignons verts, pour servir (ou un autre condiment de votre choix)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Disposez les choux-raves dans un plat de cuisson de taille moyenne, en les serrant bien. Arrosez-les d'huile, puis assaisonnez-les avec 1 cuillerée à café de sel et une bonne quantité de poivre. Couvrez de papier d'aluminium et enfournez pour 1 h.
+3. Retirez le papier d'aluminium, retournez les choux-raves et remettez-les au four pour 30 à 40 min sans les couvrir, jusqu'à ce qu'ils soient dorés et tendres. Pour vérifier la cuisson, piquez un chou-rave avec la pointe d'un couteau : vous ne devez pas rencontrer de résistance.
+4. Arrosez les choux-raves d'un trait d'huile aux oignons verts et servez-les chauds, coupés en tranches, avec un peu de tahin ou la sauce de votre choix.
+
+## Noms ingrédients
+
+chou-rave. tahin. oignons verts
+
+---
+
+# Pommes de terre rôties aux épices et yaourt
+
+## Commentaire
+
+La cuisson en deux étapes – à couvert, puis à découvert – évite d'ébouillanter les pommes de terre : elles cuisent d'abord dans leur propre vapeur, puis finissent par se recouvrir d'une jolie croûte. Le mélange d'épices grillées apporte du croquant. On peut préparer à l'avance tous les ingrédients, mais ces pommes de terre doivent être dégustées aussitôt sorties du four. Ne recouvrez pas la plaque de papier sulfurisé : les pommes de terre doivent être en contact direct avec le métal.
+
+*Préparation : 10 min — Cuisson : 1 h 10*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 1,5 kg de pommes de terre à chair farineuse (Bintje), pelées et coupées en morceaux de 2 à 3 cm
+- 11,5 cl d'huile d'olive
+- 10 g de brins d'origan
+- 2 cuil. à café de graines de sésame
+- 1 cuil. à café de graines de coriandre
+- 1 cuil. à café de graines de cumin
+- 150 g de yaourt nature
+- 10 g d'aneth, finement haché
+- Sel de mer en flocons
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique).
+2. Sur une grande plaque à rôtir, mélangez les pommes de terre avec 10 cl d'huile et 1 cuillerée à café de sel en flocons. Couvrez hermétiquement de papier d'aluminium et enfournez pour 20 min, jusqu'à ce que les pommes de terre soient presque cuites à cœur. Hors du four, ajoutez l'origan, puis utilisez une spatule pour décoller les pommes de terre qui ont attaché à la plaque. Enfournez de nouveau pour 45 min environ sans couvrir les pommes de terre et en les remuant à mi-cuisson, jusqu'à ce qu'elles soient dorées.
+3. Dans une petite poêle, faites griller à sec pendant 5 min à feu moyen les graines de sésame, de coriandre et de cumin, en remuant souvent. Quand les graines commencent à embaumer, transférez-les dans un mortier avec 1¼ cuillerée à café de sel en flocons, puis écrasez-les légèrement.
+4. Versez 1 cuillerée à soupe d'huile sur le yaourt avant de le garnir avec la moitié du mélange d'épices. Incorporez aux pommes de terre l'aneth et le reste du mélange d'épices. Servez avec le yaourt aux épices.
+
+## Noms ingrédients
+
+pomme de terre. yaourt nature. aneth
+---
+
+# Pommes de terre rôties au tahin et sauce soja
+
+## Commentaire
+
+On nappe souvent les quartiers de pommes de terre rôties d'un filet de tahin ou d'une sauce à base de tahin et de sauce soja. Cette fois, ces deux ingrédients sont intégrés au processus de rôtissage, ce qui intensifie les saveurs et donne une légère note de noisette, pour des morceaux ultra-croustillants. À servir avec une mayo verte. Ne recouvrez pas la plaque de papier sulfurisé : les pommes de terre doivent être en contact direct avec le métal.
+
+*Préparation : 10 min — Cuisson : 1 h*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 1,5 kg de pommes de terre à chair farineuse (Bintje), pelées et coupées en quartiers de 2 cm
+- 5 cl de sauce soja
+- 8 cl d'huile de tournesol
+- 85 g de tahin
+- 2 cuil. à soupe de graines de sésame
+- Sel de mer en flocons, pour garnir
+- Quartiers de citron, pour servir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Sur une grande plaque à rôtir, mélangez les pommes de terre avec la sauce soja et 2 cuillerées à soupe d'huile. Couvrez hermétiquement avec du papier d'aluminium et enfournez pour 20 min, jusqu'à ce que les pommes de terre soient mi-cuites et qu'elles aient absorbé toute la sauce soja.
+3. Dans un bol, mélangez au fouet l'huile restante (5 cl), le tahin et les graines de sésame, puis versez cette préparation sur les pommes de terre. Mélangez avec une spatule métallique pour décoller les pommes de terre qui ont attaché à la plaque, puis enfournez de nouveau pour 35 à 40 min, sans couvrir, jusqu'à ce que les pommes de terre soient dorées et très croustillantes. Retournez-les plusieurs fois pendant la cuisson, en raclant bien la plaque. Saupoudrez de sel en flocons et servez avec les quartiers de citron.
+
+## Noms ingrédients
+
+pomme de terre. tahin. citrons
+---
+
+# Gratin d'endives
+
+## Commentaire
+
+Inspiré des endives au jambon, un grand classique des bistrots belges. Le jambon est ici supprimé pour une version végétarienne, et un crumble au sucre brun permet d'équilibrer l'amertume de la chicorée. Ce gratin accompagne très bien les boulettes de poulet rôties à la mélasse de grenade et, bien sûr, du jambon. On peut remplacer les endives par des fleurettes de chou-fleur (blanchies avant de les mélanger à la béchamel).
+
+*Préparation : 10 min — Cuisson : 40 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 6 endives, coupées en quatre dans la longueur (1 kg)
+- 25 g de chapelure panko
+- 20 g de sucre roux
+- ¾ de cuil. à café de flocons de piment d'Urfa
+- 65 g de beurre doux, ramolli
+- 1 cuil. à café de feuilles de romarin hachées finement + 1 branche entière
+- 1 gousse d'ail, écrasée
+- 20 cl de crème fouettée du commerce
+- 1½ cuil. à soupe de moutarde de Dijon
+- 3 cuil. à soupe de farine
+- 125 g de cheddar affiné, râpé
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Mettez les endives dans un grand saladier, ajoutez ½ cuillerée à café de sel et mélangez bien.
+3. Dans un autre saladier, mélangez la chapelure, le sucre, les flocons de piment, 25 g de beurre, le romarin haché et ¼ de cuillerée à café de sel. Du bout des doigts, frottez délicatement les ingrédients pour obtenir une pâte à la consistance sableuse.
+4. Déposez le beurre restant (40 g) dans une grande sauteuse (28 cm de diamètre) allant au four, puis ajoutez l'ail, la branche de romarin, la crème, la moutarde, la farine, ¼ de cuillerée à café de sel et 20 cl d'eau. Faites cuire à feu moyen environ 5 min en remuant sans cesse, jusqu'à ce que la béchamel épaississe. Hors du feu, retirez la branche de romarin et incorporez le fromage.
+5. Répartissez les quartiers d'endive sur la béchamel, puis enfournez pour 20 min. Saupoudrez de crumble et remettez le plat au four pour 10 à 15 min, jusqu'à ce que le dessus soit bien gratiné.
+
+## Noms ingrédients
+
+endives. ail. cheddar. piment d'Urfa
+---
+
+# Salade de chou et carottes au tahin, cacahuètes et sauce soja
+
+## Commentaire
+
+Cette salade évoque un rouleau de printemps déstructuré. Son originalité tient à sa vinaigrette, obtenue en versant de l'huile chaude sur le piment et l'ail disposés sur les carottes et les pousses de haricots : en cuisant légèrement, ces aromates gagnent en intensité. Le tahin, la sauce soja et les herbes enrichissent encore cette richesse gustative. On peut la préparer à l'avance, en ajoutant au dernier moment le chou, la coriandre, les oignons et les cacahuètes.
+
+*Préparation : 15 min — Cuisson : 3 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 2 à 3 carottes, pelées et grossièrement râpées (200 g)
+- 100 g de pousses de soja
+- 3 gousses d'ail, écrasées
+- 1½ cuil. à soupe de flocons de piment d'Alep (ou 2 cuil. à café de flocons de piment rouge)
+- 6 cl d'huile végétale
+- 2 cuil. à soupe d'huile de sésame grillé
+- 7,5 cl de vinaigre de riz
+- 2 cuil. à café de sucre en poudre
+- 2 cuil. à soupe de sauce soja
+- 2 cuil. à soupe de tahin
+- 1 petit chou chinois, en morceaux d'environ 5 cm (450 g)
+- 10 g de feuilles de coriandre
+- 5 oignons verts, émincés (50 g)
+- 50 g de cacahuètes grillées, grossièrement hachées
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Mettez les carottes et les pousses de soja dans un grand saladier résistant à la chaleur, puis ajoutez l'ail et les flocons de piment.
+2. Faites chauffer l'huile végétale à feu moyen-vif dans une grande poêle. Au bout d'environ 3 min – juste avant le point de fumée (l'huile doit frémir) –, versez l'huile dans le saladier, puis ajoutez l'huile de sésame, le vinaigre, le sucre, la sauce soja, le tahin et 1 cuillerée à café de sel. Mélangez délicatement. (À ce stade, vous pouvez réserver la préparation si vous comptez servir la salade plus tard, ou bien aller au bout de la recette si vous la servez tout de suite.)
+3. Ajoutez le chou, la coriandre, les oignons et les cacahuètes dans le saladier. Mélangez délicatement et transférez la salade dans un plat de service.
+
+## Noms ingrédients
+
+carottes. pousses de soja. ail. tahin. chou chinois. coriandre. oignons verts. cacahuètes. piment d'Alep
+---
+
+# Mallung aux brocolis
+
+## Commentaire
+
+Le mallung est un plat sri-lankais à base de légumes cuits rapidement, qui doit beaucoup de sa gourmandise à une généreuse quantité de noix de coco. Le brocoli grillé à l'huile de coco développe un léger goût fumé très agréable. À déguster chaud ou à température ambiante, en accompagnement, ou en plat complet avec du riz. Des légumes à feuilles coriaces, comme le chou kale ou le cavolo nero, conviennent aussi très bien.
+
+*Préparation : 10 min — Cuisson : 5 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes en plat, ou pour 4 personnes en accompagnement*
+
+- 100 g de noix de coco râpée surgelée, décongelée, ou de noix de coco fraîche, râpée
+- 1 petit oignon rouge, émincé (120 g)
+- 1 piment oiseau (ou 1 piment rouge ou vert classique), épépiné et finement émincé
+- 1 gousse d'ail, pelée
+- 15 feuilles de curry fraîches
+- 1 cuil. à café de curcuma moulu
+- 1 citron vert : ½ cuil. à café de zeste râpé + 1 cuil. à soupe de jus
+- 3 cuil. à soupe d'huile de coco
+- 1 tête de brocoli, les fleurettes et la tige coupées en petits morceaux de la taille d'une bouchée (350 g)
+- 20 g de feuilles de coriandre, hachées grossièrement
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Placez dans le bol d'un robot les six premiers ingrédients, le zeste de citron vert et 1 cuillerée à café de sel, puis mixez jusqu'à obtention d'une pâte épaisse.
+2. Versez l'huile de coco dans une grande poêle antiadhésive et faites-la chauffer à feu vif. Ajoutez le brocoli et faites-le cuire 4 à 5 min en remuant souvent, jusqu'à ce qu'il commence à dorer. Incorporez la pâte à la noix de coco et poursuivez la cuisson encore 1 à 2 min. Hors du feu, ajoutez la coriandre et le jus de citron vert. Servez chaud ou à température ambiante.
+
+## Noms ingrédients
+
+brocoli. noix de coco. oignons rouges. piment oiseau. ail. feuilles de curry. citrons verts. coriandre
+---
+
+# Salade d'aubergines et poires au gingembre
+
+## Commentaire
+
+Pour être accommodées en salade, les aubergines grillées doivent être associées à des ingrédients frais, légers et au parfum prononcé. Tous ces éléments sont réunis ici, les poires apportant une fraîcheur bienvenue. Cette salade peut se servir seule ou en accompagnement d'un poisson grillé ou de tofu poêlé. On peut faire rôtir les aubergines et les noix de cajou quelques heures à l'avance, mais il vaut mieux assembler la salade au dernier moment.
+
+*Préparation : 10 min — Cuisson : 40 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes en accompagnement*
+
+- 2 aubergines, coupées en morceaux de 3 à 4 cm (700 g)
+- 8,5 cl d'huile d'olive
+- 50 g de noix de cajou grillées et salées
+- 1 cuil. à soupe de mélasse de grenade
+- 1 poire Conférence, pelée et coupée en fines tranches (130 g)
+- 1 piment rouge, émincé
+- 10 g de feuilles de coriandre, hachées grossièrement
+- 20 g de gingembre frais, pelé et coupé en fines lamelles
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique).
+2. Sur une grande plaque à rôtir recouverte de papier sulfurisé, disposez les aubergines, puis ajoutez l'huile et ¾ de cuillerée à café de sel. Mélangez bien, puis enfournez pour 30 à 35 min en remuant à mi-cuisson, jusqu'à ce que les aubergines soient dorées et fondantes. Transférez-les dans un saladier et laissez-les refroidir à température ambiante.
+3. Déposez sur la plaque les noix de cajou mélangées avec 2 cuillerées à café de mélasse de grenade. Enfournez pour 3 min, puis laissez refroidir.
+4. Incorporez aux aubergines le reste de mélasse de grenade (1 cuillerée à café), les noix de cajou, ¼ de cuillerée à café de sel et tous les autres ingrédients. Mélangez bien et servez.
+
+## Noms ingrédients
+
+aubergines. noix de cajou. poire. piment rouge. coriandre. gingembre
+---
+
+# Salade toute verte
+
+## Commentaire
+
+Le taboulé traditionnel met à l'honneur le persil plat haché et le jus de citron. La couleur verte intense du persil, ses notes herbacées et son acidité équilibrent parfaitement les plats riches et crémeux. Cette salade – avec ses différentes nuances de vert et sa douceur délicate – obéit au même principe, tout en offrant un contraste intéressant avec une viande ou un poisson grillé, ou diverses sauces et tartinades.
+
+*Préparation : 10 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 6 cl d'huile d'olive
+- 1 cuil. à café de mélange d'épices baharat
+- 1½ cuil. à café de mélasse de grenade
+- 150 g de mini-concombres (ou ½ concombre long), sans les graines, coupés en dés de 5 mm
+- 100 g de céleri branche, émincé
+- 4 oignons verts, émincés (50 g)
+- 30 g de feuilles de persil, hachées grossièrement
+- 10 g de feuilles de menthe, hachées grossièrement
+- 10 g d'aneth, haché grossièrement
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Dans un grand saladier, mélangez l'huile, le baharat, la mélasse de grenade et ¾ de cuillerée à café de sel. Réservez.
+2. Au moment de servir, ajoutez le reste des ingrédients et mélangez.
+
+## Noms ingrédients
+
+concombres. céleri. oignons verts. persil. menthe. aneth
+---
+
+# Salade de légumes et pâte à kadaïf
+
+## Commentaire
+
+Une salade composée pour réunir dans un plat tous les ingrédients que vous aimez, qui ne nécessitent aucune cuisson ou presque. Tomates et concombres, mais aussi radis, poivrons, graines de grenade, grains de maïs ou pois chiches conviennent parfaitement. Ici, la pâte à kadaïf (de fins filaments utilisés dans les desserts du Moyen-Orient), dorée et croustillante, apporte une texture friable et beaucoup d'originalité. Une fois cuits, les filaments restent croustillants 2 jours dans un récipient hermétique.
+
+*Préparation : 10 min — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes en accompagnement*
+
+- 20 g de beurre doux
+- 50 g de pâte à kadaïf fraîche (cheveux d'ange), déchirée grossièrement
+- 2 cuil. à café de zaatar
+- 3 cuil. à soupe d'huile d'olive
+- 2 cuil. à soupe de vinaigre de vin rouge
+- ½ concombre long, sans les graines et coupé en dés de 1 cm (180 g)
+- 1 poivron vert, épépiné et coupé en morceaux de 1 cm (160 g)
+- 1 petit oignon rouge, finement haché (75 g)
+- 250 g de tomates, coupées en morceaux de 2 cm
+- 1 gros avocat, coupé en morceaux de 2 cm (150 g)
+- 15 g de feuilles de coriandre, hachées grossièrement
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Faites fondre le beurre à feu moyen dans une poêle allant au four, puis ajoutez les filaments de kadaïf, le zaatar et une pincée de sel. Remuez délicatement, puis étalez les filaments de kadaïf dans la poêle et enfournez pour 12 min, jusqu'à ce qu'ils soient légèrement dorés. Laissez refroidir.
+3. Dans un récipient, fouettez l'huile, le vinaigre, ½ cuillerée à café de sel et une bonne quantité de poivre noir. Ajoutez le reste des ingrédients et mélangez délicatement. Juste avant de servir, transférez la salade dans un saladier et garnissez-la de filaments de kadaïf croustillants.
+
+## Noms ingrédients
+
+concombres. poivron vert. oignons rouges. tomate. avocats. coriandre. zaatar
+<!-- pâte à kadaïf absente de la liste -->
+---
+
+# Salade de haricots verts grillés
+
+## Commentaire
+
+Pour ceux qui apprécient les salades Ottolenghi, cette recette ressemble à une compilation des plus grands succès : la salade de haricots verts et pois gourmands du premier livre, les dattes, oranges, tahin et boulgour des différentes salades, et la sauce au tahin – un vrai délice – qui agrémente aussi une courge rôtie, un poulet ou un poisson grillé.
+
+*Préparation : 20 min — Cuisson : 10 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes en plat, ou pour 4 personnes en accompagnement*
+
+- 400 g de haricots verts, équeutés
+- 1½ cuil. à soupe d'huile d'olive
+- 100 g de céréales cuites (boulgour, couscous ou quinoa)
+- 30 g de noisettes blanchies, grillées et grossièrement hachées
+- 1 cuil. à café de graines de carvi, grillées et légèrement écrasées
+- 1 à 2 oranges : 1 cuil. à café de zeste râpé + 2 cuil. à soupe de jus et un peu pour servir
+- 3 dattes Medjool, dénoyautées et émincées (40 g)
+- 10 g de feuilles de menthe, grossièrement déchiquetées
+- 40 g de tahin
+- 1 cuil. à café de mélasse de dattes (ou de sirop d'érable ou de miel)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Faites chauffer une grande poêle à feu vif. Mélangez les haricots avec ½ cuillerée à soupe d'huile et ¼ de cuillerée à café de sel, puis faites-les cuire en plusieurs fois pendant 2 à 3 min, jusqu'à ce qu'ils soient légèrement grillés. Transférez-les dans un saladier peu profond et laissez-les tiédir un peu. Ajoutez les céréales cuites, le reste d'huile (1 cuillerée à soupe), les noisettes, les graines de carvi, le zeste d'orange, les dattes, la menthe, ¼ de cuillerée à café de sel et beaucoup de poivre. Utilisez des pinces pour bien mélanger les ingrédients.
+2. Dans un bol, fouettez le tahin, 2 cuillerées à soupe de jus d'orange, la mélasse de dattes, 1 cuillerée à soupe d'eau et ¼ de cuillerée à café de sel jusqu'à obtention d'une sauce homogène. Versez-en un peu sur la salade, avant de l'arroser généreusement de jus d'orange. Servez la salade avec le reste de la sauce au tahin à part.
+
+## Noms ingrédients
+
+haricots verts. boulgour. noisettes. oranges. dattes. menthe. tahin
+---
+
+# Salade de pâtes au chou-fleur
+
+## Commentaire
+
+Comparé à d'autres légumes, le chou-fleur possède une qualité unique : il permet d'associer des ingrédients sucrés et salés sans créer ni conflit ni dissonance – précieux pour les pique-niques, quand une grande salade à température ambiante constitue le plat central. Amusez-vous à varier les ingrédients : tous les fruits à coque conviennent, et raisins secs ou dattes finement hachées seront parfaits. On peut cuisiner le chou-fleur rôti et les pâtes à l'avance.
+
+*Préparation : 10 min — Cuisson : 30 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 125 g de mafalda corta ou de macaroni (ou 250 g de restes de pâtes cuites)
+- 35 g de raisins de Corinthe
+- 1 chou-fleur, coupé en petites fleurettes (600 g)
+- 10,5 cl d'huile d'olive
+- 30 g d'amandes entières, grillées et grossièrement hachées
+- 50 g d'olives vertes dénoyautées, grossièrement hachées
+- 2 petites gousses d'ail, écrasées
+- 1½ cuil. à café de flocons de piment d'Urfa
+- 1 citron : 1 cuil. à café de zeste râpé + 1 cuil. à soupe de jus
+- 20 g de feuilles de persil
+- 60 g de halloumi, finement râpé + un peu pour servir
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Faites cuire les pâtes al dente (environ 10 min), puis égouttez-les et laissez-les refroidir.
+3. Faites tremper les raisins de Corinthe 10 min dans de l'eau bouillante, puis égouttez-les et laissez-les refroidir.
+4. Pendant ce temps, répartissez le chou-fleur sur une plaque à rôtir tapissée de papier sulfurisé, ajoutez 2 cuillerées à soupe d'huile, ½ cuillerée à café de sel et une bonne dose de poivre. Mélangez, puis enfournez pour 20 min environ, en remuant à mi-cuisson, jusqu'à ce que le chou-fleur soit doré. Laissez refroidir.
+5. Mélangez dans un saladier le chou-fleur, les pâtes cuites, les raisins, l'huile restante (7,5 cl) et ¼ de cuillerée à café de sel. Ajoutez les autres ingrédients : les amandes, les olives, l'ail, le piment, le zeste et le jus de citron, le persil et 60 g de halloumi. Mélangez bien et laissez reposer. Avant de servir, saupoudrez la salade du reste de halloumi râpé.
+
+## Noms ingrédients
+
+chou-fleur. raisins secs. amandes. olives vertes. ail. citrons. persil. piment d'Urfa. halloumi
+
+---
+
+# Salade de maïs rôti
+
+## Commentaire
+
+La cuisson au four donne au maïs une saveur qui rappelle celle du pop-corn : un petit goût de noisette qui fait toute la différence, ainsi que la touche de rouge apportée par l'hibiscus et les radis. Le résultat est d'une fraîcheur et d'une douceur saisissantes. Cette recette remporte toujours un franc succès lors d'un barbecue, servie avec des saucisses grillées, des hamburgers ou du halloumi.
+
+*Préparation : 10 min — Cuisson : 20 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- ½ oignon rouge, finement haché (70 g)
+- 50 g de radis, émincés
+- ½ cuil. à café de poudre d'hibiscus (provenant d'un sachet de tisane), ou 1 cuil. à café de sumac
+- 2 cuil. à soupe de vinaigre de vin rouge
+- 500 g de maïs frais (4 à 5 épis) ou de maïs doux surgelé (décongelé)
+- 6 cl d'huile de colza (ou d'olive) pressée à froid
+- 15 g de feuilles de basilic : 10 g de feuilles ciselées + 5 g grossièrement déchirées
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Mélangez dans un saladier l'oignon, les radis, l'hibiscus, le vinaigre et ¼ de cuillerée à café de sel, puis réservez.
+3. Mélangez sur une grande plaque à rôtir recouverte de papier sulfurisé le maïs, l'huile et ¾ de cuillerée à café de sel, puis enfournez pour 15 à 20 min en remuant à mi-cuisson, jusqu'à ce que le maïs dégage une odeur de grillé et commence à caraméliser. Sortez-le du four et laissez-le refroidir 5 min – il doit être tiède –, puis ajoutez-le dans le saladier, avec le basilic ciselé. Mélangez bien, puis laissez refroidir complètement avant d'incorporer les feuilles de basilic entières.
+
+## Noms ingrédients
+
+maïs. oignons rouges. radis. fleurs d'hibiscus. basilic
+---
+
+# Concombres « tapés » aux amandes et mélasse de dattes
+
+## Commentaire
+
+La technique des concombres « tapés » est parfaite pour faire pénétrer les saveurs : il s'agit en réalité de tapoter le légume plutôt que de le frapper franchement. Quand tous les ingrédients sont assemblés, servez la salade sans attendre, car les concombres continueront à rendre de l'eau.
+
+*Préparation : 5 min — Repos : 30 min — Cuisson : 5 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 500 g de mini-concombres (ou 2 concombres longs), sans les graines
+- 2 cuil. à soupe d'huile d'olive
+- 30 g d'amandes effilées
+- 2 cuil. à soupe de vinaigre de xérès ou de vin rouge
+- 1½ cuil. à soupe de mélasse de dattes
+- 5 g de feuilles d'estragon
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Avec le plat de la lame d'un grand couteau ou un rouleau à pâtisserie, tapotez délicatement les concombres pour les attendrir afin qu'ils se fendent légèrement. Coupez-les en morceaux irréguliers et placez-les dans une passoire au-dessus d'un saladier, avec ¼ de cuillerée à café de sel. Laissez-les dégorger pendant 30 min.
+2. Faites chauffer 1 cuillerée à soupe d'huile dans une poêle à feu moyen et faites revenir les amandes avec ¼ de cuillerée à café de sel 3 à 5 min, jusqu'à ce qu'elles soient dorées.
+3. Dans un saladier, mélangez au fouet l'huile restante (1 cuillerée à soupe), le vinaigre, la mélasse, ½ cuillerée à café de sel et une bonne pincée de poivre.
+4. Au moment de servir, pressez légèrement les concombres pour éliminer l'eau résiduelle, puis ajoutez-les dans le saladier avec les amandes et l'estragon. Mélangez bien et servez immédiatement.
+
+## Noms ingrédients
+
+concombres. amandes effilées. dattes
+---
+
+# Laitue beurre aux pignons de pin
+
+## Commentaire
+
+Ajouter des pignons de pin à une vinaigrette permet d'y introduire une délicate saveur de noisette et d'apporter de la texture. Elle se marie bien avec les feuilles tendres de la laitue beurre, mais convient à tout type de salade. Vous n'utiliserez pas toute la vinaigrette, mais elle se garde 3 jours au réfrigérateur.
+
+*Préparation : 5 min — Cuisson : 5 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes en accompagnement*
+
+- 20 g de pignons de pin
+- 5 cl d'huile de colza (ou d'olive) pressée à froid
+- 4 cl de jus de pamplemousse blanc (ou de citron)
+- ½ petite échalote, finement hachée (15 g)
+- ½ cuil. à soupe de moutarde de Dijon
+- 1 cuil. à café de miel liquide (ou de sirop d'érable)
+- 1 laitue beurre ou 1 laitue pommée (environ 200 g), séparée en feuilles et rincée
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Dans une petite poêle, faites torréfier les pignons de pin à feu moyen pendant 5 min en remuant de temps en temps, jusqu'à ce qu'ils soient dorés. Retirez-les du feu et laissez-les tiédir.
+2. Pendant ce temps, mélangez au fouet l'huile, le jus de pamplemousse, l'échalote, la moutarde et le miel avec ¼ de cuillerée à café de sel et un peu de poivre. Hachez finement les pignons de pin encore tièdes et incorporez-les à la vinaigrette.
+3. Mélangez la laitue avec la moitié de la vinaigrette et servez. Conservez le reste de la sauce au réfrigérateur, dans un bocal.
+
+## Noms ingrédients
+
+laitue. pamplemousse. échalotes. miel
+---
+
+# Laitue Little Gem à l'orange, noix de pécan et parmesan
+
+## Commentaire
+
+Les noix de pécan font de cette recette un incontournable des tables de fête, mais on peut la servir en toutes saisons. On l'apprécie particulièrement avec le chou-fleur en soufflé gratiné. La vinaigrette se conserve quelques jours au réfrigérateur : elle peut assaisonner d'autres salades vertes ou composées à base de céréales, ou s'étaler à la cuillère sur du potiron ou de la patate douce rôtis.
+
+*Préparation : 10 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 6 cl d'huile de colza (ou d'olive) pressée à froid
+- 1 cuil. à soupe de moutarde anglaise
+- 1 cuil. à soupe de vinaigre de cidre ou de xérès
+- 1½ cuil. à soupe de marmelade d'orange
+- 1 orange : 1½ cuil. à café de zeste râpé + 1½ cuil. à soupe de jus
+- 3 laitues Little Gem, coupées en 6 quartiers, les feuilles légèrement écartées (environ 400 g)
+- 50 g de noix de pécan grillées et salées, grossièrement hachées
+- 35 g de parmesan, grossièrement émietté
+- 5 g de feuilles d'estragon
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Mélangez au fouet 3 cuillerées à soupe d'huile, la moutarde, le vinaigre, la marmelade, le zeste et le jus d'orange, ¼ de cuillerée à café de sel et beaucoup de poivre, jusqu'à obtention d'une sauce lisse et homogène.
+2. Mettez dans un saladier la laitue, la moitié des noix de pécan et la moitié du parmesan, ajoutez l'huile restante (1 cuillerée à soupe), ½ cuillerée à café de sel et un peu de poivre, puis mélangez délicatement.
+3. Transférez la salade dans un plat de service et arrosez-la de vinaigrette avant de la garnir avec le reste du parmesan et des noix de pécan, et les feuilles d'estragon.
+
+## Noms ingrédients
+
+oranges. laitue romaine. parmesan
+<!-- noix de pécan absentes de la liste -->
+---
+
+# Salade de panais au citron confit et cresson
+
+## Commentaire
+
+Cette recette fait gagner un temps précieux au moment des fêtes : il suffit de réunir dans un saladier des panais rôtis et un mélange relevé de citron confit et de cresson. Elle accompagne volailles ou viandes rôties, mais peut aussi être servie avec d'autres légumes.
+
+*Préparation : 10 min — Cuisson : 40 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 1 kg de panais, pelés et coupés en quartiers
+- 7,5 cl d'huile d'olive
+- 2 citrons confits, coupés en deux, épépinés, la peau et la chair finement hachées (40 g)
+- 30 g de noisettes blanchies, grillées et grossièrement hachées
+- 1 cuil. à soupe de jus de citron
+- 1 cuil. à soupe de miel liquide (ou de sirop d'érable)
+- 1 cuil. à café de moutarde de Dijon
+- 80 g de cresson (ou de roquette)
+- 20 g de parmesan, finement râpé
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique).
+2. Sur une grande plaque à rôtir tapissée de papier sulfurisé, mélangez les panais avec 2 cuillerées à soupe d'huile, ¾ de cuillerée à café de sel et une bonne quantité de poivre. Faites-les rôtir 35 à 40 min en les retournant une ou deux fois, jusqu'à ce qu'ils soient bien dorés. Sortez-les du four et laissez-les refroidir jusqu'à ce qu'ils soient tièdes.
+3. Dans un saladier, mélangez l'huile restante (3 cuillerées à soupe) avec le citron confit, les noisettes, le jus de citron, le miel, la moutarde, ½ cuillerée à café de sel et une bonne dose de poivre. Versez cette sauce sur les panais tièdes, ajoutez le cresson et mélangez délicatement à la main. Terminez par le parmesan et servez.
+
+## Noms ingrédients
+
+panais. citron confit. noisettes. citrons. miel. cresson. parmesan
+---
+
+# Salade de courgettes rôties, salsa de pistaches et feta
+
+## Commentaire
+
+Une recette qui transporte sur une île grecque : courgettes, huile d'olive, miel, pistaches, feta, menthe et basilic, une invitation au voyage. On peut préparer ces courgettes quelques heures à l'avance et les mélanger à la salsa au dernier moment. Une mandoline ou un robot facilitera la préparation.
+
+*Préparation : 10 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes en plat, ou pour 4 personnes en accompagnement*
+
+- 3 à 4 grosses courgettes, coupées en fines rondelles (800 g)
+- 6 cl d'huile d'olive
+- 70 g de pistaches décortiquées, grillées et grossièrement hachées
+- 1 cuil. à café de flocons de piment d'Alep
+- 1½ cuil. à café de miel liquide
+- ¼ de cuil. à café d'eau de fleur d'oranger (facultatif)
+- 20 g de feuilles de basilic, finement ciselées
+- 10 g de feuilles de menthe, déchirées grossièrement
+- 1 citron vert : 1 cuil. à café de jus + des quartiers pour servir
+- 50 g de feta, émiettée grossièrement
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Disposez les courgettes sur une grande plaque à rôtir tapissée de papier sulfurisé, ajoutez 1 cuillerée à soupe d'huile, ½ cuillerée à café de sel et une bonne pincée de poivre. Mélangez le tout, puis enfournez pour 30 à 35 min, en les retournant délicatement une ou deux fois, jusqu'à ce que les courgettes soient souples et commencent à caraméliser. Retirez-les du four et laissez-les refroidir.
+3. Dans un saladier, mélangez l'huile restante (3 cuillerées à soupe) avec les pistaches, les flocons de piment, le miel, l'eau de fleur d'oranger (facultatif), les herbes et le jus de citron vert. Incorporez délicatement les courgettes, puis transférez la salade dans un plat de service. Parsemez de feta et servez avec les quartiers de citron vert.
+
+## Noms ingrédients
+
+courgettes. pistaches. miel. basilic. menthe. citrons verts. feta. piment d'Alep
+---
+
+# Haricots d'Espagne au kéfir et huile au zaatar
+
+## Commentaire
+
+À la question « quelle garniture proposer avec ce plat ? », la réponse ne change pas : des haricots verts, quelle que soit la variété. Cette version onctueuse et légèrement sucrée, avec une note de noisette, séduira certainement. L'huile au zaatar proposée ici est une variante express.
+
+*Préparation : 10 min — Cuisson : 25 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 2 personnes en plat, ou pour 4 personnes en accompagnement*
+
+- 550 g de haricots d'Espagne (ou de haricots verts classiques) sans fil, équeutés et coupés en deux dans la longueur
+- 3 cuil. à soupe d'huile d'olive
+- 1½ cuil. à café de sumac
+- 1 gousse d'ail, écrasée
+- 2 cuil. à soupe de graines de courge
+- 1 cuil. à café de zaatar
+- 2 cuil. à soupe de kéfir (ou de babeurre)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 230 °C en chaleur tournante (250 °C en chaleur statique).
+2. Sur une plaque à rôtir recouverte de papier sulfurisé, mélangez les haricots avec 1 cuillerée à soupe d'huile, ½ cuillerée à café de sel et beaucoup de poivre, puis enfournez pour 20 min en remuant à mi-cuisson, jusqu'à ce qu'ils soient tendres et commencent à dorer. Hors du four, incorporez le sumac et l'ail.
+3. Dans une petite poêle à feu moyen, faites griller les graines de courge avec ½ cuillerée à soupe d'huile et une pincée de sel pendant 3 min, en remuant souvent. Quand elles ont pris une nuance dorée et qu'elles commencent à éclater, retirez-les du feu et laissez-les refroidir.
+4. Mélangez l'huile restante (1½ cuillerée à soupe) avec le zaatar.
+5. Transférez les haricots dans un plat de service et arrosez-les de kéfir, puis versez l'huile au zaatar et parsemez de graines de courge.
+
+## Noms ingrédients
+
+haricots d'Espagne. ail. kéfir. zaatar
+---
+
+# Tomates et gaspacho au tamarin
+
+## Commentaire
+
+Découverte au Cap, dans un restaurant où la salade caprese était servie avec de la mozzarella locale grossièrement hachée et nappée d'une délicieuse vinaigrette aux tomates, vinaigre et herbes. On peut d'ailleurs ajouter de la mozzarella à cette version. Et n'oubliez pas le pain pour saucer ! L'intensité du tamarin varie : on utilise ici la variété thaïe (si vous utilisez la variété indienne, plus forte, divisez par deux la quantité).
+
+*Préparation : 10 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 700 g de tomates mélangées
+- 1 petite gousse d'ail, grossièrement hachée
+- 15 g de gingembre, pelé et haché grossièrement
+- 2 cuil. à soupe de pâte de tamarin thaïe
+- ¼ de cuil. à café de quatre-épices
+- 1 cuil. à café de sauce de poisson
+- 1 cuil. à café de sirop d'érable
+- 6 cl d'huile d'olive
+- 10 g de feuilles de basilic, grossièrement déchirées
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Dans le bol d'un robot, déposez 100 g de tomates et les six ingrédients qui suivent, puis assaisonnez avec ¼ de cuillerée à café de sel et une bonne pincée de poivre. Mixez jusqu'à obtention d'une sauce lisse, avant d'incorporer 2 cuillerées à soupe d'huile.
+2. Coupez les tomates restantes en tranches ou en morceaux irréguliers, selon les variétés utilisées, puis mettez-les dans un saladier avec ¼ de cuillerée à café de sel. Mélangez délicatement.
+3. Au moment de servir, versez le gaspacho dans un plat de service creux, puis ajoutez les tomates. Parsemez de basilic, arrosez avec les 2 cuillerées à soupe d'huile restantes et servez avec du pain. Beaucoup de pain !
+
+## Noms ingrédients
+
+tomate. ail. gingembre. tamarin. basilic
+---
+
+# Salade de tomates et concombres, sauce sucrée-salée au tahin
+
+## Commentaire
+
+L'ajout d'ingrédients fermentés aux salades de tomates renforce l'umami naturellement présent : sauce soja, vinaigre, sauce de poisson, ail noir, miso ou fromages. Grâce à cette astuce, les tomates les plus ordinaires auront la saveur d'un fruit mûri au soleil. Le condiment croustillant du Moyen-Orient au piment est la meilleure option si vous en avez sous la main.
+
+*Préparation : 10 min — Cuisson : 5 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes en accompagnement*
+
+- 1½ cuil. à soupe de dukkah (du commerce)
+- 1 cuil. à café de flocons de piment d'Alep
+- 2 cuil. à soupe d'huile d'olive
+- 75 g de tahin
+- 1 cuil. à soupe de vinaigre de riz
+- 2 cuil. à soupe de sauce soja
+- 1 cuil. à café de sirop d'érable
+- 2 tomates, coupées en morceaux de 5 cm (240 g)
+- 4 mini-concombres (ou ½ concombre normal, sans les graines), coupés en morceaux d'environ 2,5 cm (200 g)
+- 10 g d'aneth, haché grossièrement
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Mettez le dukkah et les flocons de piment dans un bol résistant à la chaleur. Faites chauffer l'huile à feu moyen dans une petite casserole jusqu'à ce qu'elle commence à frémir, puis versez-la dans le bol.
+2. Dans un autre bol, mélangez au fouet le tahin, le vinaigre, la sauce soja, le sirop d'érable, 2 cuillerées à soupe d'eau et ¼ de cuillerée à café de sel. Étalez cette préparation dans un grand plat de service, puis ajoutez les tomates et les concombres. Arrosez d'huile au dukkah, saupoudrez d'aneth et servez.
+
+## Noms ingrédients
+
+tomate. concombres. tahin. aneth. piment d'Alep
+---
+
+# Betteraves et fenouil aux cerises aigres
+
+## Commentaire
+
+Ce plat peut se déguster chaud en hiver, avec du riz, du boulgour ou du sarrasin, ou à température ambiante l'été, avec du yaourt, de la ricotta fouettée ou de la feta. Une recette polyvalente qui s'adapte à toutes les situations. On peut la préparer 3 jours à l'avance ; il suffit de la ramener à température ambiante avant de servir.
+
+*Préparation : 20 min — Cuisson : 1 h 45*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 6 à 8 personnes*
+
+- 10 cl d'huile d'olive
+- 1 gros oignon rouge, émincé (200 g)
+- 1 petit bulbe de fenouil, paré, coupé en deux et émincé (180 g)
+- 3 gousses d'ail, émincées
+- 2 feuilles de laurier
+- 1½ cuil. à café de graines de fenouil, légèrement écrasées
+- 5 à 6 betteraves, pelées, coupées en deux et émincées (750 g)
+- 1½ cuil. à soupe de mélasse de cerise ou de grenade
+- 70 g de cerises aigres séchées (ou de canneberges), grossièrement hachées
+- 1 piment vert, coupé en deux dans la longueur (facultatif)
+- Yaourt grec, pour servir (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 160 °C en chaleur tournante (180 °C en chaleur statique).
+2. Faites chauffer l'huile à feu moyen-vif dans une sauteuse de taille moyenne. Ajoutez l'oignon, le fenouil, l'ail, les feuilles de laurier et les graines de fenouil, puis laissez cuire pendant 15 min en remuant fréquemment, jusqu'à ce que les légumes commencent à caraméliser.
+3. Hors du feu, incorporez les betteraves, la mélasse, les cerises aigres et le piment (facultatif), ainsi que 10 cl d'eau, 1¼ cuillerée à café de sel et une généreuse pincée de poivre. Mélangez, couvrez et enfournez pour 1 h 30, jusqu'à ce que les betteraves soient tendres. Servez chaud ou à température ambiante, avec du yaourt (facultatif).
+
+## Noms ingrédients
+
+betteraves. fenouil. oignons rouges. ail. cerises séchées. piment vert. yaourt grec
+
+---
+
+# Aubergines aux câpres et à l'aneth
+
+## Commentaire
+
+Une version simplifiée de la caponata, à la fois sucrée et salée, mais sans être trop lourde. Très polyvalente : chaude, elle peut constituer une entrée raffinée ou accompagner une viande, un poisson ou du riz nature ; froide, elle devient une garniture parfaite pour des pitas.
+
+*Préparation : 5 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 2 à 3 aubergines, coupées en deux dans la longueur, puis chaque moitié coupée en 3 quartiers (750 g)
+- 9 cl d'huile d'olive
+- 3 gousses d'ail, émincées
+- 50 g de câpres
+- 1 cuil. à soupe de concentré de tomates
+- 1 cuil. à soupe de sirop d'érable
+- 3 cuil. à soupe de vinaigre de cidre
+- 15 g d'aneth, finement haché
+- 2 cuil. à soupe de tahin, pour servir (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Sur une grande plaque à rôtir recouverte de papier sulfurisé, mélangez les aubergines avec 6 cl d'huile, ½ cuillerée à café de sel et une bonne pincée de poivre. Faites-les rôtir 25 à 30 min, jusqu'à ce que les bords soient caramélisés.
+3. Pendant ce temps, versez l'huile restante (2 cuillerées à soupe) dans une petite casserole, ajoutez l'ail, les câpres, le concentré de tomates, ¼ de cuillerée à café de sel et une bonne dose de poivre, puis faites cuire 5 min à feu moyen en remuant souvent, jusqu'à ce que l'ail soit doré. Incorporez le sirop d'érable et le vinaigre, laissez cuire encore 2 min, puis retirez du feu. Dès que les aubergines sortent du four, nappez-les de sauce aux câpres, puis mélangez délicatement pour bien les enrober. Laissez reposer 5 min avant d'ajouter l'aneth.
+4. Transférez les aubergines sur un plat de service, puis arrosez-les avec la sauce restée dans la plaque à rôtir. Ajoutez un peu de tahin (facultatif) et servez.
+
+## Noms ingrédients
+
+aubergines. ail. câpres. concentré de tomate. aneth. tahin
+---
+
+# Aubergines aux dattes caramélisées et graines de moutarde
+
+## Commentaire
+
+Cette recette fait un tabac dans les boutiques londoniennes de l'auteur – ce qui n'a rien d'étonnant, les aubergines étant très appréciées de la clientèle. Sous un abord assez classique, elle surprend par le contraste des saveurs : la douceur intense des dattes, associée aux notes poivrées des graines de moutarde, rend ce plat à la fois surprenant et incroyablement gourmand.
+
+*Préparation : 5 min — Cuisson : 40 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Végé
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 2 aubergines, coupées en tranches de 2 cm (600 g)
+- 7,5 cl d'huile d'olive
+- 1 cuil. à soupe de mélasse de dattes
+- 150 g de yaourt grec
+- 1 cuil. à soupe de jus de citron
+- 1½ cuil. à café de graines de moutarde noire
+- ¼ de cuil. à café de curcuma moulu
+- 5 dattes Medjool, dénoyautées et coupées en quartiers
+- 5 g de feuilles de menthe
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 220 °C en chaleur tournante (240 °C en chaleur statique).
+2. Sur une plaque à rôtir recouverte de papier sulfurisé, mélangez les aubergines avec 3 cuillerées à soupe d'huile et ½ cuillerée à café de sel. Enfournez pour 30 à 35 min, jusqu'à ce qu'elles soient dorées. Retirez-les du four, arrosez-les de mélasse de dattes et laissez-les refroidir.
+3. Assaisonnez le yaourt avec une pincée de sel et le jus de citron. Incorporez de l'eau, 1 cuillerée à café à la fois, jusqu'à ce qu'il prenne une consistance assez fluide pour être servi à la cuillère (la quantité dépendra de la densité de votre yaourt).
+4. Mélangez dans une petite poêle l'huile restante (2 cuillerées à soupe), les graines de moutarde, le curcuma et une pincée de sel, puis faites chauffer à feu moyen pendant 5 min, jusqu'à ce que les graines de moutarde commencent à éclater. Ajoutez les dattes et laissez cuire encore 30 s, puis retirez la poêle du feu.
+5. Pour servir, disposez les aubergines sur un plat de service et nappez-les de yaourt. Ajoutez les dattes et l'huile épicée dans laquelle vous les avez pochées, parsemez de menthe et servez.
+
+## Noms ingrédients
+
+aubergines. dattes. yaourt grec. citrons. menthe
+
+---
+
+# Cake au sucre brun et sa crème fouettée au sucre brun
+
+## Commentaire
+
+Un gâteau tout simple qui met en valeur le sucre brun complet, à la texture humide et aux notes grillées. Il s'affaisse légèrement au centre, mais la crème le recouvre et masque ce petit défaut. Délicieux tel quel, ou sublime avec des fraises rôties au sumac. On peut le varier : copeaux de chocolat, mélasse de caroube ou de dattes, pulpe de fruit de la Passion, confiture de framboises. Bien emballé, il se conserve 2 jours ; préparer la crème au dernier moment.
+
+*Préparation : 10 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 8 personnes*
+
+- 3 œufs
+- 225 g de sucre brun complet (ou de sucre muscovado)
+- 150 g de farine
+- ¾ de cuil. à café de sel de mer fin
+- 1 cuil. à café de levure chimique
+- ¼ de cuil. à café de bicarbonate de soude alimentaire
+- 150 g de beurre doux, fondu et tiède
+- 75 g de crème fraîche
+- Sucre glace, pour servir (facultatif)
+
+### Crème fouettée au sucre brun
+
+- 20 cl de crème double
+- 200 g de crème fraîche
+- 1 cuil. à café de pâte ou d'extrait de vanille
+- 50 g de sucre brun (ou de sucre muscovado)
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Fouettez les œufs et le sucre pendant 5 min, jusqu'à ce que le mélange blanchisse et triple de volume. Tamisez la farine, le sel, la levure et le bicarbonate, puis incorporez-les au mélange précédent en fouettant lentement. Mélangez le beurre et la crème, puis faites couler cette préparation le long de la paroi du récipient, en fouettant jusqu'à obtention d'une pâte homogène.
+3. Versez la pâte dans un moule rond (23 cm de diamètre) tapissé de papier sulfurisé et enfournez pour 30 à 35 min, jusqu'à ce que le gâteau soit souple au toucher. Laissez-le refroidir.
+4. Pour la crème, placez tous les ingrédients dans le bol d'un robot et fouettez jusqu'à obtention de pics mous.
+5. Démoulez le gâteau sur un plat de service, garnissez-le de crème, saupoudrez-le de sucre glace (facultatif), puis servez.
+
+## Noms ingrédients
+
+œuf
+---
+
+# Fraises rôties au sumac
+
+## Commentaire
+
+Une variante de la recette présentée dans Simple : le sucre brun complet (ou muscovado foncé) donne une texture sirupeuse qui rappelle celle du tamarin. Délicieuses avec de la glace, un semifreddo, ou du yaourt nature et une poignée de granola ; elles accompagnent aussi très bien le cake au sucre brun. Mieux vaut les déguster le jour même, car elles perdent leur belle couleur au bout de quelques heures.
+
+*Préparation : 5 min — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 6 à 8 personnes*
+
+- 600 g de fraises, équeutées et coupées en deux
+- 1½ cuil. à soupe de sumac
+- 5 g de brins de menthe
+- 1 cuil. à café de pâte ou d'extrait de vanille
+- 70 g de sucre brun complet (ou de sucre muscovado)
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique).
+2. Mélangez tous les ingrédients dans un plat de cuisson rectangulaire (30 x 20 cm) et enfournez pour 15 min environ, jusqu'à ce que le mélange bouillonne et que les fraises soient fondantes. Laissez refroidir avant de servir.
+
+## Noms ingrédients
+
+fraises. menthe
+---
+
+# Ma'amoul en bouchées carrées
+
+## Commentaire
+
+Une version simplifiée des ma'amoul (biscuits fourrés), plus facile à réaliser, qui conserve l'association d'une pâte sablée riche en beurre et d'une garniture sucrée aux dattes relevée d'épices. Les graines de nigelle ou d'anis apportent une touche sophistiquée, mais on peut les omettre pour une version plus traditionnelle. À déguster chaudes, à température ambiante ou froides. Se gardent 5 jours au réfrigérateur (et bien plus longtemps au congélateur).
+
+*Préparation : 20 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 16 bouchées*
+
+### Sablé à la semoule
+
+- 100 g de sucre brun (ou de sucre raffiné en poudre)
+- 100 g de semoule fine
+- 200 g de farine
+- ¼ de cuil. à café de sel de mer fin
+- ½ cuil. à café de cardamome moulue
+- 1 cuil. à café de levure chimique
+- 200 g de beurre doux, bien froid et coupé en cubes de 2 cm
+- 1 cuil. à café de graines de nigelle ou d'anis (facultatif)
+
+### Garniture aux dattes
+
+- 350 g de dattes Medjool, dénoyautées (325 g)
+- 35 g de sucre brun foncé
+- 50 g de beurre doux, ramolli
+- ½ cuil. à café de cannelle moulue
+- ½ cuil. à café de cardamome moulue
+- ¼ de cuil. à café de sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Pour la pâte, mettez tous les ingrédients dans le bol d'un robot, à l'exception des graines de nigelle, et mixez jusqu'à obtenir une texture friable et humide. Déposez 350 g du mélange (un peu plus de la moitié) dans un moule carré (20 cm) recouvert de papier sulfurisé et pressez-le délicatement pour former la base. Transférez le reste (250 g) dans un bol et incorporez les graines de nigelle ou d'anis (facultatif).
+3. Pour la garniture, mettez tous les ingrédients dans le bol du robot (inutile de le laver) et mixez pour obtenir une pâte épaisse. Déposez-la à la cuillère sur la pâte dans le moule, puis lissez-la avec les doigts. Étalez le reste de pâte sur la garniture et enfournez pour 30 à 35 min, jusqu'à ce que le dessus soit doré. Retirez du four et laissez refroidir dans le moule avant de découper en carrés.
+
+## Noms ingrédients
+
+semoule. dattes
+---
+
+# Feuilletés au gingembre et à la pêche
+
+## Commentaire
+
+À la saison des pêches, ces petits feuilletés font le bonheur des amateurs de fruits. On peut utiliser des raccourcis : des biscuits au gingembre (ou spéculoos) et de la pâte feuilletée du commerce. Ils sont meilleurs le jour même, mais se réchauffent le lendemain (5 min au four à 180 °C).
+
+*Préparation : 20 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 6 feuilletés*
+
+- 100 g de biscuits au gingembre (ou de spéculoos), grossièrement écrasés (environ 12)
+- 60 g de beurre doux, bien froid et coupé en cubes
+- 1 citron : 1½ cuil. à café de zeste râpé + 2 cuil. à café de jus
+- 2 cuil. à café de graines de fenouil, grillées et concassées
+- 100 g de sucre demerara
+- 3 pêches mûres (ou de nectarines), coupées en deux et dénoyautées (400 g)
+- 325 g de pâte feuilletée au beurre prête à l'emploi
+- 1 œuf, battu
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Mettez dans un récipient les biscuits écrasés, le beurre, le zeste de citron, les graines de fenouil, une pincée de sel et 50 g de sucre. Travaillez avec les doigts pour obtenir un crumble.
+3. Versez le sucre restant (50 g) dans un saladier et réservez. Dans un autre saladier, mélangez les pêches et le jus de citron.
+4. Dépliez la pâte feuilletée sur le plan de travail et abaissez-la en un rectangle de 42 x 24 cm. Découpez-la en deux bandes dans la longueur, puis détaillez chaque bande en trois pour obtenir 6 rectangles. Déposez 2 cuillerées à soupe bombées de crumble au centre de chaque rectangle, puis ajoutez ½ pêche, face coupée en bas. Rassemblez deux coins opposés de la pâte au-dessus de la garniture et pincez-les pour bien les sceller, puis faites de même avec les deux autres coins opposés. Pincez ensuite fermement ces quatre coins pour enfermer la garniture.
+5. Badigeonnez les feuilletés avec l'œuf battu, puis plongez leur base dans le bol de sucre. Disposez-les sur une plaque à rôtir recouverte de papier sulfurisé, saupoudrez-les avec le reste du sucre du bol, puis enfournez pour 30 à 35 min, jusqu'à ce qu'ils soient bien dorés. Laissez-les tiédir un peu avant de les servir.
+
+## Noms ingrédients
+
+citrons. pêches. pâte feuilletée. œuf
+<!-- biscuits au gingembre (spéculoos) absents de la liste -->
+---
+
+# Clafoutis myrtilles-orange
+
+## Commentaire
+
+Le clafoutis est un dessert proche d'un flan léger aux fruits, que l'on déguste de préférence chaud. Facile à réaliser et à décliner. La pâte peut être préparée la veille et conservée au réfrigérateur. En refroidissant, le clafoutis a tendance à s'affaisser, mais reste savoureux.
+
+*Préparation : 15 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 80 g de sucre en poudre
+- 300 g de myrtilles
+- 1 orange : 1½ cuil. à café de zeste finement râpé + 9 cl de jus
+- 60 g de farine à levure incorporée
+- ¼ de cuil. à café de sel de mer fin
+- 60 g de beurre doux, fondu + un peu pour le moule
+- 4 œufs
+- 20 cl de lait
+- Crème fraîche, pour servir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Mettez 20 g de sucre dans une casserole à feu moyen. Ajoutez les myrtilles et le jus d'orange, puis faites cuire environ 5 min, jusqu'à ce que les myrtilles aient bien gonflé et commencent à éclater. Retirez-les avec une écumoire et réservez-les dans un bol. Remettez la casserole sur le feu et laissez réduire le jus pendant 2 à 3 min, jusqu'à ce qu'il forme un sirop. Remettez la moitié des myrtilles dans la casserole et retirez du feu.
+3. Mettez le sucre restant (60 g) dans un bol avec le zeste d'orange et frottez-les ensemble avec les doigts. Transférez 5 cuillerées à soupe de ce sucre à l'orange dans un saladier, avec la farine et le sel.
+4. Dans un récipient muni d'un bec verseur, mélangez au fouet le beurre fondu, les œufs et le lait, puis incorporez ce mélange à la préparation précédente (étape 3) jusqu'à obtention d'une consistance lisse.
+5. Graissez un moule rond (26 cm de diamètre) avec du beurre fondu, puis versez la pâte. Répartissez dessus les myrtilles réservées dans un bol. Saupoudrez du reste de sucre à l'orange (1 cuillerée à soupe) et enfournez pour 20 à 25 min, jusqu'à ce que le gâteau soit gonflé et doré. Servez immédiatement, accompagné des myrtilles au sirop et de crème fraîche.
+
+## Noms ingrédients
+
+myrtilles. oranges. œuf
+---
+
+# Sablés double chocolat (avec ou sans piment)
+
+## Commentaire
+
+Faire ses propres biscuits est plus simple qu'on ne le croit : une cuillère et un saladier (aucun robot) suffisent. Pour des papilles adultes, on les prépare avec du chocolat noir et du piment d'Urfa, qui apporte du piquant et des notes fruitées et fumées ; pour les enfants, on supprime le piment et on opte pour du chocolat au lait. Les rouleaux de pâte crue se gardent 3 jours au réfrigérateur et 1 mois au congélateur. Les sablés se conservent 2 semaines dans un récipient hermétique.
+
+*Préparation : 15 min — Réfrigération : 2 h — Cuisson : 15 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 36 sablés*
+
+- 150 g de beurre doux, bien ramolli
+- 75 g de sucre brun ou de sucre en poudre + 50 g pour l'enrobage
+- 2 cuil. à café de pâte ou d'extrait de vanille
+- 20 g de cacao en poudre
+- 210 g de farine
+- ¾ de cuil. à café de sel de mer fin
+- 1½ cuil. à café de flocons de piment d'Urfa (facultatif)
+- 150 g de chocolat noir (ou au lait), haché grossièrement
+
+---
+
+## Déroulé de la recette
+
+1. Dans un saladier, mélangez au fouet ou à la spatule le beurre, 75 g de sucre et la vanille, jusqu'à ce que le mélange blanchisse. Tamisez le cacao, la farine et le sel sur cette préparation, ajoutez le piment (facultatif) et mélangez bien. Incorporez le chocolat, puis rassemblez délicatement la pâte à la main. Formez deux boudins d'environ 20 cm de long, enveloppez-les dans du papier sulfurisé et mettez-les au réfrigérateur pour au moins 2 h.
+2. Préchauffez le four à 170 °C en chaleur tournante (190 °C en chaleur statique).
+3. Versez le sucre restant (50 g) dans une assiette. Humidifiez légèrement chaque boudin, puis roulez-les dans le sucre. Découpez en disques d'environ 1 cm d'épaisseur et disposez-les sur deux plaques à rôtir tapissées de papier sulfurisé.
+4. Enfournez pour 15 à 18 min, jusqu'à ce que les sablés soient fermes au toucher (ils deviendront encore plus croustillants en refroidissant). Sortez-les du four et laissez-les refroidir complètement avant de les déguster.
+
+## Noms ingrédients
+
+chocolat noir. piment d'Urfa
+---
+
+# Riz au lait aux mûres et citron, cuit au four
+
+## Commentaire
+
+Ce riz au lait cuit au four présente deux atouts : la beauté de sa croûte, qui évoque un paysage naturel, et la grande simplicité de sa préparation – le temps est la seule ressource dont on aura besoin. D'autres fruits rouges de saison – framboises ou cerises – conviennent également.
+
+*Préparation : 5 min — Cuisson : 2 h*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 50 g de beurre doux
+- 150 g de riz à risotto
+- 125 g de sucre en poudre
+- 1 cuil. à café de cannelle moulue
+- 1 citron : 6 fines lanières de zeste
+- 1 l de lait
+- 40 cl de crème double
+- 200 g de mûres
+- Sel de mer en flocons
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 140 °C en chaleur tournante (160 °C en chaleur statique).
+2. Mettez le beurre dans un plat de cuisson rond (26 cm de diamètre) ou rectangulaire (30 x 22 cm) de 5 cm de hauteur, puis enfournez pour environ 3 min, jusqu'à ce qu'il soit fondu. Ajoutez dans le plat le riz, 100 g de sucre, ¾ de cuillerée à café de cannelle, le zeste de citron, une pincée de sel, le lait et la crème, mélangez bien, puis enfournez pour 1 h 50 (sans couvrir), jusqu'à ce que les grains de riz soient moelleux ; la préparation doit rester un peu liquide. Sortez le plat du four et répartissez les mûres sur le dessus, puis enfoncez-les dans le riz au lait, jusqu'à ce qu'elles en soient presque entièrement recouvertes.
+3. Réglez le four en position gril (température maximale). Mélangez le sucre restant (25 g) avec le reste de cannelle (¼ de cuillerée à café), puis saupoudrez ce mélange sur le riz. Faites gratiner 5 min sous le gril du four, jusqu'à ce qu'une croûte dorée se forme et que les mûres commencent à éclater. Servez chaud.
+
+## Noms ingrédients
+
+citrons. mûres
+<!-- riz absent de la liste -->
+---
+
+# Bananes en pyjama
+
+## Commentaire
+
+Ces bananes gourmandes évoquent un milk-shake : banane, beurre de cacahuètes, lait, vanille, chocolat et glace. Ici, le crumble au tahin, les bananes chaudes et la glace forment un dessert irrésistible. On peut doubler ou tripler le crumble au tahin, qui se garde plusieurs semaines dans un récipient hermétique et peut garnir n'importe quel dessert crémeux.
+
+*Préparation : 15 min — Cuisson : 45 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+### Crumble au tahin
+
+- 115 g de farine à levure incorporée
+- 30 g de sucre en poudre
+- 30 g de sucre brun + 4 cuil. à café pour les bananes
+- ½ cuil. à café de sel de mer fin
+- 75 g de beurre doux, bien froid + 40 g pour les bananes, coupé en petits cubes
+- 2 cuil. à soupe de tahin + 1 cuil. à soupe pour servir
+- 1 cuil. à café de pâte ou d'extrait de vanille
+
+### Bananes
+
+- 4 bananes mûres de taille moyenne, avec la peau
+- 80 g de chocolat noir ou au lait, coupé en carrés
+- Glace à la vanille, pour servir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 160 °C en chaleur tournante (180 °C en chaleur statique).
+2. Mettez les ingrédients du crumble dans un saladier et mélangez avec les doigts pour obtenir une texture sableuse. Transférez le tout dans un plat de cuisson (20 x 30 cm) tapissé de papier sulfurisé et enfournez pour 20 à 25 min, jusqu'à ce que le crumble soit doré et croustillant, en remuant deux ou trois fois pour briser les grumeaux. Humide au début, le crumble raffermira en cuisant. Transférez-le dans le saladier ; réservez le plat de cuisson avec le papier sulfurisé.
+3. Augmentez la température du four à 225 °C en chaleur tournante (245 °C en chaleur statique).
+4. Disposez les bananes dans le plat et, avec un couteau, incisez-les en suivant leur courbe naturelle, sans les fendre complètement. Ouvrez-les pour exposer la chair. Dans chaque banane, répartissez 10 g de beurre, puis 1 cuillerée à café de sucre brun. Enfournez pour 20 min, jusqu'à ce que la peau soit bien noire et que la chair commence à caraméliser. Sortez le plat du four et éteignez ce dernier.
+5. Répartissez le chocolat sur les bananes, bien au milieu. Remettez le plat au four pendant 2 min environ, jusqu'à ce que la chaleur résiduelle ait fait fondre le chocolat.
+6. Garnissez chaque banane d'une boule de glace, puis d'une généreuse quantité de crumble. Nappez du reste de tahin et servez sans attendre.
+
+## Noms ingrédients
+
+bananes. chocolat noir. tahin
+---
+
+# Pain perdu au four au panettone et crème au safran
+
+## Commentaire
+
+À l'approche de Noël, c'est l'occasion idéale d'utiliser les stocks de panettone. Mais hors période des fêtes, une brioche agrémentée d'écorces d'agrumes confites fera tout aussi bien l'affaire. On peut préparer le pain perdu la veille (ou le matin) ; une infusion prolongée rend la texture encore plus crémeuse. Meilleur dégusté sans attendre, mais les restes réchauffés le lendemain sont très bons aussi.
+
+*Préparation : 10 min — Infusion : 10 min — Cuisson : 45 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 6 à 8 personnes*
+
+- 60 cl de lait
+- ¼ de cuil. à café de stigmates de safran
+- 90 g de beurre doux
+- 5 gousses de cardamome : retirer la coque, puis écraser grossièrement les graines
+- 50 g de sucre en poudre
+- 6 œufs : 4 entiers + 2 jaunes
+- 45 cl de crème double
+- 1 cuil. à café de zeste d'orange, finement râpé
+- 750 g de panettone (ou de brioche), coupé en morceaux d'environ 5 cm
+- Sucre glace, pour servir
+- Sel de mer en flocons
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Versez le lait et le safran dans une casserole et faites chauffer 5 min à feu doux, jusqu'à ce que le mélange commence à frémir. Retirez du feu et laissez infuser 10 min.
+3. Placez le beurre dans un plat de cuisson à bords hauts (32 x 24 cm) et faites-le fondre au four pendant 3 min environ.
+4. Mélangez la cardamome et le sucre dans un saladier résistant à la chaleur. Incorporez au fouet les œufs entiers et les jaunes, puis le lait infusé au safran, 30 cl de crème, le zeste d'orange et ¼ de cuillerée à café de sel en flocons.
+5. Déposez les morceaux de panettone dans le beurre fondu, puis versez la crème. Laissez reposer 5 min, puis enfoncez délicatement les morceaux de panettone dans la crème. Enfournez pour 35 min, jusqu'à ce que le mélange soit pris et doré sur le dessus. Saupoudrez d'une pincée de sel en flocons et de sucre glace. Servez chaud, avec le reste de crème double.
+
+## Noms ingrédients
+
+œuf. oranges. pain brioché
+<!-- panettone absent de la liste -->
+---
+
+# Gâteau au chocolat
+
+## Commentaire
+
+Un gâteau au chocolat basique, dont tout le monde a besoin : à emporter en pique-nique ou au travail, il se conserve dans une boîte et s'améliore avec le temps. Très simple, très chocolaté, très réconfortant. On peut l'accompagner d'une crème au rhum et à la cannelle, délicieuse mais facultative. Le gâteau se garde 3 jours à température ambiante et se bonifie au fil du temps.
+
+*Préparation : 10 min — Cuisson : 40 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 10 à 12 personnes*
+
+- 300 g de chocolat noir (environ 65 %), grossièrement haché
+- 25 g de cacao en poudre
+- 15 cl de café chaud ou d'eau chaude
+- 100 g de beurre doux, bien ramolli
+- 2 cuil. à soupe d'huile végétale
+- 150 g de crème aigre
+- 250 g de sucre blond (ou blanc) + 2 cuil. à soupe pour la finition
+- 3 œufs
+- 175 g de farine
+- ½ cuil. à café de sel de mer fin
+- 1½ cuil. à café de levure chimique
+- ½ cuil. à café de bicarbonate de soude alimentaire
+
+### Crème au rhum et à la cannelle (facultatif)
+
+- 25 cl de crème double
+- 40 g de sucre glace
+- 1 cuil. à café de cannelle moulue
+- 1½ cuil. à soupe de rhum brun (ou 2 cuil. à café de pâte ou d'extrait de vanille)
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique). Tapissez de papier sulfurisé le fond et les parois d'un moule carré à fond amovible (20 cm de côté, parois de 7 cm de hauteur) ou d'un moule à charnière rond (23 cm de diamètre).
+2. Mettez 150 g de chocolat et le cacao dans le bol d'un robot. Versez le café ou l'eau, puis fouettez le tout jusqu'à ce que le chocolat soit fondu. Laissez refroidir légèrement.
+3. Incorporez le beurre, puis l'huile, la crème aigre, le sucre et les œufs. Tamisez dans un saladier la farine, le sel, la levure et le bicarbonate de soude. Avec un batteur, mélangez à vitesse moyenne pendant 1 min, jusqu'à ce que la pâte soit homogène. Incorporez délicatement le chocolat restant (150 g), puis versez la préparation dans le moule et lissez la surface. Saupoudrez du reste de sucre (2 cuillerées à soupe).
+4. Enfournez pour 35 à 40 min, jusqu'à ce que le gâteau ait bien levé. Piquez le centre avec la pointe d'un couteau : la lame doit ressortir propre. Laissez reposer 15 min, puis démoulez sur une grille et laissez refroidir complètement.
+5. Pour la crème, mélangez tous les ingrédients dans un saladier et fouettez jusqu'à l'obtention de pics mous.
+6. Découpez le gâteau en tranches pour le servir, avec ou sans crème au rhum et à la cannelle.
+
+## Noms ingrédients
+
+chocolat noir. œuf
+
+---
+
+# Cake de polenta sans farine, à l'orange et à la ricotta
+
+## Commentaire
+
+Les gâteaux aux agrumes sans farine connaissent toujours un grand succès. Cette version contient de la ricotta, pour plus de crémeux et de tenue. Préparation ultra-simple : on mélange grosso modo les ingrédients. Les baies d'épine-vinette apportent une note acidulée (des canneberges séchées conviennent aussi, ou on peut s'en passer). Il se conserve jusqu'à 3 jours à température ambiante et se bonifie avec le temps. On utilise soit de la polenta fine à cuisson rapide, soit la variété plus grossière, qui donne une texture plus « granuleuse ».
+
+*Préparation : 15 min — Cuisson : 55 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 8 à 10 personnes*
+
+- 250 g de sucre cristallisé doré (ou de sucre blanc) + 2 cuil. à soupe pour la finition
+- 1½ cuil. à soupe de zeste d'orange (compter 2 à 3 oranges)
+- 2 citrons : 1 cuil. à soupe de zeste finement râpé + 2 cl de jus
+- 1 cuil. à café de pâte ou d'extrait de vanille
+- 250 g de ricotta
+- 4 œufs : 2 entiers + 2 jaunes
+- 100 g de beurre doux, bien ramolli
+- 175 g de poudre d'amandes
+- 100 g de polenta (grossière ou fine à cuisson rapide)
+- 2 cuil. à café de levure chimique
+- ½ cuil. à café de sel de mer fin
+- 35 g de baies d'épine-vinette séchées (facultatif)
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 170 °C en chaleur tournante (190 °C en chaleur statique).
+2. Tapissez de papier sulfurisé le fond et les parois d'un moule à cake (environ 21 x 10 cm), en veillant à le faire déborder légèrement sur les côtés.
+3. Mettez le sucre, les zestes d'agrumes et la vanille dans le bol d'un robot. Battez 3 s pour mélanger. Ajoutez les ingrédients restants, à l'exception des baies d'épine-vinette, puis fouettez 2 min à vitesse moyenne-faible, jusqu'à ce que le mélange blanchisse.
+4. Incorporez les baies d'épine-vinette (facultatif), puis versez la préparation dans le moule. Lissez la surface et saupoudrez avec le reste du sucre (2 cuillerées à soupe). Enfournez pour 50 à 55 min. Pour tester la cuisson, piquez le centre du gâteau avec la pointe d'un couteau : la lame doit ressortir propre. Laissez reposer 15 min, puis démoulez sur une grille et laissez refroidir complètement. Découpez en tranches et servez.
+
+## Noms ingrédients
+
+oranges. citrons. ricotta. œuf. amandes moulues. polenta
+<!-- baies d'épine-vinette absentes de la liste -->
+---
+
+# Entremets aux abricots, marmelade d'oranges et amandes
+
+## Commentaire
+
+Les fruits en conserve – abricots, pêches, ananas – sont une formidable bouée de sauvetage pour un dessert rapide hors saison, et leur qualité plus constante que celle des fruits frais les rend parfaits pour la pâtisserie. Recette à adapter avec ce qu'on a sous la main : remplacer les abricots par un autre fruit, la marmelade par de la confiture, la cardamome par de la cannelle. Peut se préparer à l'avance.
+
+*Préparation : 15 min — Cuisson : 35 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 6 personnes*
+
+- 160 g de beurre doux, bien ramolli
+- 840 g d'oreillons d'abricots en conserve, au naturel
+- 125 g de marmelade d'oranges (ou de confiture d'abricots)
+- 150 g de sucre brun + 1½ cuil. à soupe pour saupoudrer
+- 50 g de poudre d'amandes
+- 1 cuil. à café de pâte ou d'extrait de vanille
+- 3 œufs
+- 100 g de farine
+- 1¼ cuil. à café de levure chimique
+- ¼ de cuil. à café de sel de mer fin
+- 10 gousses de cardamome : retirer les coques et réduire les graines en poudre fine (ou 1 cuil. à café de cardamome moulue)
+- 2 cuil. à soupe de crème double + un peu pour servir (ou de la crème anglaise)
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 170 °C en chaleur tournante (190 °C en chaleur statique).
+2. Graissez un plat de cuisson rectangulaire (15 x 25 cm) avec 10 g de beurre. Égouttez les abricots en réservant 4 cuillerées à soupe de jus. Mélangez la marmelade avec le jus d'abricot réservé et versez le tout dans le plat. Répartissez les abricots par-dessus et réservez.
+3. Mettez le beurre restant (150 g), le sucre, la poudre d'amandes et la vanille dans un saladier. À l'aide d'une cuillère en bois, d'une spatule ou d'un fouet électrique, mélangez jusqu'à obtention d'une texture crémeuse et pâle. Incorporez les œufs un à un, puis tamisez la farine, la levure chimique et le sel sur la pâte. Mélangez bien, puis répartissez la préparation à la cuillère sur les abricots, en l'étalant jusqu'aux bords du plat.
+4. Mélangez le sucre restant (1½ cuillerée à soupe) avec la poudre de cardamome avant d'en parsemer la préparation. Versez un filet de crème et enfournez pour 35 min environ (comptez 10 min de plus si vous enfournez à froid), jusqu'à ce que l'entremets soit cuit à cœur et doré. Servez chaud, accompagné de crème double (ou de crème anglaise).
+
+## Noms ingrédients
+
+abricots. oranges. amandes moulues. œuf
+---
+
+# Semifreddo au «cranko»
+
+## Commentaire
+
+Le semifreddo peut sembler complexe, mais cette version est très simple : elle ne nécessite ni sirop de sucre, ni séparation des blancs et des jaunes. À préparer un jour à l'avance (jusqu'à une semaine) pour le faire prendre au congélateur, avec des œufs d'excellente qualité et extra-frais (ils ne sont pas cuits). Le « cranko » (contraction de croissant et de panko) se prépare avec des croissants mixés puis grillés au four avec du beurre et du sucre. On peut le remplacer par des noix grillées concassées, un crumble au tahin ou du granola.
+
+*Préparation : 15 min — Cuisson : 25 min — Congélation : 12 h*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 8 personnes*
+
+### Semifreddo
+
+- Huile neutre, pour le moule
+- 2 œufs
+- 50 g de sucre en poudre
+- 100 g de golden syrup
+- ½ cuil. à soupe de pâte ou d'extrait de vanille
+- 25 cl de crème double
+- 125 g de yaourt grec
+
+### «Cranko»
+
+- 3 à 4 croissants, en morceaux irréguliers (175 g)
+- 60 g de sucre en poudre
+- 50 g de beurre doux, fondu
+- ½ cuil. à café de sel de mer en flocons
+
+### Pour servir
+
+- 8 cl de sirop de grenade
+- 250 g de graines de grenade
+
+---
+
+## Déroulé de la recette
+
+1. Avec l'huile, graissez légèrement un moule à cake (environ 21 x 11 cm) ou un moule à pudding (contenance 85 cl), puis tapissez-le de film alimentaire en le laissant dépasser sur les côtés.
+2. Mélangez les œufs, le sucre, le golden syrup et la vanille dans le bol d'un robot et fouettez 10 min à vitesse rapide, jusqu'à ce que le mélange blanchisse et triple de volume.
+3. Dans un saladier, fouettez la crème et le yaourt pendant 5 min environ, jusqu'à obtention de pics assez souples. Incorporez un tiers des œufs battus, puis ajoutez le reste en remuant délicatement avec une spatule : il s'agit de garder une préparation très aérée. Versez dans le moule, rabattez le film alimentaire qui dépasse sur la préparation, puis faites prendre au congélateur pendant au moins une nuit.
+4. Préchauffez le four à 160 °C en chaleur tournante (180 °C en chaleur statique).
+5. Mettez les croissants dans le bol d'un robot et mixez-les en miettes grossières. Étalez-les sur une plaque à pâtisserie recouverte de papier sulfurisé, ajoutez le sucre, le beurre et le sel, puis mélangez bien. Enfournez pour 25 min environ en remuant de temps en temps, jusqu'à ce que le mélange soit doré et croustillant (il deviendra encore plus croustillant en reposant). Laissez refroidir, puis réservez dans un récipient hermétique.
+6. Sortez le semifreddo du congélateur. Remplissez d'eau chaude un grand saladier et plongez-y le fond du moule environ 30 s, puis démoulez le semifreddo sur un plat de service. Retirez le film alimentaire, découpez en tranches et servez aussitôt, nappé de sirop de grenade et garni de graines de grenade et de « cranko ».
+
+## Noms ingrédients
+
+œuf. yaourt grec. arilles de grenade
+<!-- croissants absents de la liste -->
+---
+
+# Crème au citron vert, sirop de yuzu et croquant au sésame
+
+## Commentaire
+
+Pour les amateurs du cheesecake sucré-salé de Simple, cette recette en est une déclinaison : un mélange de saveurs sucrées-salées, parfait pour un dîner, dont tous les éléments peuvent être préparés la veille. Le yuzu est un agrume japonais au parfum intense, à utiliser avec parcimonie ; à défaut, un mélange à parts égales de jus de citron et de jus de citron vert.
+
+*Préparation : 10 min — Cuisson : 25 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Dessert
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+### Crème façon cheesecake
+
+- 125 g de cream cheese
+- 25 cl de crème double
+- 75 g de sucre en poudre
+- 1 cuil. à café de zeste de citron vert râpé
+- 1 cuil. à café de pâte ou d'extrait de vanille
+
+### Sirop de yuzu
+
+- 10 cl de jus de yuzu
+- 7,5 cl de jus de citron vert
+- 2,5 cl de jus de citron (1 à 2 fruits)
+- 85 g de sucre en poudre
+
+### Croquant au sésame
+
+- 2 cuil. à soupe de sucre en poudre
+- 1 cuil. à soupe de crème double
+- 1 cuil. à café d'huile de coco
+- 2 cuil. à soupe de graines de sésame blanc ou noir (ou un mélange)
+- 1 cuil. à soupe de noix de coco râpée
+- ½ cuil. à café de sel de mer en flocons
+
+---
+
+## Déroulé de la recette
+
+1. Pour la crème façon cheesecake, fouettez les ingrédients dans un saladier jusqu'à obtenir des pics souples. Répartissez la préparation dans quatre coupes à dessert et réservez au réfrigérateur jusqu'au moment de servir.
+2. Mélangez les ingrédients du sirop de yuzu dans une casserole et laissez frémir 7 à 10 min à feu moyen, jusqu'à ce que le mélange réduise et forme un sirop léger (il épaissira en refroidissant). Transférez-le dans un récipient muni d'un bec verseur et laissez refroidir complètement. Nettoyez la casserole avant de préparer le croquant.
+3. Préchauffez le four à 160 °C en chaleur tournante (180 °C en chaleur statique).
+4. Pour le croquant au sésame, faites fondre doucement le sucre, la crème et l'huile de coco à feu moyen. Incorporez les graines de sésame, la noix de coco et une pincée de sel, puis versez le tout sur une plaque à pâtisserie recouverte de papier sulfurisé et lissez la surface. Enfournez pour 15 min environ, jusqu'à ce que le mélange soit bien doré. Laissez refroidir, puis cassez le croquant en éclats (ou hachez-le grossièrement).
+5. Au moment de servir, versez un filet de sirop de yuzu sur la crème et garnissez de morceaux de croquant au sésame.
+
+## Noms ingrédients
+
+cream cheese. citrons verts. yuzu. noix de coco
+---
+
+# Salsa verde
+
+## Commentaire
+
+Condiment polyvalent. Accompagne : lentilles fondantes au beurre de curry, choux-raves con chorizo, pommes de terre rôties au chaat masala, les buns de Jake au maquereau fumé. Se marie aussi avec : œufs au plat, riz, légumes rôtis, viande rôtie (poulet ou agneau). Se conserve 5 jours au réfrigérateur, dans un bocal, après avoir recouvert d'huile la surface.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour environ 10 cl*
+
+- 1 à 2 piments verts (épépinés pour une saveur moins piquante), hachés (25 g)
+- 25 g de coriandre
+- 1 petite gousse d'ail
+- 1 cuil. à café d'origan séché
+- 1 cuil. à café de graines de cumin, écrasées
+- 3 cuil. à soupe d'huile de tournesol
+- 2 cuil. à café de vinaigre de xérès ou de vin rouge
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Mettez tous les ingrédients dans le bol d'un robot. Ajoutez 2 cuillerées à soupe d'eau et ¼ de cuillerée à café de sel, puis mixez jusqu'à ce que le tout soit finement haché. Vous pouvez aussi émincer les ingrédients au couteau.
+
+## Noms ingrédients
+
+piment vert. coriandre. ail
+---
+
+# Sauce aigre-douce aux baies d'épine-vinette
+
+## Commentaire
+
+Condiment aigre-doux. Accompagne : tofu à l'aigre-douce, beignets de chou-fleur et coriandre, boulettes de poulet rôties à la mélasse de grenade. Se marie aussi avec : viandes grasses (canard ou porc) et poissons gras. Se conserve 1 mois au réfrigérateur.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour environ 12 cl*
+
+- 25 g de baies d'épine-vinette (ou 40 g de groseilles)
+- 85 g de sucre demerara
+- 2,5 cl de sauce soja
+- 3,5 cl de jus de citron vert
+- 1 piment rouge, émincé
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Mélangez dans une petite casserole les baies d'épine-vinette, le sucre, la sauce soja, 15 cl d'eau et ½ cuillerée à café de sel. Portez à ébullition à feu moyen-vif, puis laissez cuire 15 min environ, jusqu'à ce que le mélange prenne la consistance d'un sirop. Hors du feu, ajoutez le jus de citron vert et le piment, puis laissez refroidir.
+
+## Noms ingrédients
+
+piment rouge. citrons verts
+<!-- baies d'épine-vinette absentes de la liste -->
+---
+
+# Shatta rouge ou verte
+
+## Commentaire
+
+Condiment pimenté polyvalent, rouge ou vert selon les piments utilisés. Accompagne : jeunes épinards au lait de coco, beignets de patates douces, choux-raves rôtis. Se marie aussi avec : œufs (quel que soit le mode de préparation), poissons gras, viande mijotée, houmous, poulet grillé. Se conserve 3 mois au réfrigérateur, dans un bocal hermétique.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour environ 25 cl*
+
+- 1 petit citron, coupé en fines rondelles, sans les pépins (50 g)
+- 8,5 cl d'huile d'olive
+- 150 g de piments rouges doux ou de jalapeños verts, hachés
+- 4 cl de vinaigre de vin blanc
+- 2 cuil. à soupe de jus de citron
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 200 °C en chaleur tournante (220 °C en chaleur statique).
+2. Disposez les rondelles de citron sur une plaque à rôtir tapissée de papier sulfurisé, puis assaisonnez-les avec 2 cuillerées à café d'huile et une pincée de sel. Enfournez pour 12 à 15 min, jusqu'à ce qu'elles commencent à noircir. Laissez-les refroidir, puis hachez-les grossièrement.
+3. Mixez-les finement avec les piments. Transférez le mélange dans un bocal, puis incorporez le vinaigre, le jus de citron, 1 cuillerée à café de sel et 6 cl d'huile. Recouvrez la surface avec l'huile restante (1 cuillerée à soupe) et conservez au réfrigérateur.
+
+## Noms ingrédients
+
+citrons. piment rouge. piment jalapeño
+---
+
+# Crème aigre au sumac
+
+## Commentaire
+
+Sauce crémeuse et acidulée au sumac. Accompagne : beignets de merlu et crevettes aux épices Old Bay, boulettes de poulet rôties à la mélasse de grenade, beignets de chou-fleur et coriandre. Se marie aussi avec : boulettes ou keftas, quartiers de patate douce (ou de pomme de terre) rôtis. Se conserve 4 jours au réfrigérateur.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour environ 25 cl*
+
+- 100 g de crème aigre
+- 150 g de yaourt grec
+- 1 citron : 1 cuil. à café de zeste + 1 cuil. à soupe de jus
+- 1 petite gousse d'ail, écrasée
+- 1½ cuil. à soupe d'huile d'olive
+- 1 cuil. à soupe de sumac
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Mélangez les ingrédients dans un saladier, puis assaisonnez avec ½ cuillerée à café de sel et quelques tours de moulin à poivre. Conservez au réfrigérateur jusqu'au moment de servir.
+
+## Noms ingrédients
+
+yaourt grec. citrons. ail
+---
+
+# Huile aux oignons verts
+
+## Commentaire
+
+Huile aromatique aux oignons verts et au gingembre. Accompagne : aubergines au gingembre et oignons verts, choux-raves rôtis, poulet rôti et chou au beurre et sauce soja. Se marie aussi avec : filet de saumon poêlé, œufs (quel que soit le mode de préparation), riz nature. Se conserve 1 semaine environ au réfrigérateur.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour environ 20 cl*
+
+- 6 oignons verts, émincés (60 g)
+- 20 g de gingembre, pelé et râpé finement
+- 1½ cuil. à soupe d'huile de sésame
+- 6 cl d'huile de tournesol
+- ½ citron, épépiné et finement haché (50 g)
+- 4 gousses d'ail, émincées
+- 5 g de feuilles de coriandre, grossièrement hachées
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Mettez les oignons verts, le gingembre et l'huile de sésame dans un bol résistant à la chaleur.
+2. Mélangez dans une petite casserole l'huile de tournesol, le citron et l'ail. Portez à ébullition à feu moyen, puis laissez frémir 12 à 15 min, jusqu'à ce que le mélange soit doré. Versez aussitôt sur les oignons verts. Ajoutez ¼ de cuillerée à café de sel, laissez refroidir, puis incorporez la coriandre.
+
+## Noms ingrédients
+
+oignons verts. gingembre. citrons. ail. coriandre
+---
+
+# Huile au zaatar
+
+## Commentaire
+
+Huile parfumée au zaatar, à l'ail et au citron. Accompagne : haricots d'Espagne au kéfir, choux-raves rôtis, polenta au four au fromage et aux œufs. Se marie aussi avec : pommes de terre nouvelles, poisson, tomates mûres, yaourt ou ricotta. On peut aussi y tremper du pain plat ou du pain au levain. Se conserve 1 mois à température ambiante, dans un bocal fermé.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour environ 15 cl*
+
+- 3 cuil. à soupe de zaatar
+- 1 cuil. à café de sel de mer en flocons
+- 10 cl d'huile d'olive
+- 4 gousses d'ail, émincées
+- 6 fines lanières de zeste de citron
+- ½ cuil. à soupe de feuilles de thym, grossièrement hachées
+
+---
+
+## Déroulé de la recette
+
+1. Mettez le zaatar et le sel dans un bocal en verre résistant à la chaleur. Mélangez l'huile, l'ail et le zeste de citron dans une petite casserole et portez à ébullition à feu moyen, puis laissez frémir 5 min, jusqu'à ce que l'ail soit légèrement doré et parfumé. Ajoutez le thym et versez l'huile parfumée sur le zaatar. Mélangez bien et laissez refroidir.
+
+## Noms ingrédients
+
+zaatar. ail. citrons
+
+---
+
+# Vinaigrette à la marmelade d'oranges, dite aussi sauce British
+
+## Commentaire
+
+Vinaigrette sucrée-acidulée à la marmelade et à la moutarde anglaise. Accompagne : laitue Little Gem à l'orange, noix de pécan et parmesan. Se marie aussi avec : différentes salades, en particulier amères (endives ou radicchio), potiron rôti ou patate douce. Se conserve 4 jours au réfrigérateur.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour environ 8 cl*
+
+- 2 cuil. à soupe d'huile de colza (ou d'olive douce) pressée à froid
+- 2 cuil. à café de moutarde anglaise
+- 2 cuil. à café de vinaigre de cidre ou de xérès
+- 1 cuil. à soupe de marmelade d'oranges
+- 1 orange : 1 cuil. à café de zeste râpé + 1 cuil. à soupe de jus
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Mélangez tous les ingrédients dans un récipient, ajoutez ¼ de cuillerée à café de sel et beaucoup de poivre, puis fouettez vigoureusement jusqu'à obtention d'une sauce homogène.
+
+## Noms ingrédients
+
+oranges
+---
+
+# Vinaigrette aux pignons de pin
+
+## Commentaire
+
+Vinaigrette à la délicate saveur de noisette, grâce aux pignons de pin grillés. Accompagne : laitue beurre aux pignons de pin. Se marie aussi avec : toutes les salades à feuilles tendres (romaine ou laitue beurre), légumes rôtis (chou, courgettes, brocoli ou chou-fleur en particulier). Se conserve 3 jours au réfrigérateur.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour 12,5 cl*
+
+- 20 g de pignons de pin
+- 5 cl d'huile de colza (ou d'olive) pressée à froid
+- 4 cl de jus de pamplemousse blanc (ou de jus de citron)
+- ½ petite échalote, finement hachée (15 g)
+- ½ cuil. à soupe de moutarde de Dijon
+- 1 cuil. à café de miel (ou de sirop d'érable)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Dans une petite poêle à feu moyen, faites griller à sec les pignons de pin pendant 5 min environ, en remuant souvent, jusqu'à ce qu'ils soient dorés. Retirez du feu et réservez.
+2. Mélangez au fouet les ingrédients restants, avec ¼ de cuillerée à café de sel et un peu de poivre. Hachez finement les pignons de pin encore chauds, puis incorporez-les à la vinaigrette.
+
+## Noms ingrédients
+
+pamplemousse. échalotes. miel
+---
+
+# The One Sauce
+
+## Commentaire
+
+La sauce tomate polyvalente par excellence, aussi adaptable dans ses ingrédients que dans ses usages. En écrasant grossièrement les tomates, on obtient une sauce onctueuse pour toutes sortes de pâtes. Accompagne : boulettes de poulet rôties à la mélasse de grenade, fusilli lunghi. Se marie aussi avec : poulet ou poisson au four, burrata ou ricotta. Se conserve 1 semaine au réfrigérateur et plus longtemps au congélateur.
+
+*Préparation : 5 min — Cuisson : 45 min*
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 1 kg de tomates, coupées en tranches de 5 mm (ou coupées en deux si vous utilisez des tomates cerises)
+- Quelques brins d'aromates (origan, thym, romarin)
+- 20 cl d'huile d'olive
+- ½ à 1 cuil. à café de sucre en poudre (facultatif)
+- 2 têtes d'ail (éliminer 1 cm au sommet pour exposer les gousses)
+- 1½ cuil. à soupe de vinaigre de xérès ou de vin rouge
+- 15 g d'herbes fraîches (basilic, menthe, estragon), grossièrement ciselées (facultatif)
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Préchauffez le four à 180 °C en chaleur tournante (200 °C en chaleur statique).
+2. Sur une plaque à rôtir tapissée de papier sulfurisé, mélangez les tomates, les aromates, l'huile, le sucre (facultatif), l'ail, 1¾ cuillerée à café de sel et beaucoup de poivre. Étalez les tomates en une seule couche et enfournez pour environ 45 min, en remuant de temps en temps, jusqu'à ce qu'elles soient tendres et légèrement grillées. Sortez-les du four et incorporez le vinaigre.
+3. Quand le mélange a un peu refroidi, retirez les tiges des aromates. Pressez les gousses d'ail pour expulser la pulpe, que vous écrasez à la fourchette dans la sauce, puis incorporez les herbes fraîches. Remuez délicatement pour que les saveurs se mélangent.
+
+## Noms ingrédients
+
+tomate. ail. basilic. menthe
+---
+
+# Mayo verte
+
+## Commentaire
+
+Mayonnaise maison aux herbes, piquée de points verts. Accompagne : pommes de terre rôties au tahin et au soja, boulettes de poulet rôties à la mélasse de grenade, beignets de merlu et crevettes aux épices Old Bay. Se marie aussi avec : poulet froid, poisson grillé, légumes cuits à la vapeur, sandwichs au thon (ou autre). Se conserve 3 jours au réfrigérateur.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour environ 25 cl*
+
+- 1 jaune d'œuf
+- 2 cuil. à café de moutarde de Dijon
+- 1 gousse d'ail, écrasée
+- 1½ cuil. à café de vinaigre de vin blanc (ou de jus de citron)
+- ½ cuil. à café de sirop d'érable (ou de miel liquide, ou de sirop d'agave)
+- 15 cl d'huile neutre (tournesol, par exemple)
+- 15 g de coriandre, grossièrement hachée
+- 5 g de menthe (feuilles), grossièrement hachées
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Mettez le jaune d'œuf, la moutarde, l'ail, le vinaigre et le sirop d'érable dans le bol d'un robot. Ajoutez ⅓ de cuillerée à café de sel et un peu de poivre, puis mixez pour bien mélanger. Continuez de faire tourner le moteur et versez l'huile en un filet régulier jusqu'à obtention d'une émulsion épaisse. Ajoutez les herbes et 1 cuillerée à soupe d'eau, puis mixez jusqu'à ce que les herbes soient très finement hachées – la mayonnaise doit être piquée de minuscules points verts.
+
+## Noms ingrédients
+
+jaunes d'œuf. ail. coriandre. menthe
+---
+
+# Dukkah aux pistaches et zaatar
+
+## Commentaire
+
+Mélange sec croquant aux pistaches, graines de fenouil et zaatar. Accompagne : menemen, haricots aux épices et condiments, cuisses de poulet rôties au yaourt et zaatar. Se marie aussi avec : salade verte, houmous, légumes rôtis, œufs (quel que soit le mode de préparation). Se conserve 1 mois dans un bocal hermétique. Peut aussi se congeler.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour 1 petit bocal*
+
+- 2 cuil. à soupe de graines de fenouil
+- 60 g de pistaches décortiquées
+- 1 cuil. à café de sumac
+- 2 cuil. à soupe de zaatar
+- 1 cuil. à café de flocons de piment d'Urfa
+- 1 pincée de curcuma moulu
+- 1 cuil. à café de sel de mer en flocons
+- ½ cuil. à soupe d'huile d'olive
+
+---
+
+## Déroulé de la recette
+
+1. Faites griller (séparément) les graines de fenouil et les pistaches décortiquées, puis concassez-les grossièrement.
+2. Mettez-les dans un bol avec le reste des ingrédients, mélangez bien, puis transférez la préparation dans un récipient hermétique.
+
+## Noms ingrédients
+
+pistaches. zaatar. piment d'Urfa
+---
+
+# Bkeila
+
+## Commentaire
+
+Confit d'épinards et d'herbes d'inspiration tunisienne, express. Accompagne : bar poêlé. Se marie aussi avec : poissons blancs, omelettes, frittatas et soupes. Peut aussi être incorporé à du yaourt ou du houmous. Se conserve 2 semaines au réfrigérateur, dans un récipient hermétique.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour 4 personnes*
+
+- 11 cl d'huile d'olive
+- 1 oignon, coupé en deux puis émincé (150 g)
+- 80 g de jeunes épinards, hachés grossièrement
+- 75 g d'herbes fraîches mélangées (coriandre, persil, aneth, basilic), hachées grossièrement
+- 5 gousses d'ail, écrasées
+- 1½ cuil. à café de cumin moulu
+- 1 cuil. à café de coriandre moulue
+- 1 cuil. à soupe de jus de citron vert
+- Sel de mer fin et poivre noir
+
+---
+
+## Déroulé de la recette
+
+1. Faites chauffer 8 cl d'huile à feu moyen-vif dans une sauteuse de taille moyenne. Ajoutez l'oignon et faites-le revenir environ 7 min en remuant souvent, jusqu'à ce qu'il soit doré. Baissez à feu moyen, puis ajoutez ½ cuillerée à café de sel et beaucoup de poivre, ainsi que le reste des ingrédients à l'exception du jus de citron vert. Laissez cuire encore 7 min en remuant souvent, jusqu'à ce que le mélange ait pris une couleur vert sombre et une consistance souple. Incorporez 30 cl d'eau et le jus de citron vert, puis laissez cuire encore 12 à 15 min en remuant de temps en temps, jusqu'à ce que presque tout le liquide soit évaporé. Incorporez le reste d'huile (2 cuillerées à soupe). Laissez refroidir, puis transférez le tout dans un récipient hermétique.
+
+## Noms ingrédients
+
+oignons. épinards. coriandre. persil. aneth. basilic. ail. citrons verts
+---
+
+# Poudre de champignons
+
+## Commentaire
+
+Poudre umami aux champignons séchés, à saupoudrer pour rehausser de nombreux plats. Accompagne : broccolinis rôtis. Se marie aussi avec : œufs, légumes cuits (grillés ou autres), riz nature. Se conserve 2 mois à température ambiante, dans un bocal.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour environ 25 g*
+
+- 1 cuil. à soupe de riz à cuire (n'importe quelle variété)
+- 10 g de champignons séchés (shiitake ou autre), hachés
+- 1 cuil. à soupe de graines de sésame (blanc, noir ou un mélange des deux)
+- ½ cuil. à café de flocons de piment d'Urfa
+- ¼ de cuil. à café de sucre en poudre
+- Sel de mer fin
+
+---
+
+## Déroulé de la recette
+
+1. Faites griller le riz à sec pendant 5 min en remuant souvent. Transférez-le dans un moulin à épices. Faites griller à sec les champignons pendant 1 min environ, jusqu'à ce qu'ils embaument. Ajoutez-les dans le moulin à épices et réduisez le tout en poudre fine. Transférez cette dernière dans un bol. Faites griller à sec les graines de sésame pendant 3 min jusqu'à ce qu'elles soient dorées, puis réduisez-les en poudre grossière dans le moulin à épices. Ajoutez-les dans le bol, avec les flocons de piment, le sucre et ¼ de cuillerée à café de sel.
+
+## Noms ingrédients
+
+champignons shiitaké. piment d'Urfa
+---
+
+# Condiment croustillant du Moyen-Orient au piment
+
+## Commentaire
+
+Condiment croustillant, épicé et parfumé, à l'ail et au piment. Accompagne : choux-raves rôtis, salade de tomates et concombres avec une sauce sucrée-salée au tahin. Se marie aussi avec : houmous ou autres préparations à base de légumineuses, œufs, riz nature. Parfume aussi les soupes et peut arroser des légumes rôtis. Se conserve 1 mois à température ambiante, dans un bocal.
+
+## Catégorie
+
+Ottolenghi. Simple2. Non testé. Sauce
+
+---
+
+## Ingrédients
+
+*Pour 25 cl environ*
+
+- 15 cl d'huile d'olive
+- 6 gousses d'ail, émincées
+- 1 cuil. à soupe de concentré de tomates
+- 10 g de graines de sésame
+- 1 bâton de cannelle, cassé en deux
+- 1½ cuil. à café de graines de coriandre, légèrement écrasées
+- 2 cuil. à café de graines de cumin, légèrement écrasées
+- 1 cuil. à café de flocons de piment d'Alep
+- ½ cuil. à café de paprika doux fumé
+- 1 cuil. à café de sel de mer en flocons
+- ½ cuil. à café de sucre demerara (ou autre)
+- 15 g d'oignons frits (du commerce)
+
+---
+
+## Déroulé de la recette
+
+1. Mettez les cinq premiers ingrédients dans une petite poêle à feu moyen et faites cuire environ 5 min en remuant régulièrement, jusqu'à ce que l'ail soit doré et parfumé. Ajoutez le reste des ingrédients, à l'exception des oignons, puis retirez la poêle du feu. Laissez refroidir complètement la préparation avant d'incorporer les oignons. Transférez le tout dans un bocal.
+
+## Noms ingrédients
+
+ail. concentré de tomate. piment d'Alep
+---
