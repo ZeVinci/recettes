@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trofie aux champignons et au miso</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="manifest" href="../manifest.json">
+    <meta name="theme-color" content="#1b3a5c">
+    <style>
+        body { background: #f0f4f8; }
+        header { background: #1b3a5c; }
+        .bouton-retour { color: rgba(232,240,248,.85) !important; }
+        .bouton-retour:hover { color: #fff !important; }
+    </style>
+
+<style>
+  html.verrouille body > *:not(#porte) { display: none !important; }
+  #porte { display: none; }
+  html.verrouille #porte {
+    display: flex; position: fixed; inset: 0; z-index: 99999;
+    align-items: center; justify-content: center; background: #faf8f5;
+    font-family: -apple-system, system-ui, sans-serif;
+  }
+  #porte .boite { width: 100%; max-width: 300px; padding: 24px; text-align: center; }
+  #porte h2 { margin: 0 0 16px; font-size: 18px; color: #5a3a1a; font-weight: 600; }
+  #porte input { width: 100%; padding: 12px; font-size: 16px; box-sizing: border-box;
+    border: 1px solid #d8cfc4; border-radius: 8px; background: #fff; margin-bottom: 10px; }
+  #porte button { width: 100%; padding: 12px; font-size: 15px; border: none;
+    border-radius: 8px; background: #1b3a5c; color: #fff; cursor: pointer; }
+  #porte .err { color: #c0392b; font-size: 13px; height: 16px; margin-bottom: 8px; }
+</style>
+<script>
+(function () {
+  var HASH = "0721ba9a209534aa3dba860230dc45ed3099223621973dd6f941df4386ab862c";
+  var CLE = "recettes_acces";
+  if (localStorage.getItem(CLE) === HASH) return;        // déjà entré : on laisse passer
+  document.documentElement.classList.add("verrouille");  // sinon on masque tout de suite
+
+  async function sha256(txt) {
+    var buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(txt));
+    return Array.from(new Uint8Array(buf))
+      .map(function (b) { return b.toString(16).padStart(2, "0"); }).join("");
+  }
+
+  function poser() {
+    var d = document.createElement("div");
+    d.id = "porte";
+    d.innerHTML =
+      '<div class="boite">' +
+      '<h2>\uD83D\uDD12 Mes recettes</h2>' +
+      '<div class="err" id="porte-err"></div>' +
+      '<input type="password" id="porte-mdp" placeholder="Mot de passe" autocomplete="current-password">' +
+      '<button id="porte-ok">Entrer</button></div>';
+    document.body.appendChild(d);
+    var inp = document.getElementById("porte-mdp");
+    var err = document.getElementById("porte-err");
+    inp.focus();
+    async function verifier() {
+      var h = await sha256(inp.value);
+      if (h === HASH) {
+        localStorage.setItem(CLE, HASH);
+        document.documentElement.classList.remove("verrouille");
+        d.remove();
+      } else {
+        err.textContent = "Mot de passe incorrect";
+        inp.value = ""; inp.focus();
+      }
+    }
+    document.getElementById("porte-ok").addEventListener("click", verifier);
+    inp.addEventListener("keydown", function (e) { if (e.key === "Enter") verifier(); });
+  }
+  if (document.body) poser();
+  else document.addEventListener("DOMContentLoaded", poser);
+})();
+</script>
+</head>
+<body>
+    <header class="header-recette">
+        <a href="../index.html" class="bouton-retour">← Retour</a>
+    </header>
+    <article class="recette">
+        <h1>Trofie aux champignons et au miso</h1>
+<h2>Ingrédients</h2>
+<p><em>Pour 4 personnes</em></p>
+<ul>
+<li>10,5 cl d'huile d'olive</li>
+<li>1 gros oignon, émincé (220 g)</li>
+<li>5 g de feuilles de thym, grossièrement hachées</li>
+<li>1 citron : 3 fines lanières de zeste + des quartiers pour servir</li>
+<li>3 gousses d'ail, écrasées</li>
+<li>3½ cuil. à soupe de miso blanc ou rouge</li>
+<li>250 g de trofie</li>
+<li>5 cl de boisson à l'avoine (ou une autre boisson végétale)</li>
+<li>600 g de champignons variés (éliminer les pieds trop durs et couper les champignons en morceaux pas trop gros)</li>
+<li>1½ cuil. à soupe de sirop d'érable</li>
+<li>15 g de feuilles de persil, grossièrement hachées</li>
+<li>Sel de mer fin et poivre noir</li>
+</ul>
+<h2>Commentaire</h2>
+<p>Cuire les pâtes avec les aromates jusqu'à absorption du liquide de cuisson préserve leur amidon et donne une texture onctueuse. Les champignons sont rôtis, ce qui concentre leurs arômes. N'oubliez pas les quartiers de citron pour servir : un trait d'acidité sublime cette recette.</p>
+<p><em>Préparation : 15 min — Cuisson : 50 min</em></p>
+<h2>Déroulé de la recette</h2>
+<ol>
+<li>Préchauffez le four à 210 °C en chaleur tournante (230 °C en chaleur statique).</li>
+<li>Faites chauffer 3 cuillerées à soupe d'huile à feu moyen dans une grande sauteuse. Ajoutez l'oignon, le thym, les zestes de citron et ½ cuillerée à café de sel, puis laissez cuire environ 20 min, jusqu'à ce que les oignons soient caramélisés. Incorporez l'ail et ½ cuillerée à soupe de miso, faites cuire 1 min, puis ajoutez les pâtes, 60 cl d'eau, la boisson végétale et une bonne quantité de poivre. Portez à ébullition, puis baissez le feu, couvrez et laissez mijoter 25 min, jusqu'à ce que les pâtes aient absorbé presque tout le liquide et que vous obteniez une texture crémeuse.</li>
+<li>Pendant ce temps, étalez les champignons sur une plaque de cuisson tapissée de papier sulfurisé. Dans un bol, mélangez au fouet le reste du miso (3 cuillerées à soupe), le sirop d'érable et le reste de l'huile (6 cl), puis versez cette préparation sur les champignons. Mélangez bien et enfournez pour 15 à 20 min en remuant à mi-cuisson, jusqu'à ce que l'extérieur des champignons commence à caraméliser (la chair doit rester juteuse). Incorporez le persil, puis déposez le mélange sur les pâtes. Servez avec les quartiers de citron.</li>
+</ol>
+    </article>
+    <section id="photos-zone"></section>
+    <section id="avis-zone"></section>
+    <script src="../avis.js"></script>
+    <script src="../photos.js"></script>
+    <script>
+        initAvisRecette("trofie-aux-champignons-et-au-miso");
+        initPhotosRecette("trofie-aux-champignons-et-au-miso");
+    </script>
+</body>
+</html>

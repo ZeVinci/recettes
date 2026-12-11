@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stoup aux lentilles, fenouil et parmesan</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="manifest" href="../manifest.json">
+    <meta name="theme-color" content="#1b3a5c">
+    <style>
+        body { background: #f0f4f8; }
+        header { background: #1b3a5c; }
+        .bouton-retour { color: rgba(232,240,248,.85) !important; }
+        .bouton-retour:hover { color: #fff !important; }
+    </style>
+
+<style>
+  html.verrouille body > *:not(#porte) { display: none !important; }
+  #porte { display: none; }
+  html.verrouille #porte {
+    display: flex; position: fixed; inset: 0; z-index: 99999;
+    align-items: center; justify-content: center; background: #faf8f5;
+    font-family: -apple-system, system-ui, sans-serif;
+  }
+  #porte .boite { width: 100%; max-width: 300px; padding: 24px; text-align: center; }
+  #porte h2 { margin: 0 0 16px; font-size: 18px; color: #5a3a1a; font-weight: 600; }
+  #porte input { width: 100%; padding: 12px; font-size: 16px; box-sizing: border-box;
+    border: 1px solid #d8cfc4; border-radius: 8px; background: #fff; margin-bottom: 10px; }
+  #porte button { width: 100%; padding: 12px; font-size: 15px; border: none;
+    border-radius: 8px; background: #1b3a5c; color: #fff; cursor: pointer; }
+  #porte .err { color: #c0392b; font-size: 13px; height: 16px; margin-bottom: 8px; }
+</style>
+<script>
+(function () {
+  var HASH = "0721ba9a209534aa3dba860230dc45ed3099223621973dd6f941df4386ab862c";
+  var CLE = "recettes_acces";
+  if (localStorage.getItem(CLE) === HASH) return;        // déjà entré : on laisse passer
+  document.documentElement.classList.add("verrouille");  // sinon on masque tout de suite
+
+  async function sha256(txt) {
+    var buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(txt));
+    return Array.from(new Uint8Array(buf))
+      .map(function (b) { return b.toString(16).padStart(2, "0"); }).join("");
+  }
+
+  function poser() {
+    var d = document.createElement("div");
+    d.id = "porte";
+    d.innerHTML =
+      '<div class="boite">' +
+      '<h2>\uD83D\uDD12 Mes recettes</h2>' +
+      '<div class="err" id="porte-err"></div>' +
+      '<input type="password" id="porte-mdp" placeholder="Mot de passe" autocomplete="current-password">' +
+      '<button id="porte-ok">Entrer</button></div>';
+    document.body.appendChild(d);
+    var inp = document.getElementById("porte-mdp");
+    var err = document.getElementById("porte-err");
+    inp.focus();
+    async function verifier() {
+      var h = await sha256(inp.value);
+      if (h === HASH) {
+        localStorage.setItem(CLE, HASH);
+        document.documentElement.classList.remove("verrouille");
+        d.remove();
+      } else {
+        err.textContent = "Mot de passe incorrect";
+        inp.value = ""; inp.focus();
+      }
+    }
+    document.getElementById("porte-ok").addEventListener("click", verifier);
+    inp.addEventListener("keydown", function (e) { if (e.key === "Enter") verifier(); });
+  }
+  if (document.body) poser();
+  else document.addEventListener("DOMContentLoaded", poser);
+})();
+</script>
+</head>
+<body>
+    <header class="header-recette">
+        <a href="../index.html" class="bouton-retour">← Retour</a>
+    </header>
+    <article class="recette">
+        <h1>Stoup aux lentilles, fenouil et parmesan</h1>
+<h2>Ingrédients</h2>
+<p><em>Pour 4 à 6 personnes</em></p>
+<ul>
+<li>8 cl d'huile d'olive</li>
+<li>1 gros oignon, finement haché (220 g)</li>
+<li>1 bulbe de fenouil, paré et coupé en dés de 5 mm (200 g)</li>
+<li>4 gousses d'ail, écrasées</li>
+<li>1 cuil. à café de graines de fenouil, écrasées</li>
+<li>5 brins d'origan</li>
+<li>2 cuil. à soupe de concentré de tomates</li>
+<li>1 l de bouillon (volaille ou légumes)</li>
+<li>300 g de lentilles du Puy, rincées et égouttées</li>
+<li>20 g de parmesan (ou un morceau de croûte) + 50 g finement râpé, pour servir</li>
+<li>¼ de cuil. à café de flocons de piment</li>
+<li>Sel de mer fin et poivre noir</li>
+</ul>
+<h3>Salsa de tomates</h3>
+<ul>
+<li>360 g de tomates cerises</li>
+<li>6 cl d'huile d'olive</li>
+<li>15 g de feuilles d'origan</li>
+</ul>
+<h2>Commentaire</h2>
+<p>« Stoup » : le nom que l'on donne aux plats dont on n'arrive pas à décider s'il s'agit d'une soupe (soup) ou d'un ragoût (stew). Copieux, économique et réconfortant, il peut se cuisiner en grande quantité. À servir tel quel ou accompagné de pain pour « saucer ».</p>
+<p><em>Préparation : 15 min — Cuisson : 1 h 10</em></p>
+<h2>Déroulé de la recette</h2>
+<ol>
+<li>Placez les six premiers ingrédients dans une grande casserole et faites cuire 15 à 20 min à feu moyen-vif, en remuant souvent, jusqu'à ce que les légumes soient tendres et légèrement caramélisés. Incorporez le concentré de tomates, faites cuire encore 2 min, puis ajoutez le bouillon, les lentilles, le parmesan (ou la croûte), les flocons de piment, 1 cuillerée à café de sel et une bonne pincée de poivre. Portez à ébullition, baissez le feu et laissez mijoter à couvert environ 40 min en remuant de temps en temps, jusqu'à ce que les lentilles soient tendres et que le liquide de cuisson ait épaissi légèrement.</li>
+<li>Pendant ce temps, préparez la salsa. Faites chauffer une poêle à feu vif. Dès qu'elle fume, ajoutez les tomates et faites-les cuire environ 5 min en secouant la poêle de temps en temps, jusqu'à ce que les tomates soient fondantes et légèrement carbonisées par endroits. Laissez-les reposer 5 min, puis hachez-les grossièrement et transférez-les dans un bol. Ajoutez l'huile, l'origan et ½ cuillerée à café de sel.</li>
+<li>Retirez du stoup les brins d'origan et la croûte de parmesan, puis répartissez la préparation dans des bols. Servez avec la salsa de tomates et le parmesan râpé.</li>
+</ol>
+    </article>
+    <section id="photos-zone"></section>
+    <section id="avis-zone"></section>
+    <script src="../avis.js"></script>
+    <script src="../photos.js"></script>
+    <script>
+        initAvisRecette("stoup-aux-lentilles-fenouil-et-parmesan");
+        initPhotosRecette("stoup-aux-lentilles-fenouil-et-parmesan");
+    </script>
+</body>
+</html>
